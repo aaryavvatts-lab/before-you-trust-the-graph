@@ -63,7 +63,7 @@ Minutes are estimates for a 45-minute period. No class has tried them.
    - 2b. The public descriptions I read do not say how people were placed in groups. Without random placement, the groups may have differed from the start. This is one reason the data cannot show cause.
 3. The score falls close to 1/√n. Passive people sit at the high end because they have few pieces. Active people sit at the low end because they have many. Real people sit somewhat above the line, more so at many pieces, because a weak steady signal or shared noise remains.
 4. - 4a. 0.200 and 0.216, p = 0.17. The gap is no longer clear. That is not the same as "no difference": in a stricter test, a related score at 8-13 Hz stayed on the edge of p < 0.05. (The paper's main analysis made its own random pick of pieces and got p = 0.16.)
-   - 4b. 0.345 and 0.345, p = 0.99. There is no sign that the groups started out different on this score. One minute from 15 people could still miss a small difference. This cannot say what caused the later gap.
+   - 4b. 0.345 and 0.345, p = 0.99. There is no sign that the groups started out different on this score. One minute from 15 people could still miss a real difference. This cannot say what caused the later gap.
    - 4c. 15 of 15 people. The headset detects a real change in alpha. It does not show that the connection score is right.
    - 4d. p = 0.0009 for closed against open, and p = 0.47 for open against open. The amounts are about equal in both, so the difference in activity made the gap.
 5. Equal groups give about 5%, which is what p < 0.05 allows. In 2,000 made-up experiments per row, 38 pieces in the second group gave:
@@ -73,7 +73,7 @@ Minutes are estimates for a 45-minute period. No class has tried them.
    | False alarms | 6% | 11% | 23% | 48% | 78% | over 99% |
 
    A class run of 300 will differ by a few points. Real recordings gave the same pattern: about 29% with 1.25 times as much data and 91% with twice as much.
-   - 5b. The groups were doing different things, and that changes brain signals. In that study the short group had its eyes closed for half of its recording, and closed eyes raise alpha power, as in 4c. Equal amounts do not make an unequal activity fair. The two numbers are averages over 24 ways to analyze the data. The score used in this lesson was near 5% both times, so the extra false alarms came from other measures.
+   - 5b. The groups were doing different things, and that changes brain signals. In that study the short group had its eyes closed for half of its recording, and closed eyes raise alpha power, as in 4c. Equal amounts do not make an unequal activity fair. The two numbers are averages over 24 ways to analyze the data. The score used in this lesson was near 5% both times, so the extra false alarms came from other analyses.
 6. See the scoring guide. A strong answer says the claim is **not supported**, and also that the opposite is **not proven**.
 
 ## Teaching notes

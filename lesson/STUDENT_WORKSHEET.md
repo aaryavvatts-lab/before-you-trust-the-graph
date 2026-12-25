@@ -1,4 +1,4 @@
-# Before You Trust the Graph: Student worksheet
+# Brain Recordings and AI: Student worksheet
 
 **Page 1**
 
@@ -24,10 +24,10 @@ Name: ______________________  Partner: ______________________
 | 3 | My prediction: with no brain, more pieces will make the score go ____ . With random numbers and no brain, what happens to the score as pieces are added? Where do the real people sit? | |
 | 4a | Fix, equal pieces: active mean ____ passive mean ____ p = ____ . Did the gap survive? | |
 | 4b | Check 1, before AI: active mean ____ passive mean ____ p = ____ . Was there a gap? Why are these scores higher than in 4a? | |
-| 4c | Check 2, known answer: alpha was higher with eyes closed in ____ of ____ people. What does this show about the headset? What does it not show? | |
+| 4c | Check 2, known answer: alpha was higher with eyes closed in ____ of ____ people. What does this show about the headset? What does it not show? Write one claim that these data do support. | |
 | 4d | Check 3, same amount but different activity: p = ____ . Same amount and same activity: p = ____ . What made the gap? | |
 | 5 | My prediction: with equal groups, ____ of 100 experiments will give a false alarm. False alarms with equal groups: ____ % . With 50 and 38 pieces: ____ % . With 500 and 38: ____ % . How unequal is too unequal? | |
-| 5b | In a study of real recordings, averaged over 24 ways to analyze them, equal amounts gave about 5% false alarms when both groups did the same activity. When one group only rested, half of the time with eyes closed, and the other also did movement tasks, 10% remained. These averages include other measures, such as the alpha power you used in Check 3. Why? | |
+| 5b | In a study of real recordings, averaged over 24 ways to analyze them, equal amounts gave about 5% false alarms when both groups did the same activity. When one group only rested, half of the time with eyes closed, and the other also did movement tasks, 10% remained. Why did more remain? Hint: these averages include other measures, such as the alpha power you used in Check 3. | |
 
 <div style="page-break-before: always"></div>
 

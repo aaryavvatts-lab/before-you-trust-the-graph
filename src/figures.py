@@ -36,7 +36,7 @@ def length():
         ax.plot(q.index, q.v, color=c, marker=m, ms=5, lw=1.6, mec='white', mew=.6, label=name, zorder=3 if g == 'passive' else 2)
     n = d.groupby('minutes').pieces.median(); ax.plot(n.index, 1.13 / np.sqrt(n), color=SOFT, lw=1, ls='--', label='No connection at all (rule of thumb)')
     ax.set_xscale('log', base=2); ax.set_xticks(n.index, [f'{x:g}' for x in n.index]); ax.minorticks_off(); ax.set_ylim(0, .5)
-    ax.set_xlabel('Minutes of clean recording used'); ax.set_ylabel('Connection score (wPLI, beta)')
+    ax.set_xlabel('Minutes of clean recording used'); ax.set_ylabel('Connection score (13–30 Hz)')
     ax.yaxis.grid(True, color=GRID, lw=.5); ax.set_axisbelow(True); ax.legend(frameon=False, loc='upper right', fontsize=7.5, handlelength=2.2); save(fig, 'fig_length')
 
 
@@ -50,8 +50,24 @@ def alarms():
         ax.axvline(5, color=SOFT, lw=.8, ls='--', zorder=0); ax.set_title(name, fontsize=8.5, pad=4); ax.set_xlim(0, 90); ax.set_xticks([5, 25, 50, 75])
         for x in (25, 50, 75): ax.axvline(x, color=GRID, lw=.5, zorder=0)
         ax.tick_params(axis='y', length=0)
-    axes[0].set_yticks(range(4), NAMES); axes[0].invert_yaxis(); fig.supxlabel('False alarms (% of fake comparisons with p < 0.05)', fontsize=8, y=-.08)
+    axes[0].set_yticks(range(4), NAMES); axes[0].invert_yaxis(); fig.supxlabel('False alarms (% of random group pairs with p < 0.05)', fontsize=8, y=-.08)
     fig.legend(*axes[0].get_legend_handles_labels(), frameon=False, ncol=2, loc='upper center', bbox_to_anchor=(.5, 1.1)); save(fig, 'fig_alarms')
+
+
+def limits():
+    d = pd.read_csv('results/study_c.csv'); fig, (a, b) = plt.subplots(1, 2, figsize=(7, 2.3), gridspec_kw={'wspace': .22, 'width_ratios': [1.25, 1]})
+    for m, c, k, name in (('lesson score', BLUE, 'o', "The lesson's score"), ('all 24', ORANGE, 's', 'Average of 24 analyses'), ('dwpli', SOFT, '^', 'Corrected wPLI')):
+        q = d[(d.measures == m) & (d.group_1 == 8)].sort_values('ratio'); a.fill_between(q.ratio, q.lo * 100, q.hi * 100, color=c, alpha=.13, lw=0)
+        a.plot(q.ratio, q.rate * 100, color=c, marker=k, ms=4.5, lw=1.5, mec='white', mew=.5, label=name)
+    a.set_xscale('log'); a.minorticks_off(); a.set_xticks([1, 1.25, 1.5, 2, 3, 5, 10], ['1', '1.25', '1.5', '2', '3', '5', '10']); a.set_xlabel('Times as much data in group 1 as in group 2'); a.set_ylabel('False alarms (%)')
+    a.set_title('(a) How unequal is too unequal?', fontsize=8.5, pad=5); a.legend(frameon=False, loc='center right', bbox_to_anchor=(1, .52), fontsize=7.5)
+    for q, c, k, name in ((1, SOFT, '^', 'Equal data'), (2, BLUE, 'o', 'Twice as much data in one group')):
+        t = d[(d.measures == 'lesson score') & (d.ratio == q)].sort_values('group_1'); b.fill_between(range(4), t.lo * 100, t.hi * 100, color=c, alpha=.13, lw=0)
+        b.plot(range(4), t.rate * 100, color=c, marker=k, ms=4.5, lw=1.5, mec='white', mew=.5, label=name)
+    b.set_xticks(range(4), ['5 and 5', '8 and 7', '12 and 12', '20 and 20']); b.set_xlabel('People in each group'); b.set_title("(b) Do more people help? (lesson's score)", fontsize=8.5, pad=5); b.legend(frameon=False, loc='center right', bbox_to_anchor=(1, .42), fontsize=7.5)
+    for ax in (a, b):
+        ax.set_ylim(0, 104); ax.set_yticks([5, 25, 50, 75, 100]); ax.yaxis.grid(True, color=GRID, lw=.5); ax.axhline(5, color=SOFT, lw=.8, ls='--', zorder=0); ax.set_axisbelow(True)
+    save(fig, 'fig_limits')
 
 
 def real():
@@ -65,4 +81,4 @@ def real():
 
 
 if __name__ == '__main__':
-    gap(); length(); alarms(); real()
+    gap(); length(); alarms(); limits(); real()

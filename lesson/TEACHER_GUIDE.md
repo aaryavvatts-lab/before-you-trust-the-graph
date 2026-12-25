@@ -25,42 +25,66 @@
 
 | Standard | Where in the lesson |
 |---|---|
-| NGSS Appendix F, Practice 4, grades 9-12 (p. 9): consider the limits of data analysis, such as measurement error and sample selection; compare types of data, including archived data | Parts 2 to 4 |
-| NGSS Appendix F, Practice 7, grades 9-12 (p. 13): evaluate the claims, evidence and reasoning behind explanations | Parts 1 and 6 |
-| Common Core HSS-IC.A.2 (p. 81): decide whether a model fits results, for example by simulation | Parts 3 and 5 |
-| Common Core HSS-IC.B.3 (p. 81): differences between experiments and observational studies; the role of randomization | Parts 2 and 6 |
-| Common Core HSS-IC.B.6 (p. 82): evaluate reports based on data | Part 6 |
-| GAISE II, Level C (pp. 17 and 75): bias and confounding variables in observational studies; reproducible data handling | Parts 2, 4 and 6 |
+| NGSS Appendix F, Practice 4, grades 9-12 (p. 9): consider the limits of data analysis, such as measurement error and sample selection; compare types of data, including archived data | Parts 2 to 4 (Days 1 to 3) |
+| NGSS Appendix F, Practice 7, grades 9-12 (p. 13): evaluate the claims, evidence and reasoning behind explanations | Parts 1 and 6 (Days 1 and 5) |
+| Common Core HSS-IC.A.2 (p. 81): decide whether a model fits results, for example by simulation | Parts 3 and 5 (Days 2 and 4) |
+| Common Core HSS-IC.B.3 (p. 81): differences between experiments and observational studies; the role of randomization | Parts 2 and 6 (Days 1 and 5; questions 2b and the new design) |
+| Common Core HSS-IC.B.6 (p. 82): evaluate reports based on data | Part 6 (Day 5) |
+| GAISE II, Level C (pp. 17 and 75): bias and confounding variables in observational studies; reproducible data handling | Parts 2, 4 and 6 (Days 1, 3 and 5) |
 
 The lesson does not cover HSS-IC.B.5, because the data do not come from a randomized experiment.
 
 ## Lesson plan
 
-| Day | Part | Students do | Ask |
-|---|---|---|---|
-| 1 | 1-2 | Look at the first graph, commit to a verdict, then find the recording lengths | "What would you want to know about how this was made?" |
-| 2 | 3 | Predict, then run the no-brain experiment | "Why does the score fall when there is no brain?" |
-| 3 | 4 | Run three fixes and fill in the table | "Which fix convinced you most?" |
-| 4 | 5 | Measure false-alarm rates and find how unequal is too unequal | "If 100 teams ran this unfair study, how many would be fooled?" |
-| 5 | 6 | Write and share verdicts; compare confidence with Day 1 | "What can these data not tell us?" |
+Minutes are estimates for a 45-minute period. No class has tried them.
+
+| Day | Part | Students do | Minutes (estimate) | Ask |
+|---|---|---|---|---|
+| 1 | 1-2 | Look at the first graph, commit to a verdict, then find the recording lengths | Set up 10, story and score 10, verdict 10, lengths 10, exit question 5 | "What would you want to know about how this was made?" |
+| 2 | 3 | Shuffle score cards to see what a p-value counts. Then predict and run the no-brain experiment | Card shuffle 10, how the score is made 10, no-brain run 15, coin link 5, exit question 5 | "Why does the score fall when there is no brain?" |
+| 3 | 4 | Try one fix and three checks, and fill in the table | Equal pieces 12, before AI 8, known answer 10, activity 10, exit question 5 | "What does each test tell you, and what can it not tell you?" |
+| 4 | 5 | Measure false-alarm rates, find how unequal is too unequal, and explain why equal amounts are not always enough | Predict 5, run the lab 20, find the limit 10, discussion 10 | "If 100 teams ran this unfair study, how many would be fooled?" |
+| 5 | 6 | Write and share verdicts; compare confidence with Day 1 | Verdict 25, share 10, confidence 5, start the new design 5 and finish at home | "What can these data not tell us?" |
+
+**If time is short on Day 3,** show Check 2 to the whole class. Each test is one prepared step in the notebook.
+
+**If computers fail,** project the notebook and let pairs fill in the worksheet.
+
+**Card shuffle for Day 2.** Write the 15 first-graph scores on cards. Shuffle, deal 8 and 7, and record the gap between the two means. Repeat, and pool the class results. Ask how often a shuffled gap is as large as the real one. That share is the p-value.
 
 **No-computer option for Day 2.** Each student flips a coin 10 times and records how far the share of heads is from one half. Then pool the class. The pooled result is almost always closer to one half. Smaller samples look more extreme by chance.
+
+**Closing talk for Day 4.** What does the simulation show, and what does it not show? When should we stop believing the no-effect model?
 
 ## Answer key
 
 1. Many students will accept the claim. That is expected: the gap is large and p = 0.0002. Do not correct them yet.
 2. The middle active recording is 37.6 minutes and the middle passive recording is 2.8 minutes, about 13 times longer. The activities also differ.
+   - 2b. The public descriptions I read do not say how people were placed in groups. Without random placement, the groups may have differed from the start. This is one reason the data cannot show cause.
 3. The score falls close to 1/√n. Passive people sit at the high end because they have few pieces. Active people sit at the low end because they have many. Real people sit somewhat above the line, more so at many pieces, because a weak steady signal or shared noise remains.
-4. Fix A: 0.200 and 0.216, p = 0.17. Fix B: 0.345 and 0.345, p = 0.99. Fix C: 15 of 15 people. So the headset detects a real brain change, this score did not differ before anyone used AI, and most of this gap came from unequal recording. (The student file has rounded scores. The full table gives p = 0.16 for Fix A.) "No longer clear" is not the same as "no difference": in a stricter test, a related score at 8-13 Hz stayed on the edge of p < 0.05.
-5. Equal groups give about 5%, which is what p < 0.05 allows. With 500 and 38 pieces, almost every experiment is a false alarm. Even 50 and 38 gives a rate far above 5%. Exact numbers change if the random seed changes.
-6. See the rubric. A strong answer says the claim is **not supported**, and also that the opposite is **not proven**.
+4. - 4a. 0.200 and 0.216, p = 0.17. The gap is no longer clear. That is not the same as "no difference": in a stricter test, a related score at 8-13 Hz stayed on the edge of p < 0.05. (The paper's main analysis made its own random pick of pieces and got p = 0.16.)
+   - 4b. 0.345 and 0.345, p = 0.99. The groups did not start out different on this score. This cannot say what caused the later gap.
+   - 4c. 15 of 15 people. The headset detects a real change in alpha. It does not show that the connection score is right.
+   - 4d. p = 0.0009 for closed against open, and p = 0.47 for open against open. The amounts are about equal in both, so the difference in activity made the gap.
+5. Equal groups give about 5%, which is what p < 0.05 allows. In 2,000 made-up experiments per row, 38 pieces in the second group gave:
+
+   | Pieces in group 1 | 38 | 42 | 45 | 50 | 57 | 76 or more |
+   |---|---|---|---|---|---|---|
+   | False alarms | 6% | 11% | 23% | 48% | 78% | over 99% |
+
+   A class run of 300 will differ by a few points. Real recordings gave the same pattern: about 29% with 1.25 times as much data and 91% with twice as much.
+   - 5b. The groups were doing different things, and that changes brain signals. Equal amounts do not make an unequal activity fair.
+6. See the scoring guide. A strong answer says the claim is **not supported**, and also that the opposite is **not proven**.
 
 ## Teaching notes
 
 - Call each simulated run a **trial**, so students do not confuse the number of trials with the number of people.
 - Say clearly that the no-brain simulation shows what happens when nothing is going on. It does not repeat the study.
-- Give direct teaching time to the question "When should we stop believing the no-effect model?" This step is hard for many students.
+- The question "When should we stop believing the no-effect model?" is hard for many students. Day 4 sets aside time for it.
 - This lesson uses the score that recording length fools the most. Other brain scores are fooled less. Tell students this at the end of Day 4.
+- **More people do not fix it.** With twice as much data in one group, false alarms for this score rose from 70% with groups of 5 to 100% with groups of 20. A steady error is easier to "detect" with more people.
+- The notebook already uses separate pieces instead of overlapping ones. That sounds careful, but it made false alarms more common for this score. Checks need testing too.
+- The paper draws the no-connection line as 1.13/√n and the notebook as 1/√n. Both fall the same way. The notebook's random numbers are spread differently from EEG values.
 - If students try many analyses, some will reach p < 0.05 by luck. With 24 analyses, about one is expected even when nothing is going on.
 - The goal is better questions, not distrust of all science. Different careful choices are not always mistakes.
 - A well-known preprint reported weaker brain *connectivity*, not lower brain activity overall, in people writing with an AI tool. This lesson uses a different dataset and does not test that preprint.
@@ -79,8 +103,10 @@ The lesson does not cover HSS-IC.B.5, because the data do not come from a random
 | **Evidence** | Two or more correct results with numbers, from different checks | Two results, one without numbers | One result | None |
 | **Reasoning** | Explains that the score depends on the number of pieces and links it to the groups | Says length matters but not why | Says the data are "bad" | Missing |
 | **Limits** | Separates "not supported" from "proven false" and names another limit | Does one of these | Vague caution | Missing |
-| **New design** | Keeps amount and activity equal and explains both | Keeps one equal | Changes something unrelated | Missing |
+| **New design** | Keeps amount and activity equal, places people at random, and explains why | Does two of these | Does one of these | Missing |
 
 ## About the data
+
+`SUPPORTS.md` has a word list, sentence starters, a partly completed worksheet and one extension task.
 
 `people.csv` holds summary scores for 15 people, computed from recordings shared under open licenses (OpenNeuro ds008496 and Zenodo 10.5281/zenodo.21496853, CC BY 4.0). It has no names or personal details. Remind students that these were real volunteers.

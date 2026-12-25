@@ -1,0 +1,5 @@
+# Lesson (student notebook)
+numpy
+pandas
+matplotlib
+jupyter

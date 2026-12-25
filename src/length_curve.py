@@ -26,11 +26,11 @@ def person(a):
     al = [10 ** be.measure(be.pick([k], True), study_b.POST)['power', 'alpha', 2] for k in ('eo', 'ec')]
     pick = np.random.default_rng([11, int(sub[-3:])]); same = np.sort(pick.choice(i, 38, replace=False)) if grp == 'active' else i
     base4 = core.Epochs([('eo', b['Eyes_Opened']), ('ec', b['Eyes_Closed'])], fs, L)
-    w = lambda ep, ix: round(float(ep.measure(ix)['wpli', 'beta', L]), 4)
+    w = lambda ep, ix: round(float(ep.measure(ix)['wpli', 'beta', L]), 6)
     les = dict(person=sub, group=grp, minutes_recorded=round(x.shape[1] / fs / 60, 2), pieces_used=len(i),
                connection_all_data=w(e, i), connection_equal_pieces=w(e, same), connection_before_AI=w(base4, base4.pick(separate=True)),
-               corrected_connection_all_data=round(float(e.measure(i)['dwpli', 'beta', L]), 4),
-               alpha_eyes_open=round(float(al[0]), 2), alpha_eyes_closed=round(float(al[1]), 2))
+               corrected_connection_all_data=round(float(e.measure(i)['dwpli', 'beta', L]), 6),
+               alpha_eyes_open=round(float(al[0]), 4), alpha_eyes_closed=round(float(al[1]), 4))
     return rows, les
 
 

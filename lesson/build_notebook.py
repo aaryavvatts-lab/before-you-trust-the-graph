@@ -48,7 +48,7 @@ print("middle passive recording:", passive.minutes_recorded.median(), "minutes")
 M("""**Stop and write 2.** What is different about the two groups besides the way they used AI? Could that difference change the score? Make a prediction before you go on.
 
 ## Part 3. An experiment with no brain at all
-To get a connection score, the computer cuts a recording into 4-second pieces. In each piece it asks: *which side is ahead, and by how much?* Then it adds up the answers.
+To get a connection score, the computer cuts a recording into 4-second pieces. It compares a wave from the front of the head with one from the back. In each piece it asks: *which wave comes first, front or back, and how clearly?* Then it combines the answers. If the same one leads in most pieces, the score is high.
 
 What if there is **no connection**? Then each answer is random. Here we use random numbers in place of a brain, so we know the true connection is zero."""),
 C("""rng = np.random.default_rng(1)
@@ -68,19 +68,27 @@ M("""**Stop and write 3.** What happens to the score as you add more pieces, eve
 
 **Math link.** Flip a coin 10 times and you may easily get 70% heads. Flip it 1,000 times and 70% heads almost never happens. Random answers cancel out better when there are more of them. That is why the line falls like 1 / √n.
 
-## Part 4. Make the comparison fair
-**Fix A: equal pieces.** Use 38 pieces from every active person, which is close to what the passive people have."""),
+## Part 4. One fix and three checks
+**Fix: equal pieces.** Use 38 pieces from every active person, picked at random. That is close to what the passive people have."""),
 C("""compare("connection_equal_pieces", "Connection score, equal pieces")"""),
-M("""**Fix B: test before anyone used AI.** Every recording begins with 30 seconds of eyes open and 30 seconds of eyes closed. No one had used AI yet, so AI cannot cause a gap here."""),
+M("""**Check 1: test before anyone used AI.** Every recording begins with 30 seconds of eyes open and 30 seconds of eyes closed. No one had used AI yet, so AI cannot cause a gap here. This check tells you whether the groups already differed at the start."""),
 C("""compare("connection_before_AI", "Connection score, before any AI use")"""),
-M("""**Fix C: a known-answer test.** When people close their eyes, a brain rhythm called *alpha* gets stronger at the back of the head. Scientists have known this for about a century. If the headset works, it should show this."""),
+M("""**Check 2: a known-answer test.** When people close their eyes, a brain rhythm called *alpha* gets stronger at the back of the head. Scientists have known this for about a century. If the headset works, it should show this."""),
 C("""ratio = people.alpha_eyes_closed / people.alpha_eyes_open
 fig, ax = plt.subplots(figsize=(4.5, 3))
 for _, r in people.iterrows():
     ax.plot([0, 1], [r.alpha_eyes_open, r.alpha_eyes_closed], "o-", color="gray")
 ax.set_yscale("log"); ax.set_xticks([0, 1], ["eyes open", "eyes closed"]); ax.set_xlim(-.4, 1.4); ax.set_ylabel("alpha power"); plt.show()
 print("alpha was higher with eyes closed in", (ratio > 1).sum(), "of", len(ratio), "people")"""),
-M("""**Stop and write 4.** Did the gap survive Fix A? Was there a gap before AI? Does the headset work? What does each answer tell you?
+M("""This shows that the headset can detect a real change in alpha. It does **not** show that the connection score is right.
+
+**Check 3: same amount, different activity.** Each of these blocks lasts 30 seconds, so the amounts are about equal. First compare the active group with eyes *closed* to the passive group with eyes *open*. Then compare both groups with eyes open. We use the logarithm of alpha power, because a few people have much larger values than the rest."""),
+C("""active_closed = np.log10(active.alpha_eyes_closed.to_numpy())
+active_open = np.log10(active.alpha_eyes_open.to_numpy())
+passive_open = np.log10(passive.alpha_eyes_open.to_numpy())
+print(f"different activity (closed vs open): p = {p_value(active_closed, passive_open):.4f}")
+print(f"same activity (open vs open):        p = {p_value(active_open, passive_open):.4f}")"""),
+M("""**Stop and write 4.** Did the gap survive the fix? Was there a gap before AI? Does the headset work? In Check 3, what made the gap? For each test, say what it tells you and what it cannot tell you.
 
 ## Part 5. The false-alarm lab
 How often would an unfair comparison fool us? We make up experiments where **nothing is going on**, so every "significant" result is a **false alarm**."""),
@@ -95,9 +103,9 @@ def false_alarm_rate(pieces_group_1, pieces_group_2, experiments=300):
         alarms += np.mean(gaps >= gaps[0] - 1e-12) < 0.05
     return alarms / experiments
 
-for a, b in [(500, 38), (100, 38), (50, 38), (38, 38)]:
+for a, b in [(500, 38), (76, 38), (50, 38), (38, 38)]:
     print(f"group 1 has {a:3d} pieces, group 2 has {b}: false alarms in {100 * false_alarm_rate(a, b):.0f}% of experiments")"""),
-M("""**Stop and write 5.** What false-alarm rate did you expect when the groups are equal? What did you get when they are not? Change the numbers and find how unequal the groups can be before trouble starts.
+M("""**Stop and write 5.** What false-alarm rate did you expect when the groups are equal? What did you get when they are not? Change the numbers in the last lines (start with 42 and 45) and find how unequal the groups can be before trouble starts.
 
 ## Part 6. Your verdict
 Write a short report: **claim, evidence, reasoning**.
@@ -105,7 +113,7 @@ Write a short report: **claim, evidence, reasoning**.
 2. Say whether the data support it, and give at least two pieces of evidence with numbers.
 3. Explain why the first graph looked so convincing.
 4. Say what these data **cannot** tell us.
-5. Design a fairer experiment. What would you keep equal between groups?
+5. Design a fairer experiment. What would you keep equal between groups? How would you decide who goes in which group?
 
 **Be careful.** Showing that a claim is not supported is not the same as proving the opposite. These data do not show that AI has *no* effect on the brain."""),
 ]

@@ -1,0 +1,53 @@
+"""Draw the data figures from the result tables. Usage: python src/figures.py"""
+import matplotlib; matplotlib.use('Agg')
+import matplotlib.pyplot as plt, numpy as np, pandas as pd
+BLUE, ORANGE, INK, SOFT, GRID = '#257de0', '#f47230', '#191919', '#666666', '#e3e3e3'
+plt.rcParams.update({'font.family': 'Times New Roman', 'font.size': 8, 'axes.edgecolor': SOFT, 'axes.labelcolor': INK, 'text.color': INK,
+                     'xtick.color': INK, 'ytick.color': INK, 'axes.spines.top': False, 'axes.spines.right': False, 'axes.linewidth': .6,
+                     'xtick.major.width': .6, 'ytick.major.width': .6, 'savefig.dpi': 600, 'figure.dpi': 150})
+CHECKS = ['none', 'separate pieces', 'same amount', 'same amount + activity']
+NAMES = ['No check', 'Separate pieces', 'Same amount', 'Same amount\n+ activity']
+
+
+def save(fig, name):
+    fig.savefig(f'figures/{name}.png', bbox_inches='tight', pad_inches=.03, metadata={'Software': None}); plt.close(fig)
+
+
+def length():
+    d = pd.read_csv('results/length_curve.csv'); p = d.groupby(['group', 'sub', 'minutes'])[['wpli', 'pieces']].mean().reset_index()
+    fig, ax = plt.subplots(figsize=(3.4, 2.35))
+    for g, c, m, name in (('active', BLUE, 'o', 'Active group (long recordings)'), ('passive', ORANGE, 's', 'Passive group (short recordings)')):
+        q = p[p.group == g].groupby('minutes').agg(v=('wpli', 'mean'), n=('sub', 'nunique')); q = q[q.n >= 6]
+        ax.plot(q.index, q.v, color=c, marker=m, ms=5, lw=1.6, mec='white', mew=.6, label=name, zorder=3 if g == 'passive' else 2)
+    n = d.groupby('minutes').pieces.median(); ax.plot(n.index, 1.13 / np.sqrt(n), color=SOFT, lw=1, ls='--', label='No connection at all (rule of thumb)')
+    ax.set_xscale('log', base=2); ax.set_xticks(n.index, [f'{x:g}' for x in n.index]); ax.minorticks_off(); ax.set_ylim(0, .5)
+    ax.set_xlabel('Minutes of clean recording used'); ax.set_ylabel('Connection score (wPLI, beta)')
+    ax.yaxis.grid(True, color=GRID, lw=.5); ax.set_axisbelow(True); ax.legend(frameon=False, loc='upper right', fontsize=7.5, handlelength=2.2); save(fig, 'fig_length')
+
+
+def alarms():
+    d = pd.read_csv('results/study_a_rates.csv'); d = d[(d.kind == 'false alarm') & (d.statistic == 'mean rate')]
+    fig, axes = plt.subplots(1, 5, figsize=(7, 2.1), sharey=True, sharex=True, gridspec_kw={'wspace': .1})
+    for ax, (m, name) in zip(axes, (('wpli', 'wPLI'), ('coherence', 'Coherence'), ('dwpli', 'Debiased wPLI'), ('power', 'Power'), ('all 24', 'All 24 analyses'))):
+        for s, c, k, dy in (('same activity', BLUE, 'o', -.14), ('different activity', ORANGE, 's', .14)):
+            q = d[(d.measures == m) & (d.situation == s)].set_index('level').loc[CHECKS]; y = np.arange(4) + dy
+            ax.hlines(y, q.lo * 100, q.hi * 100, color=c, lw=1.2); ax.plot(q.rate * 100, y, k, color=c, ms=4, mew=0, label=s.capitalize())
+        ax.axvline(5, color=SOFT, lw=.8, ls='--', zorder=0); ax.set_title(name, fontsize=8.5, pad=4); ax.set_xlim(0, 90); ax.set_xticks([5, 25, 50, 75])
+        for x in (25, 50, 75): ax.axvline(x, color=GRID, lw=.5, zorder=0)
+        ax.tick_params(axis='y', length=0)
+    axes[0].set_yticks(range(4), NAMES); axes[0].invert_yaxis(); fig.supxlabel('False alarms (% of fake comparisons with p < 0.05)', fontsize=8, y=-.08)
+    fig.legend(*axes[0].get_legend_handles_labels(), frameon=False, ncol=2, loc='upper center', bbox_to_anchor=(.5, 1.1)); save(fig, 'fig_alarms')
+
+
+def real():
+    t = pd.read_csv('results/study_b_tests.csv'); n = t[t.p < .05].groupby('test').size()
+    rows = [('All data, as recorded', 'groups: none'), ('Separate pieces', 'groups: separate pieces'), ('Same amount of data', 'groups: same amount'), ('Before any AI use', 'groups: before-AI baseline')]
+    v = [int(n.get(k, 0)) for _, k in rows]
+    fig, ax = plt.subplots(figsize=(3.4, 1.5)); ax.barh(range(4), v, color=BLUE, height=.55)
+    for i, x in enumerate(v): ax.text(x + .3, i, f'{x} of 24', va='center')
+    ax.set_yticks(range(4), [r[0] for r in rows]); ax.invert_yaxis(); ax.set_xlim(0, 24); ax.set_xticks([0, 6, 12, 18, 24]); ax.tick_params(axis='y', length=0)
+    ax.set_xlabel('Analyses reporting a group difference (p < 0.05)'); ax.xaxis.grid(True, color=GRID, lw=.5); ax.set_axisbelow(True); save(fig, 'fig_real')
+
+
+if __name__ == '__main__':
+    length(); alarms(); real()

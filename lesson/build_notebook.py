@@ -18,7 +18,7 @@ people = pd.read_csv("data/people.csv")
 active, passive = people[people.group == "active"], people[people.group == "passive"]
 people[["person", "group", "connection_all_data"]]"""),
 M("""## Part 1. First look
-`connection_all_data` is a score from 0 to 1. It says how steadily the front and back of the head keep the same timing. A higher score is often read as a stronger connection.
+`connection_all_data` is a score from 0 to 1, made from each person's whole recording cut into 4-second pieces that do not overlap. It says how steadily the front and back of the head keep the same timing. A higher score is often read as a stronger connection.
 
 The **p-value** below comes from trying all 6,435 ways to split 15 people into a group of 8 and a group of 7. It is the share of splits that give a gap at least as big as the real one. Scientists often call p < 0.05 "significant"."""),
 C("""def p_value(a, b):
@@ -37,7 +37,7 @@ def compare(column, title):
     ax.set_xticks([0, 1], ["active", "passive"]); ax.set_xlim(-.6, 1.6); ax.set_ylim(0, None); ax.set_title(title); plt.show()
     print(f"active mean {a.mean():.3f}   passive mean {b.mean():.3f}   p = {p_value(a, b):.4f}")
 
-compare("connection_all_data", "Connection score, all data")"""),
+compare("connection_all_data", "Connection score, whole recording")"""),
 M("""**Stop and write 1.** Based only on this graph, would you accept the claim? How sure are you, from 0 to 100?
 
 ## Part 2. Go back to the source

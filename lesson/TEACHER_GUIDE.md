@@ -51,7 +51,7 @@ The lesson does not cover HSS-IC.B.5, because the data do not come from a random
 1. Many students will accept the claim. That is expected: the gap is large and p = 0.0002. Do not correct them yet.
 2. The middle active recording is 37.6 minutes and the middle passive recording is 2.8 minutes, about 13 times longer. The activities also differ.
 3. The score falls close to 1/√n. Passive people sit at the high end because they have few pieces. Active people sit at the low end because they have many. Real people sit somewhat above the line, more so at many pieces, because a weak steady signal or shared noise remains.
-4. Fix A: 0.200 and 0.216, p = 0.17. Fix B: 0.345 and 0.345, p = 0.99. Fix C: 15 of 15 people. So the headset detects a real brain change, the groups were alike before AI, and most of the gap came from unequal recording.
+4. Fix A: 0.200 and 0.216, p = 0.17. Fix B: 0.345 and 0.345, p = 0.99. Fix C: 15 of 15 people. So the headset detects a real brain change, this score did not differ before anyone used AI, and most of this gap came from unequal recording. (The student file has rounded scores. The full table gives p = 0.16 for Fix A.) "No longer clear" is not the same as "no difference": in a stricter test, a related score at 8-13 Hz stayed on the edge of p < 0.05.
 5. Equal groups give about 5%, which is what p < 0.05 allows. With 500 and 38 pieces, almost every experiment is a false alarm. Even 50 and 38 gives a rate far above 5%. Exact numbers change if the random seed changes.
 6. See the rubric. A strong answer says the claim is **not supported**, and also that the opposite is **not proven**.
 
@@ -60,6 +60,8 @@ The lesson does not cover HSS-IC.B.5, because the data do not come from a random
 - Call each simulated run a **trial**, so students do not confuse the number of trials with the number of people.
 - Say clearly that the no-brain simulation shows what happens when nothing is going on. It does not repeat the study.
 - Give direct teaching time to the question "When should we stop believing the no-effect model?" This step is hard for many students.
+- This lesson uses the score that recording length fools the most. Other brain scores are fooled less. Tell students this at the end of Day 4.
+- If students try many analyses, some will reach p < 0.05 by luck. With 24 analyses, about one is expected even when nothing is going on.
 - The goal is better questions, not distrust of all science. Different careful choices are not always mistakes.
 - A well-known preprint reported weaker brain *connectivity*, not lower brain activity overall, in people writing with an AI tool. This lesson uses a different dataset and does not test that preprint.
 

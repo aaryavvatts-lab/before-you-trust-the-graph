@@ -13,6 +13,21 @@ def save(fig, name):
     fig.savefig(f'figures/{name}.png', bbox_inches='tight', pad_inches=.03, metadata={'Software': None}); plt.close(fig)
 
 
+def gap():
+    d = pd.read_csv('lesson/data/people.csv'); rng = np.random.default_rng(1)
+    panels = (('connection_all_data', '(a) What students see first', 'Connection score', (0, .3)), ('minutes_recorded', '(b) What they find next', 'Minutes recorded', (0, 60)),
+              ('connection_equal_pieces', '(c) Same amount of data', 'Connection score', (0, .3)))
+    fig, axes = plt.subplots(1, 3, figsize=(7, 2.1), gridspec_kw={'wspace': .38})
+    for ax, (col, title, ylab, lim) in zip(axes, panels):
+        for i, (g, c, m) in enumerate((('active', BLUE, 'o'), ('passive', ORANGE, 's'))):
+            v = d[d.group == g][col].to_numpy(); mid = np.median(v) if col == 'minutes_recorded' else v.mean()
+            ax.plot(i + rng.uniform(-.13, .13, len(v)), v, m, color=c, ms=4.5, mew=0, alpha=.85); ax.hlines(mid, i - .25, i + .25, color=INK, lw=1.3)
+            ax.text(i + .29, mid, f'{mid:.1f}' if col == 'minutes_recorded' else f'{mid:.3f}', va='center', fontsize=7.5)
+        ax.set_xticks([0, 1], ['Active (8)', 'Passive (7)']); ax.set_xlim(-.5, 1.7); ax.set_ylim(*lim); ax.set_ylabel(ylab); ax.set_title(title, fontsize=8.5, pad=5)
+        ax.yaxis.grid(True, color=GRID, lw=.5); ax.set_axisbelow(True)
+    save(fig, 'fig_gap')
+
+
 def length():
     d = pd.read_csv('results/length_curve.csv'); p = d.groupby(['group', 'sub', 'minutes'])[['wpli', 'pieces']].mean().reset_index()
     fig, ax = plt.subplots(figsize=(3.4, 2.35))
@@ -50,4 +65,4 @@ def real():
 
 
 if __name__ == '__main__':
-    length(); alarms(); real()
+    gap(); length(); alarms(); real()

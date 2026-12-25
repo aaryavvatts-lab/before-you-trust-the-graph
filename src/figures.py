@@ -16,7 +16,7 @@ def save(fig, name):
 def gap():
     d = pd.read_csv('lesson/data/people.csv'); rng = np.random.default_rng(1)
     panels = (('connection_all_data', '(a) What students see first', 'Connection score', (0, .3)), ('minutes_recorded', '(b) What they find next', 'Minutes recorded', (0, 60)),
-              ('connection_equal_pieces', '(c) Same amount of data', 'Connection score', (0, .3)))
+              ('connection_equal_pieces', '(c) About the same amount', 'Connection score', (0, .3)))
     fig, axes = plt.subplots(1, 3, figsize=(7, 1.85), gridspec_kw={'wspace': .38})
     for ax, (col, title, ylab, lim) in zip(axes, panels):
         for i, (g, c, m) in enumerate((('active', BLUE, 'o'), ('passive', ORANGE, 's'))):
@@ -43,7 +43,7 @@ def length():
 def alarms():
     d = pd.read_csv('results/study_a_rates.csv'); d = d[(d.kind == 'false alarm') & (d.statistic == 'mean rate')]
     fig, axes = plt.subplots(1, 5, figsize=(7, 1.85), sharey=True, sharex=True, gridspec_kw={'wspace': .1})
-    for ax, (m, name) in zip(axes, (('wpli', 'wPLI'), ('coherence', 'Coherence'), ('dwpli', 'Corrected wPLI'), ('power', 'Power'), ('all 24', 'Average of all 24'))):
+    for ax, (m, name) in zip(axes, (('wpli', "wPLI (lesson's type)"), ('coherence', 'Coherence'), ('dwpli', 'Corrected wPLI'), ('power', 'Power'), ('all 24', 'Average of all 24'))):
         for s, c, k, dy in (('same activity', BLUE, 'o', -.19), ('different activity', ORANGE, 's', .19)):
             q = d[(d.measures == m) & (d.situation == s)].set_index('level').loc[CHECKS]; y = np.arange(4) + dy
             ax.hlines(y, q.lo * 100, q.hi * 100, color=c, lw=1.2); ax.plot(q.rate * 100, y, k, color=c, ms=4, mew=0, label='Same activity' if s == 'same activity' else 'Different activity (matched in the last row)')
@@ -56,7 +56,7 @@ def alarms():
 
 
 def limits():
-    d = pd.read_csv('results/study_c.csv'); fig, (a, b) = plt.subplots(1, 2, figsize=(7, 1.95), gridspec_kw={'wspace': .22, 'width_ratios': [1.25, 1]})
+    d = pd.read_csv('results/study_c.csv'); fig, (a, b) = plt.subplots(1, 2, figsize=(7, 1.78), gridspec_kw={"wspace": .22, 'width_ratios': [1.25, 1]})
     for m, c, k, name in (('lesson score', BLUE, 'o', "The lesson's score"), ('all 24', ORANGE, 's', 'Average of 24 analyses'), ('dwpli', SOFT, '^', 'Corrected wPLI')):
         q = d[(d.measures == m) & (d.group_1 == 8)].sort_values('ratio'); a.fill_between(q.ratio, q.lo * 100, q.hi * 100, color=c, alpha=.13, lw=0)
         a.plot(q.ratio, q.rate * 100, color=c, marker=k, ms=4.5, lw=1.5, mec='white', mew=.5, label=name)

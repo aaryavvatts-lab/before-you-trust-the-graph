@@ -1,0 +1,4 @@
+people 51
+1 times: this check 0.035   main result 0.056
+1.25 times: this check 0.325   main result 0.287
+2 times: this check 0.938   main result 0.913

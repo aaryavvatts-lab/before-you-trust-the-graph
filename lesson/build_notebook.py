@@ -34,7 +34,8 @@ def compare(column, title):
     a, b = active[column].to_numpy(), passive[column].to_numpy()
     fig, ax = plt.subplots(figsize=(4.5, 3))
     ax.scatter(np.zeros(len(a)), a, color="#0072B2"); ax.scatter(np.ones(len(b)), b, color="#D55E00", marker="s")
-    ax.set_xticks([0, 1], ["active", "passive"]); ax.set_xlim(-.6, 1.6); ax.set_ylim(0, None); ax.set_title(title); plt.show()
+    ax.set_xticks([0, 1], ["active", "passive"]); ax.set_xlim(-.6, 1.6)
+    ax.set_ylim(min(0, 1.3 * b.min(), 1.3 * a.min()), 1.15 * max(a.max(), b.max())); ax.set_ylabel("score"); ax.set_title(title); plt.show()
     print(f"active mean {a.mean():.3f}   passive mean {b.mean():.3f}   p = {p_value(a, b):.4f}")
 
 compare("connection_all_data", "Connection score, whole recording")"""),

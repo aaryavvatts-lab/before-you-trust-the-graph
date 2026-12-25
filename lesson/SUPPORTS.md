@@ -40,7 +40,7 @@ The score in the notebook reads too high when there are few pieces. Researchers 
 compare("corrected_connection_all_data", "Corrected score, whole recording")
 ```
 
-(The automatic scale starts at 0, so one person with a score just below 0 is not drawn.)
+(This score can fall slightly below 0 by chance. One person does.)
 
 1. Is there still a clear gap?
 2. What does that suggest about the first score?

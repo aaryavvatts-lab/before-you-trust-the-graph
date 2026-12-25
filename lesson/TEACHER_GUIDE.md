@@ -2,7 +2,7 @@
 
 **Level:** grades 9-12, in biology, statistics, computer science or a STEM elective.
 **Time:** five 45-minute lessons, or three if Parts 3 and 5 are shown as demonstrations. These times are estimates. The lesson has not yet been tried with a class.
-**Before you start:** students should know mean, scatter plot and percent. No coding experience is needed; students run cells and change numbers.
+**Before you start:** students should know mean, scatter plot and percent, and should have compared two groups of data before. GAISE II says Level C work is not suitable for students without Level A and B experience. No coding experience is needed; students run cells and change numbers.
 **Materials:** a computer that opens a Jupyter notebook in a browser or on the desktop, `student_notebook.ipynb`, `data/people.csv`, and the worksheet. The notebook needs Python with numpy, pandas and matplotlib. No headset is needed.
 
 ## What students will be able to do
@@ -20,6 +20,19 @@
 | Technology | Open data, notebook, headset quality | Students cannot find the recording lengths |
 | Engineering | Test a measuring tool with known inputs, find its limits, fix it | Students cannot tell a tool error from a brain effect |
 | Mathematics | Randomization test, 1/√n, false-alarm rate | Students cannot say how surprising a gap is |
+
+## Standards
+
+| Standard | Where in the lesson |
+|---|---|
+| NGSS Appendix F, Practice 4, grades 9-12 (p. 9): consider the limits of data analysis, such as measurement error and sample selection; compare types of data, including archived data | Parts 2 to 4 |
+| NGSS Appendix F, Practice 7, grades 9-12 (p. 13): evaluate the claims, evidence and reasoning behind explanations | Parts 1 and 6 |
+| Common Core HSS-IC.A.2 (p. 81): decide whether a model fits results, for example by simulation | Parts 3 and 5 |
+| Common Core HSS-IC.B.3 (p. 81): differences between experiments and observational studies; the role of randomization | Parts 2 and 6 |
+| Common Core HSS-IC.B.6 (p. 82): evaluate reports based on data | Part 6 |
+| GAISE II, Level C (pp. 17 and 75): bias and confounding variables in observational studies; reproducible data handling | Parts 2, 4 and 6 |
+
+The lesson does not cover HSS-IC.B.5, because the data do not come from a randomized experiment.
 
 ## Lesson plan
 
@@ -41,6 +54,14 @@
 4. Fix A: 0.200 and 0.216, p = 0.17. Fix B: 0.345 and 0.345, p = 0.99. Fix C: 15 of 15 people. So the headset detects a real brain change, the groups were alike before AI, and most of the gap came from unequal recording.
 5. Equal groups give about 5%, which is what p < 0.05 allows. With 500 and 38 pieces, almost every experiment is a false alarm. Even 50 and 38 gives a rate far above 5%. Exact numbers change if the random seed changes.
 6. See the rubric. A strong answer says the claim is **not supported**, and also that the opposite is **not proven**.
+
+## Teaching notes
+
+- Call each simulated run a **trial**, so students do not confuse the number of trials with the number of people.
+- Say clearly that the no-brain simulation shows what happens when nothing is going on. It does not repeat the study.
+- Give direct teaching time to the question "When should we stop believing the no-effect model?" This step is hard for many students.
+- The goal is better questions, not distrust of all science. Different careful choices are not always mistakes.
+- A well-known preprint reported weaker brain *connectivity*, not lower brain activity overall, in people writing with an AI tool. This lesson uses a different dataset and does not test that preprint.
 
 ## Mistakes to watch for
 

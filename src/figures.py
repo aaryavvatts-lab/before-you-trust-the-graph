@@ -43,7 +43,7 @@ def length():
 def alarms():
     d = pd.read_csv('results/study_a_rates.csv'); d = d[(d.kind == 'false alarm') & (d.statistic == 'mean rate')]
     fig, axes = plt.subplots(1, 5, figsize=(7, 2.1), sharey=True, sharex=True, gridspec_kw={'wspace': .1})
-    for ax, (m, name) in zip(axes, (('wpli', 'wPLI'), ('coherence', 'Coherence'), ('dwpli', 'Debiased wPLI'), ('power', 'Power'), ('all 24', 'All 24 analyses'))):
+    for ax, (m, name) in zip(axes, (('wpli', 'wPLI'), ('coherence', 'Coherence'), ('dwpli', 'Corrected wPLI'), ('power', 'Power'), ('all 24', 'All 24 analyses'))):
         for s, c, k, dy in (('same activity', BLUE, 'o', -.14), ('different activity', ORANGE, 's', .14)):
             q = d[(d.measures == m) & (d.situation == s)].set_index('level').loc[CHECKS]; y = np.arange(4) + dy
             ax.hlines(y, q.lo * 100, q.hi * 100, color=c, lw=1.2); ax.plot(q.rate * 100, y, k, color=c, ms=4, mew=0, label=s.capitalize())

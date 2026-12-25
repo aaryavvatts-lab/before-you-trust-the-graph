@@ -43,15 +43,15 @@ def length():
 def alarms():
     d = pd.read_csv('results/study_a_rates.csv'); d = d[(d.kind == 'false alarm') & (d.statistic == 'mean rate')]
     fig, axes = plt.subplots(1, 5, figsize=(7, 1.85), sharey=True, sharex=True, gridspec_kw={'wspace': .1})
-    for ax, (m, name) in zip(axes, (('wpli', 'wPLI'), ('coherence', 'Coherence'), ('dwpli', 'Corrected wPLI'), ('power', 'Power'), ('all 24', 'All 24 analyses'))):
+    for ax, (m, name) in zip(axes, (('wpli', 'wPLI'), ('coherence', 'Coherence'), ('dwpli', 'Corrected wPLI'), ('power', 'Power'), ('all 24', 'Average of all 24'))):
         for s, c, k, dy in (('same activity', BLUE, 'o', -.19), ('different activity', ORANGE, 's', .19)):
             q = d[(d.measures == m) & (d.situation == s)].set_index('level').loc[CHECKS]; y = np.arange(4) + dy
-            ax.hlines(y, q.lo * 100, q.hi * 100, color=c, lw=1.2); ax.plot(q.rate * 100, y, k, color=c, ms=4, mew=0, label=s.capitalize())
+            ax.hlines(y, q.lo * 100, q.hi * 100, color=c, lw=1.2); ax.plot(q.rate * 100, y, k, color=c, ms=4, mew=0, label='Same activity' if s == 'same activity' else 'Different activity (matched in the last row)')
             for yi, rate, hi in zip(y, q.rate * 100, q.hi * 100): ax.text(hi + 2.5, yi, f'{rate:.0f}%', va='center', fontsize=6.8, bbox=dict(fc='white', ec='none', pad=.4))
         ax.axvline(5, color=SOFT, lw=.8, ls='--', zorder=0); ax.set_title(name, fontsize=8.5, pad=4); ax.set_xlim(0, 106); ax.set_xticks([5, 25, 50, 75])
         for x in (25, 50, 75): ax.axvline(x, color=GRID, lw=.5, zorder=0)
         ax.tick_params(axis='y', length=0)
-    axes[0].set_yticks(range(4), NAMES); axes[0].invert_yaxis(); fig.supxlabel('False alarms (% of random group pairs with p < 0.05)', fontsize=8, y=-.08)
+    axes[0].set_yticks(range(4), NAMES); axes[0].invert_yaxis(); fig.supxlabel('False alarms (% of random group pairs with p < 0.05, averaged over the 6 analyses of each measure)', fontsize=8, y=-.08)
     fig.legend(*axes[0].get_legend_handles_labels(), frameon=False, ncol=2, loc='upper center', bbox_to_anchor=(.5, 1.1)); save(fig, 'fig_alarms')
 
 
@@ -67,7 +67,7 @@ def limits():
         b.plot(range(4), t.rate * 100, color=BLUE, marker='o', ms=4.5, lw=1.5, ls=ls, mfc=face, mec='white' if q == 2 else BLUE, mew=.5 if q == 2 else 1, label=name)
     b.set_xticks(range(4), ['5 and 5', '8 and 7', '12 and 12', '20 and 20']); b.set_xlabel('People in each group'); b.set_title("(b) Do more people help? (lesson's score)", fontsize=8.5, pad=5); b.legend(frameon=False, loc='center right', bbox_to_anchor=(1, .42), fontsize=7.5)
     for ax in (a, b):
-        ax.set_ylim(0, 104); ax.set_yticks([5, 25, 50, 75, 100]); ax.yaxis.grid(True, color=GRID, lw=.5); ax.axhline(5, color=SOFT, lw=.8, ls='--', zorder=0); ax.set_axisbelow(True)
+        ax.set_ylim(0, 104); ax.set_yticks([5, 25, 50, 75, 100]); ax.yaxis.grid(True, color=GRID, lw=.5); ax.set_axisbelow(True)
     save(fig, 'fig_limits')
 
 

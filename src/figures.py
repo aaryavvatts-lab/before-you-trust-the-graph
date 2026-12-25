@@ -62,9 +62,9 @@ def limits():
         a.plot(q.ratio, q.rate * 100, color=c, marker=k, ms=4.5, lw=1.5, mec='white', mew=.5, label=name)
     a.set_xscale('log'); a.minorticks_off(); a.set_xticks([1, 1.25, 1.5, 2, 3, 5, 10], ['1', '1.25', '1.5', '2', '3', '5', '10']); a.set_xlabel('Times as much data in group 1 as in group 2'); a.set_ylabel('False alarms (%)')
     a.set_title('(a) How unequal is too unequal?', fontsize=8.5, pad=5); a.legend(frameon=False, loc='center right', bbox_to_anchor=(1, .52), fontsize=7.5)
-    for q, c, k, name in ((1, SOFT, '^', 'Equal data'), (2, BLUE, 'o', 'Twice as much data in one group')):
-        t = d[(d.measures == 'lesson score') & (d.ratio == q)].sort_values('group_1'); b.fill_between(range(4), t.lo * 100, t.hi * 100, color=c, alpha=.13, lw=0)
-        b.plot(range(4), t.rate * 100, color=c, marker=k, ms=4.5, lw=1.5, mec='white', mew=.5, label=name)
+    for q, face, ls, name in ((2, BLUE, '-', 'Twice as much data in one group'), (1, 'white', '--', 'Equal data')):    # same score as in (a), so the same color
+        t = d[(d.measures == 'lesson score') & (d.ratio == q)].sort_values('group_1'); b.fill_between(range(4), t.lo * 100, t.hi * 100, color=BLUE, alpha=.13, lw=0)
+        b.plot(range(4), t.rate * 100, color=BLUE, marker='o', ms=4.5, lw=1.5, ls=ls, mfc=face, mec='white' if q == 2 else BLUE, mew=.5 if q == 2 else 1, label=name)
     b.set_xticks(range(4), ['5 and 5', '8 and 7', '12 and 12', '20 and 20']); b.set_xlabel('People in each group'); b.set_title("(b) Do more people help? (lesson's score)", fontsize=8.5, pad=5); b.legend(frameon=False, loc='center right', bbox_to_anchor=(1, .42), fontsize=7.5)
     for ax in (a, b):
         ax.set_ylim(0, 104); ax.set_yticks([5, 25, 50, 75, 100]); ax.yaxis.grid(True, color=GRID, lw=.5); ax.axhline(5, color=SOFT, lw=.8, ls='--', zorder=0); ax.set_axisbelow(True)

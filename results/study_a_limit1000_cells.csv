@@ -1,0 +1,1945 @@
+kind,situation,level,planted_in,strength,analysis,rate
+false alarm,different activity,none,,0,coherence|theta|2,0.09
+false alarm,different activity,none,,0,coherence|theta|4,0.079
+false alarm,different activity,none,,0,coherence|alpha|2,0.143
+false alarm,different activity,none,,0,coherence|alpha|4,0.159
+false alarm,different activity,none,,0,coherence|beta|2,0.164
+false alarm,different activity,none,,0,coherence|beta|4,0.21
+false alarm,different activity,none,,0,wpli|theta|2,0.08
+false alarm,different activity,none,,0,wpli|theta|4,0.306
+false alarm,different activity,none,,0,wpli|alpha|2,0.634
+false alarm,different activity,none,,0,wpli|alpha|4,0.94
+false alarm,different activity,none,,0,wpli|beta|2,0.668
+false alarm,different activity,none,,0,wpli|beta|4,0.957
+false alarm,different activity,none,,0,dwpli|theta|2,0.081
+false alarm,different activity,none,,0,dwpli|theta|4,0.072
+false alarm,different activity,none,,0,dwpli|alpha|2,0.144
+false alarm,different activity,none,,0,dwpli|alpha|4,0.136
+false alarm,different activity,none,,0,dwpli|beta|2,0.076
+false alarm,different activity,none,,0,dwpli|beta|4,0.072
+false alarm,different activity,none,,0,power|theta|2,0.042
+false alarm,different activity,none,,0,power|theta|4,0.041
+false alarm,different activity,none,,0,power|alpha|2,0.114
+false alarm,different activity,none,,0,power|alpha|4,0.118
+false alarm,different activity,none,,0,power|beta|2,0.049
+false alarm,different activity,none,,0,power|beta|4,0.049
+share long > short,different activity,none,,0,coherence|theta|2,0.744
+share long > short,different activity,none,,0,coherence|theta|4,0.7
+share long > short,different activity,none,,0,coherence|alpha|2,0.187
+share long > short,different activity,none,,0,coherence|alpha|4,0.167
+share long > short,different activity,none,,0,coherence|beta|2,0.177
+share long > short,different activity,none,,0,coherence|beta|4,0.118
+share long > short,different activity,none,,0,wpli|theta|2,0.333
+share long > short,different activity,none,,0,wpli|theta|4,0.108
+share long > short,different activity,none,,0,wpli|alpha|2,0.007
+share long > short,different activity,none,,0,wpli|alpha|4,0.0
+share long > short,different activity,none,,0,wpli|beta|2,0.003
+share long > short,different activity,none,,0,wpli|beta|4,0.0
+share long > short,different activity,none,,0,dwpli|theta|2,0.745
+share long > short,different activity,none,,0,dwpli|theta|4,0.734
+share long > short,different activity,none,,0,dwpli|alpha|2,0.172
+share long > short,different activity,none,,0,dwpli|alpha|4,0.182
+share long > short,different activity,none,,0,dwpli|beta|2,0.354
+share long > short,different activity,none,,0,dwpli|beta|4,0.364
+share long > short,different activity,none,,0,power|theta|2,0.428
+share long > short,different activity,none,,0,power|theta|4,0.423
+share long > short,different activity,none,,0,power|alpha|2,0.193
+share long > short,different activity,none,,0,power|alpha|4,0.19
+share long > short,different activity,none,,0,power|beta|2,0.433
+share long > short,different activity,none,,0,power|beta|4,0.432
+effect found,different activity,none,long,0.25,coherence|theta|2,0.017
+effect found,different activity,none,long,0.25,coherence|theta|4,0.01
+effect found,different activity,none,long,0.25,coherence|alpha|2,0.0
+effect found,different activity,none,long,0.25,coherence|alpha|4,0.0
+effect found,different activity,none,long,0.25,coherence|beta|2,0.002
+effect found,different activity,none,long,0.25,coherence|beta|4,0.002
+effect found,different activity,none,long,0.25,wpli|theta|2,0.004
+effect found,different activity,none,long,0.25,wpli|theta|4,0.0
+effect found,different activity,none,long,0.25,wpli|alpha|2,0.0
+effect found,different activity,none,long,0.25,wpli|alpha|4,0.0
+effect found,different activity,none,long,0.25,wpli|beta|2,0.868
+effect found,different activity,none,long,0.25,wpli|beta|4,0.561
+effect found,different activity,none,long,0.25,dwpli|theta|2,0.07
+effect found,different activity,none,long,0.25,dwpli|theta|4,0.066
+effect found,different activity,none,long,0.25,dwpli|alpha|2,0.022
+effect found,different activity,none,long,0.25,dwpli|alpha|4,0.021
+effect found,different activity,none,long,0.25,dwpli|beta|2,0.952
+effect found,different activity,none,long,0.25,dwpli|beta|4,0.959
+effect found,different activity,none,long,0.25,power|theta|2,0.021
+effect found,different activity,none,long,0.25,power|theta|4,0.02
+effect found,different activity,none,long,0.25,power|alpha|2,0.002
+effect found,different activity,none,long,0.25,power|alpha|4,0.002
+effect found,different activity,none,long,0.25,power|beta|2,0.046
+effect found,different activity,none,long,0.25,power|beta|4,0.045
+effect found,different activity,none,long,0.5,coherence|theta|2,0.0
+effect found,different activity,none,long,0.5,coherence|theta|4,0.0
+effect found,different activity,none,long,0.5,coherence|alpha|2,0.0
+effect found,different activity,none,long,0.5,coherence|alpha|4,0.0
+effect found,different activity,none,long,0.5,coherence|beta|2,0.434
+effect found,different activity,none,long,0.5,coherence|beta|4,0.377
+effect found,different activity,none,long,0.5,wpli|theta|2,0.053
+effect found,different activity,none,long,0.5,wpli|theta|4,0.002
+effect found,different activity,none,long,0.5,wpli|alpha|2,0.926
+effect found,different activity,none,long,0.5,wpli|alpha|4,0.687
+effect found,different activity,none,long,0.5,wpli|beta|2,1.0
+effect found,different activity,none,long,0.5,wpli|beta|4,1.0
+effect found,different activity,none,long,0.5,dwpli|theta|2,0.319
+effect found,different activity,none,long,0.5,dwpli|theta|4,0.302
+effect found,different activity,none,long,0.5,dwpli|alpha|2,0.908
+effect found,different activity,none,long,0.5,dwpli|alpha|4,0.907
+effect found,different activity,none,long,0.5,dwpli|beta|2,1.0
+effect found,different activity,none,long,0.5,dwpli|beta|4,1.0
+effect found,different activity,none,long,0.5,power|theta|2,0.031
+effect found,different activity,none,long,0.5,power|theta|4,0.029
+effect found,different activity,none,long,0.5,power|alpha|2,0.004
+effect found,different activity,none,long,0.5,power|alpha|4,0.003
+effect found,different activity,none,long,0.5,power|beta|2,0.104
+effect found,different activity,none,long,0.5,power|beta|4,0.103
+effect found,different activity,none,long,0.75,coherence|theta|2,0.0
+effect found,different activity,none,long,0.75,coherence|theta|4,0.0
+effect found,different activity,none,long,0.75,coherence|alpha|2,0.0
+effect found,different activity,none,long,0.75,coherence|alpha|4,0.0
+effect found,different activity,none,long,0.75,coherence|beta|2,0.999
+effect found,different activity,none,long,0.75,coherence|beta|4,0.999
+effect found,different activity,none,long,0.75,wpli|theta|2,0.689
+effect found,different activity,none,long,0.75,wpli|theta|4,0.443
+effect found,different activity,none,long,0.75,wpli|alpha|2,1.0
+effect found,different activity,none,long,0.75,wpli|alpha|4,1.0
+effect found,different activity,none,long,0.75,wpli|beta|2,1.0
+effect found,different activity,none,long,0.75,wpli|beta|4,1.0
+effect found,different activity,none,long,0.75,dwpli|theta|2,0.73
+effect found,different activity,none,long,0.75,dwpli|theta|4,0.737
+effect found,different activity,none,long,0.75,dwpli|alpha|2,1.0
+effect found,different activity,none,long,0.75,dwpli|alpha|4,1.0
+effect found,different activity,none,long,0.75,dwpli|beta|2,1.0
+effect found,different activity,none,long,0.75,dwpli|beta|4,1.0
+effect found,different activity,none,long,0.75,power|theta|2,0.055
+effect found,different activity,none,long,0.75,power|theta|4,0.056
+effect found,different activity,none,long,0.75,power|alpha|2,0.018
+effect found,different activity,none,long,0.75,power|alpha|4,0.018
+effect found,different activity,none,long,0.75,power|beta|2,0.243
+effect found,different activity,none,long,0.75,power|beta|4,0.239
+effect found,different activity,none,long,1.0,coherence|theta|2,0.0
+effect found,different activity,none,long,1.0,coherence|theta|4,0.0
+effect found,different activity,none,long,1.0,coherence|alpha|2,0.0
+effect found,different activity,none,long,1.0,coherence|alpha|4,0.0
+effect found,different activity,none,long,1.0,coherence|beta|2,1.0
+effect found,different activity,none,long,1.0,coherence|beta|4,1.0
+effect found,different activity,none,long,1.0,wpli|theta|2,0.99
+effect found,different activity,none,long,1.0,wpli|theta|4,0.97
+effect found,different activity,none,long,1.0,wpli|alpha|2,1.0
+effect found,different activity,none,long,1.0,wpli|alpha|4,1.0
+effect found,different activity,none,long,1.0,wpli|beta|2,1.0
+effect found,different activity,none,long,1.0,wpli|beta|4,1.0
+effect found,different activity,none,long,1.0,dwpli|theta|2,0.981
+effect found,different activity,none,long,1.0,dwpli|theta|4,0.976
+effect found,different activity,none,long,1.0,dwpli|alpha|2,1.0
+effect found,different activity,none,long,1.0,dwpli|alpha|4,1.0
+effect found,different activity,none,long,1.0,dwpli|beta|2,1.0
+effect found,different activity,none,long,1.0,dwpli|beta|4,1.0
+effect found,different activity,none,long,1.0,power|theta|2,0.098
+effect found,different activity,none,long,1.0,power|theta|4,0.101
+effect found,different activity,none,long,1.0,power|alpha|2,0.038
+effect found,different activity,none,long,1.0,power|alpha|4,0.036
+effect found,different activity,none,long,1.0,power|beta|2,0.433
+effect found,different activity,none,long,1.0,power|beta|4,0.43
+effect found,different activity,none,short,0.25,coherence|theta|2,0.001
+effect found,different activity,none,short,0.25,coherence|theta|4,0.001
+effect found,different activity,none,short,0.25,coherence|alpha|2,0.023
+effect found,different activity,none,short,0.25,coherence|alpha|4,0.027
+effect found,different activity,none,short,0.25,coherence|beta|2,0.234
+effect found,different activity,none,short,0.25,coherence|beta|4,0.288
+effect found,different activity,none,short,0.25,wpli|theta|2,0.076
+effect found,different activity,none,short,0.25,wpli|theta|4,0.282
+effect found,different activity,none,short,0.25,wpli|alpha|2,0.845
+effect found,different activity,none,short,0.25,wpli|alpha|4,0.983
+effect found,different activity,none,short,0.25,wpli|beta|2,1.0
+effect found,different activity,none,short,0.25,wpli|beta|4,1.0
+effect found,different activity,none,short,0.25,dwpli|theta|2,0.003
+effect found,different activity,none,short,0.25,dwpli|theta|4,0.007
+effect found,different activity,none,short,0.25,dwpli|alpha|2,0.285
+effect found,different activity,none,short,0.25,dwpli|alpha|4,0.273
+effect found,different activity,none,short,0.25,dwpli|beta|2,0.992
+effect found,different activity,none,short,0.25,dwpli|beta|4,0.992
+effect found,different activity,none,short,0.25,power|theta|2,0.024
+effect found,different activity,none,short,0.25,power|theta|4,0.026
+effect found,different activity,none,short,0.25,power|alpha|2,0.129
+effect found,different activity,none,short,0.25,power|alpha|4,0.134
+effect found,different activity,none,short,0.25,power|beta|2,0.047
+effect found,different activity,none,short,0.25,power|beta|4,0.047
+effect found,different activity,none,short,0.5,coherence|theta|2,0.0
+effect found,different activity,none,short,0.5,coherence|theta|4,0.0
+effect found,different activity,none,short,0.5,coherence|alpha|2,0.002
+effect found,different activity,none,short,0.5,coherence|alpha|4,0.002
+effect found,different activity,none,short,0.5,coherence|beta|2,0.925
+effect found,different activity,none,short,0.5,coherence|beta|4,0.938
+effect found,different activity,none,short,0.5,wpli|theta|2,0.247
+effect found,different activity,none,short,0.5,wpli|theta|4,0.441
+effect found,different activity,none,short,0.5,wpli|alpha|2,1.0
+effect found,different activity,none,short,0.5,wpli|alpha|4,1.0
+effect found,different activity,none,short,0.5,wpli|beta|2,1.0
+effect found,different activity,none,short,0.5,wpli|beta|4,1.0
+effect found,different activity,none,short,0.5,dwpli|theta|2,0.051
+effect found,different activity,none,short,0.5,dwpli|theta|4,0.055
+effect found,different activity,none,short,0.5,dwpli|alpha|2,0.998
+effect found,different activity,none,short,0.5,dwpli|alpha|4,0.998
+effect found,different activity,none,short,0.5,dwpli|beta|2,1.0
+effect found,different activity,none,short,0.5,dwpli|beta|4,1.0
+effect found,different activity,none,short,0.5,power|theta|2,0.04
+effect found,different activity,none,short,0.5,power|theta|4,0.042
+effect found,different activity,none,short,0.5,power|alpha|2,0.167
+effect found,different activity,none,short,0.5,power|alpha|4,0.168
+effect found,different activity,none,short,0.5,power|beta|2,0.128
+effect found,different activity,none,short,0.5,power|beta|4,0.129
+effect found,different activity,none,short,0.75,coherence|theta|2,0.0
+effect found,different activity,none,short,0.75,coherence|theta|4,0.0
+effect found,different activity,none,short,0.75,coherence|alpha|2,0.0
+effect found,different activity,none,short,0.75,coherence|alpha|4,0.0
+effect found,different activity,none,short,0.75,coherence|beta|2,1.0
+effect found,different activity,none,short,0.75,coherence|beta|4,1.0
+effect found,different activity,none,short,0.75,wpli|theta|2,0.729
+effect found,different activity,none,short,0.75,wpli|theta|4,0.824
+effect found,different activity,none,short,0.75,wpli|alpha|2,1.0
+effect found,different activity,none,short,0.75,wpli|alpha|4,1.0
+effect found,different activity,none,short,0.75,wpli|beta|2,1.0
+effect found,different activity,none,short,0.75,wpli|beta|4,1.0
+effect found,different activity,none,short,0.75,dwpli|theta|2,0.372
+effect found,different activity,none,short,0.75,dwpli|theta|4,0.393
+effect found,different activity,none,short,0.75,dwpli|alpha|2,1.0
+effect found,different activity,none,short,0.75,dwpli|alpha|4,1.0
+effect found,different activity,none,short,0.75,dwpli|beta|2,1.0
+effect found,different activity,none,short,0.75,dwpli|beta|4,1.0
+effect found,different activity,none,short,0.75,power|theta|2,0.073
+effect found,different activity,none,short,0.75,power|theta|4,0.077
+effect found,different activity,none,short,0.75,power|alpha|2,0.251
+effect found,different activity,none,short,0.75,power|alpha|4,0.256
+effect found,different activity,none,short,0.75,power|beta|2,0.331
+effect found,different activity,none,short,0.75,power|beta|4,0.332
+effect found,different activity,none,short,1.0,coherence|theta|2,0.0
+effect found,different activity,none,short,1.0,coherence|theta|4,0.0
+effect found,different activity,none,short,1.0,coherence|alpha|2,0.0
+effect found,different activity,none,short,1.0,coherence|alpha|4,0.0
+effect found,different activity,none,short,1.0,coherence|beta|2,1.0
+effect found,different activity,none,short,1.0,coherence|beta|4,1.0
+effect found,different activity,none,short,1.0,wpli|theta|2,0.977
+effect found,different activity,none,short,1.0,wpli|theta|4,0.984
+effect found,different activity,none,short,1.0,wpli|alpha|2,1.0
+effect found,different activity,none,short,1.0,wpli|alpha|4,1.0
+effect found,different activity,none,short,1.0,wpli|beta|2,1.0
+effect found,different activity,none,short,1.0,wpli|beta|4,1.0
+effect found,different activity,none,short,1.0,dwpli|theta|2,0.857
+effect found,different activity,none,short,1.0,dwpli|theta|4,0.856
+effect found,different activity,none,short,1.0,dwpli|alpha|2,1.0
+effect found,different activity,none,short,1.0,dwpli|alpha|4,1.0
+effect found,different activity,none,short,1.0,dwpli|beta|2,1.0
+effect found,different activity,none,short,1.0,dwpli|beta|4,1.0
+effect found,different activity,none,short,1.0,power|theta|2,0.136
+effect found,different activity,none,short,1.0,power|theta|4,0.141
+effect found,different activity,none,short,1.0,power|alpha|2,0.355
+effect found,different activity,none,short,1.0,power|alpha|4,0.357
+effect found,different activity,none,short,1.0,power|beta|2,0.591
+effect found,different activity,none,short,1.0,power|beta|4,0.591
+false alarm,different activity,separate pieces,,0,coherence|theta|2,0.084
+false alarm,different activity,separate pieces,,0,coherence|theta|4,0.07
+false alarm,different activity,separate pieces,,0,coherence|alpha|2,0.156
+false alarm,different activity,separate pieces,,0,coherence|alpha|4,0.214
+false alarm,different activity,separate pieces,,0,coherence|beta|2,0.203
+false alarm,different activity,separate pieces,,0,coherence|beta|4,0.316
+false alarm,different activity,separate pieces,,0,wpli|theta|2,0.248
+false alarm,different activity,separate pieces,,0,wpli|theta|4,0.557
+false alarm,different activity,separate pieces,,0,wpli|alpha|2,0.934
+false alarm,different activity,separate pieces,,0,wpli|alpha|4,0.999
+false alarm,different activity,separate pieces,,0,wpli|beta|2,0.927
+false alarm,different activity,separate pieces,,0,wpli|beta|4,1.0
+false alarm,different activity,separate pieces,,0,dwpli|theta|2,0.105
+false alarm,different activity,separate pieces,,0,dwpli|theta|4,0.129
+false alarm,different activity,separate pieces,,0,dwpli|alpha|2,0.091
+false alarm,different activity,separate pieces,,0,dwpli|alpha|4,0.078
+false alarm,different activity,separate pieces,,0,dwpli|beta|2,0.058
+false alarm,different activity,separate pieces,,0,dwpli|beta|4,0.06
+false alarm,different activity,separate pieces,,0,power|theta|2,0.04
+false alarm,different activity,separate pieces,,0,power|theta|4,0.041
+false alarm,different activity,separate pieces,,0,power|alpha|2,0.116
+false alarm,different activity,separate pieces,,0,power|alpha|4,0.12
+false alarm,different activity,separate pieces,,0,power|beta|2,0.047
+false alarm,different activity,separate pieces,,0,power|beta|4,0.048
+share long > short,different activity,separate pieces,,0,coherence|theta|2,0.725
+share long > short,different activity,separate pieces,,0,coherence|theta|4,0.67
+share long > short,different activity,separate pieces,,0,coherence|alpha|2,0.17
+share long > short,different activity,separate pieces,,0,coherence|alpha|4,0.125
+share long > short,different activity,separate pieces,,0,coherence|beta|2,0.125
+share long > short,different activity,separate pieces,,0,coherence|beta|4,0.072
+share long > short,different activity,separate pieces,,0,wpli|theta|2,0.143
+share long > short,different activity,separate pieces,,0,wpli|theta|4,0.019
+share long > short,different activity,separate pieces,,0,wpli|alpha|2,0.0
+share long > short,different activity,separate pieces,,0,wpli|alpha|4,0.0
+share long > short,different activity,separate pieces,,0,wpli|beta|2,0.0
+share long > short,different activity,separate pieces,,0,wpli|beta|4,0.0
+share long > short,different activity,separate pieces,,0,dwpli|theta|2,0.805
+share long > short,different activity,separate pieces,,0,dwpli|theta|4,0.801
+share long > short,different activity,separate pieces,,0,dwpli|alpha|2,0.242
+share long > short,different activity,separate pieces,,0,dwpli|alpha|4,0.324
+share long > short,different activity,separate pieces,,0,dwpli|beta|2,0.424
+share long > short,different activity,separate pieces,,0,dwpli|beta|4,0.507
+share long > short,different activity,separate pieces,,0,power|theta|2,0.448
+share long > short,different activity,separate pieces,,0,power|theta|4,0.441
+share long > short,different activity,separate pieces,,0,power|alpha|2,0.192
+share long > short,different activity,separate pieces,,0,power|alpha|4,0.187
+share long > short,different activity,separate pieces,,0,power|beta|2,0.43
+share long > short,different activity,separate pieces,,0,power|beta|4,0.428
+effect found,different activity,separate pieces,long,0.25,coherence|theta|2,0.012
+effect found,different activity,separate pieces,long,0.25,coherence|theta|4,0.009
+effect found,different activity,separate pieces,long,0.25,coherence|alpha|2,0.0
+effect found,different activity,separate pieces,long,0.25,coherence|alpha|4,0.0
+effect found,different activity,separate pieces,long,0.25,coherence|beta|2,0.002
+effect found,different activity,separate pieces,long,0.25,coherence|beta|4,0.0
+effect found,different activity,separate pieces,long,0.25,wpli|theta|2,0.0
+effect found,different activity,separate pieces,long,0.25,wpli|theta|4,0.0
+effect found,different activity,separate pieces,long,0.25,wpli|alpha|2,0.0
+effect found,different activity,separate pieces,long,0.25,wpli|alpha|4,0.0
+effect found,different activity,separate pieces,long,0.25,wpli|beta|2,0.61
+effect found,different activity,separate pieces,long,0.25,wpli|beta|4,0.134
+effect found,different activity,separate pieces,long,0.25,dwpli|theta|2,0.094
+effect found,different activity,separate pieces,long,0.25,dwpli|theta|4,0.12
+effect found,different activity,separate pieces,long,0.25,dwpli|alpha|2,0.039
+effect found,different activity,separate pieces,long,0.25,dwpli|alpha|4,0.056
+effect found,different activity,separate pieces,long,0.25,dwpli|beta|2,0.958
+effect found,different activity,separate pieces,long,0.25,dwpli|beta|4,0.973
+effect found,different activity,separate pieces,long,0.25,power|theta|2,0.023
+effect found,different activity,separate pieces,long,0.25,power|theta|4,0.023
+effect found,different activity,separate pieces,long,0.25,power|alpha|2,0.002
+effect found,different activity,separate pieces,long,0.25,power|alpha|4,0.002
+effect found,different activity,separate pieces,long,0.25,power|beta|2,0.045
+effect found,different activity,separate pieces,long,0.25,power|beta|4,0.045
+effect found,different activity,separate pieces,long,0.5,coherence|theta|2,0.0
+effect found,different activity,separate pieces,long,0.5,coherence|theta|4,0.0
+effect found,different activity,separate pieces,long,0.5,coherence|alpha|2,0.0
+effect found,different activity,separate pieces,long,0.5,coherence|alpha|4,0.0
+effect found,different activity,separate pieces,long,0.5,coherence|beta|2,0.38
+effect found,different activity,separate pieces,long,0.5,coherence|beta|4,0.29
+effect found,different activity,separate pieces,long,0.5,wpli|theta|2,0.004
+effect found,different activity,separate pieces,long,0.5,wpli|theta|4,0.0
+effect found,different activity,separate pieces,long,0.5,wpli|alpha|2,0.747
+effect found,different activity,separate pieces,long,0.5,wpli|alpha|4,0.172
+effect found,different activity,separate pieces,long,0.5,wpli|beta|2,1.0
+effect found,different activity,separate pieces,long,0.5,wpli|beta|4,1.0
+effect found,different activity,separate pieces,long,0.5,dwpli|theta|2,0.317
+effect found,different activity,separate pieces,long,0.5,dwpli|theta|4,0.406
+effect found,different activity,separate pieces,long,0.5,dwpli|alpha|2,0.932
+effect found,different activity,separate pieces,long,0.5,dwpli|alpha|4,0.934
+effect found,different activity,separate pieces,long,0.5,dwpli|beta|2,1.0
+effect found,different activity,separate pieces,long,0.5,dwpli|beta|4,1.0
+effect found,different activity,separate pieces,long,0.5,power|theta|2,0.034
+effect found,different activity,separate pieces,long,0.5,power|theta|4,0.037
+effect found,different activity,separate pieces,long,0.5,power|alpha|2,0.003
+effect found,different activity,separate pieces,long,0.5,power|alpha|4,0.003
+effect found,different activity,separate pieces,long,0.5,power|beta|2,0.106
+effect found,different activity,separate pieces,long,0.5,power|beta|4,0.104
+effect found,different activity,separate pieces,long,0.75,coherence|theta|2,0.0
+effect found,different activity,separate pieces,long,0.75,coherence|theta|4,0.0
+effect found,different activity,separate pieces,long,0.75,coherence|alpha|2,0.0
+effect found,different activity,separate pieces,long,0.75,coherence|alpha|4,0.0
+effect found,different activity,separate pieces,long,0.75,coherence|beta|2,0.999
+effect found,different activity,separate pieces,long,0.75,coherence|beta|4,0.997
+effect found,different activity,separate pieces,long,0.75,wpli|theta|2,0.409
+effect found,different activity,separate pieces,long,0.75,wpli|theta|4,0.062
+effect found,different activity,separate pieces,long,0.75,wpli|alpha|2,1.0
+effect found,different activity,separate pieces,long,0.75,wpli|alpha|4,1.0
+effect found,different activity,separate pieces,long,0.75,wpli|beta|2,1.0
+effect found,different activity,separate pieces,long,0.75,wpli|beta|4,1.0
+effect found,different activity,separate pieces,long,0.75,dwpli|theta|2,0.812
+effect found,different activity,separate pieces,long,0.75,dwpli|theta|4,0.758
+effect found,different activity,separate pieces,long,0.75,dwpli|alpha|2,1.0
+effect found,different activity,separate pieces,long,0.75,dwpli|alpha|4,1.0
+effect found,different activity,separate pieces,long,0.75,dwpli|beta|2,1.0
+effect found,different activity,separate pieces,long,0.75,dwpli|beta|4,1.0
+effect found,different activity,separate pieces,long,0.75,power|theta|2,0.06
+effect found,different activity,separate pieces,long,0.75,power|theta|4,0.062
+effect found,different activity,separate pieces,long,0.75,power|alpha|2,0.021
+effect found,different activity,separate pieces,long,0.75,power|alpha|4,0.017
+effect found,different activity,separate pieces,long,0.75,power|beta|2,0.24
+effect found,different activity,separate pieces,long,0.75,power|beta|4,0.242
+effect found,different activity,separate pieces,long,1.0,coherence|theta|2,0.0
+effect found,different activity,separate pieces,long,1.0,coherence|theta|4,0.0
+effect found,different activity,separate pieces,long,1.0,coherence|alpha|2,0.0
+effect found,different activity,separate pieces,long,1.0,coherence|alpha|4,0.0
+effect found,different activity,separate pieces,long,1.0,coherence|beta|2,1.0
+effect found,different activity,separate pieces,long,1.0,coherence|beta|4,1.0
+effect found,different activity,separate pieces,long,1.0,wpli|theta|2,0.987
+effect found,different activity,separate pieces,long,1.0,wpli|theta|4,0.818
+effect found,different activity,separate pieces,long,1.0,wpli|alpha|2,1.0
+effect found,different activity,separate pieces,long,1.0,wpli|alpha|4,1.0
+effect found,different activity,separate pieces,long,1.0,wpli|beta|2,1.0
+effect found,different activity,separate pieces,long,1.0,wpli|beta|4,1.0
+effect found,different activity,separate pieces,long,1.0,dwpli|theta|2,0.998
+effect found,different activity,separate pieces,long,1.0,dwpli|theta|4,0.977
+effect found,different activity,separate pieces,long,1.0,dwpli|alpha|2,1.0
+effect found,different activity,separate pieces,long,1.0,dwpli|alpha|4,1.0
+effect found,different activity,separate pieces,long,1.0,dwpli|beta|2,1.0
+effect found,different activity,separate pieces,long,1.0,dwpli|beta|4,1.0
+effect found,different activity,separate pieces,long,1.0,power|theta|2,0.101
+effect found,different activity,separate pieces,long,1.0,power|theta|4,0.1
+effect found,different activity,separate pieces,long,1.0,power|alpha|2,0.037
+effect found,different activity,separate pieces,long,1.0,power|alpha|4,0.032
+effect found,different activity,separate pieces,long,1.0,power|beta|2,0.429
+effect found,different activity,separate pieces,long,1.0,power|beta|4,0.429
+effect found,different activity,separate pieces,short,0.25,coherence|theta|2,0.001
+effect found,different activity,separate pieces,short,0.25,coherence|theta|4,0.001
+effect found,different activity,separate pieces,short,0.25,coherence|alpha|2,0.03
+effect found,different activity,separate pieces,short,0.25,coherence|alpha|4,0.05
+effect found,different activity,separate pieces,short,0.25,coherence|beta|2,0.273
+effect found,different activity,separate pieces,short,0.25,coherence|beta|4,0.393
+effect found,different activity,separate pieces,short,0.25,wpli|theta|2,0.232
+effect found,different activity,separate pieces,short,0.25,wpli|theta|4,0.525
+effect found,different activity,separate pieces,short,0.25,wpli|alpha|2,0.982
+effect found,different activity,separate pieces,short,0.25,wpli|alpha|4,1.0
+effect found,different activity,separate pieces,short,0.25,wpli|beta|2,1.0
+effect found,different activity,separate pieces,short,0.25,wpli|beta|4,1.0
+effect found,different activity,separate pieces,short,0.25,dwpli|theta|2,0.003
+effect found,different activity,separate pieces,short,0.25,dwpli|theta|4,0.002
+effect found,different activity,separate pieces,short,0.25,dwpli|alpha|2,0.193
+effect found,different activity,separate pieces,short,0.25,dwpli|alpha|4,0.154
+effect found,different activity,separate pieces,short,0.25,dwpli|beta|2,0.984
+effect found,different activity,separate pieces,short,0.25,dwpli|beta|4,0.982
+effect found,different activity,separate pieces,short,0.25,power|theta|2,0.023
+effect found,different activity,separate pieces,short,0.25,power|theta|4,0.022
+effect found,different activity,separate pieces,short,0.25,power|alpha|2,0.129
+effect found,different activity,separate pieces,short,0.25,power|alpha|4,0.139
+effect found,different activity,separate pieces,short,0.25,power|beta|2,0.047
+effect found,different activity,separate pieces,short,0.25,power|beta|4,0.048
+effect found,different activity,separate pieces,short,0.5,coherence|theta|2,0.0
+effect found,different activity,separate pieces,short,0.5,coherence|theta|4,0.0
+effect found,different activity,separate pieces,short,0.5,coherence|alpha|2,0.002
+effect found,different activity,separate pieces,short,0.5,coherence|alpha|4,0.004
+effect found,different activity,separate pieces,short,0.5,coherence|beta|2,0.934
+effect found,different activity,separate pieces,short,0.5,coherence|beta|4,0.965
+effect found,different activity,separate pieces,short,0.5,wpli|theta|2,0.379
+effect found,different activity,separate pieces,short,0.5,wpli|theta|4,0.671
+effect found,different activity,separate pieces,short,0.5,wpli|alpha|2,1.0
+effect found,different activity,separate pieces,short,0.5,wpli|alpha|4,1.0
+effect found,different activity,separate pieces,short,0.5,wpli|beta|2,1.0
+effect found,different activity,separate pieces,short,0.5,wpli|beta|4,1.0
+effect found,different activity,separate pieces,short,0.5,dwpli|theta|2,0.034
+effect found,different activity,separate pieces,short,0.5,dwpli|theta|4,0.032
+effect found,different activity,separate pieces,short,0.5,dwpli|alpha|2,0.993
+effect found,different activity,separate pieces,short,0.5,dwpli|alpha|4,0.982
+effect found,different activity,separate pieces,short,0.5,dwpli|beta|2,1.0
+effect found,different activity,separate pieces,short,0.5,dwpli|beta|4,1.0
+effect found,different activity,separate pieces,short,0.5,power|theta|2,0.036
+effect found,different activity,separate pieces,short,0.5,power|theta|4,0.036
+effect found,different activity,separate pieces,short,0.5,power|alpha|2,0.165
+effect found,different activity,separate pieces,short,0.5,power|alpha|4,0.174
+effect found,different activity,separate pieces,short,0.5,power|beta|2,0.129
+effect found,different activity,separate pieces,short,0.5,power|beta|4,0.127
+effect found,different activity,separate pieces,short,0.75,coherence|theta|2,0.0
+effect found,different activity,separate pieces,short,0.75,coherence|theta|4,0.0
+effect found,different activity,separate pieces,short,0.75,coherence|alpha|2,0.0
+effect found,different activity,separate pieces,short,0.75,coherence|alpha|4,0.001
+effect found,different activity,separate pieces,short,0.75,coherence|beta|2,1.0
+effect found,different activity,separate pieces,short,0.75,coherence|beta|4,1.0
+effect found,different activity,separate pieces,short,0.75,wpli|theta|2,0.782
+effect found,different activity,separate pieces,short,0.75,wpli|theta|4,0.907
+effect found,different activity,separate pieces,short,0.75,wpli|alpha|2,1.0
+effect found,different activity,separate pieces,short,0.75,wpli|alpha|4,1.0
+effect found,different activity,separate pieces,short,0.75,wpli|beta|2,1.0
+effect found,different activity,separate pieces,short,0.75,wpli|beta|4,1.0
+effect found,different activity,separate pieces,short,0.75,dwpli|theta|2,0.332
+effect found,different activity,separate pieces,short,0.75,dwpli|theta|4,0.283
+effect found,different activity,separate pieces,short,0.75,dwpli|alpha|2,1.0
+effect found,different activity,separate pieces,short,0.75,dwpli|alpha|4,1.0
+effect found,different activity,separate pieces,short,0.75,dwpli|beta|2,1.0
+effect found,different activity,separate pieces,short,0.75,dwpli|beta|4,1.0
+effect found,different activity,separate pieces,short,0.75,power|theta|2,0.06
+effect found,different activity,separate pieces,short,0.75,power|theta|4,0.068
+effect found,different activity,separate pieces,short,0.75,power|alpha|2,0.247
+effect found,different activity,separate pieces,short,0.75,power|alpha|4,0.26
+effect found,different activity,separate pieces,short,0.75,power|beta|2,0.334
+effect found,different activity,separate pieces,short,0.75,power|beta|4,0.333
+effect found,different activity,separate pieces,short,1.0,coherence|theta|2,0.0
+effect found,different activity,separate pieces,short,1.0,coherence|theta|4,0.0
+effect found,different activity,separate pieces,short,1.0,coherence|alpha|2,0.0
+effect found,different activity,separate pieces,short,1.0,coherence|alpha|4,0.002
+effect found,different activity,separate pieces,short,1.0,coherence|beta|2,1.0
+effect found,different activity,separate pieces,short,1.0,coherence|beta|4,1.0
+effect found,different activity,separate pieces,short,1.0,wpli|theta|2,0.978
+effect found,different activity,separate pieces,short,1.0,wpli|theta|4,0.995
+effect found,different activity,separate pieces,short,1.0,wpli|alpha|2,1.0
+effect found,different activity,separate pieces,short,1.0,wpli|alpha|4,1.0
+effect found,different activity,separate pieces,short,1.0,wpli|beta|2,1.0
+effect found,different activity,separate pieces,short,1.0,wpli|beta|4,1.0
+effect found,different activity,separate pieces,short,1.0,dwpli|theta|2,0.816
+effect found,different activity,separate pieces,short,1.0,dwpli|theta|4,0.787
+effect found,different activity,separate pieces,short,1.0,dwpli|alpha|2,1.0
+effect found,different activity,separate pieces,short,1.0,dwpli|alpha|4,1.0
+effect found,different activity,separate pieces,short,1.0,dwpli|beta|2,1.0
+effect found,different activity,separate pieces,short,1.0,dwpli|beta|4,1.0
+effect found,different activity,separate pieces,short,1.0,power|theta|2,0.128
+effect found,different activity,separate pieces,short,1.0,power|theta|4,0.132
+effect found,different activity,separate pieces,short,1.0,power|alpha|2,0.352
+effect found,different activity,separate pieces,short,1.0,power|alpha|4,0.359
+effect found,different activity,separate pieces,short,1.0,power|beta|2,0.592
+effect found,different activity,separate pieces,short,1.0,power|beta|4,0.596
+false alarm,different activity,same amount,,0,coherence|theta|2,0.105
+false alarm,different activity,same amount,,0,coherence|theta|4,0.152
+false alarm,different activity,same amount,,0,coherence|alpha|2,0.101
+false alarm,different activity,same amount,,0,coherence|alpha|4,0.137
+false alarm,different activity,same amount,,0,coherence|beta|2,0.104
+false alarm,different activity,same amount,,0,coherence|beta|4,0.112
+false alarm,different activity,same amount,,0,wpli|theta|2,0.113
+false alarm,different activity,same amount,,0,wpli|theta|4,0.125
+false alarm,different activity,same amount,,0,wpli|alpha|2,0.05
+false alarm,different activity,same amount,,0,wpli|alpha|4,0.096
+false alarm,different activity,same amount,,0,wpli|beta|2,0.053
+false alarm,different activity,same amount,,0,wpli|beta|4,0.054
+false alarm,different activity,same amount,,0,dwpli|theta|2,0.075
+false alarm,different activity,same amount,,0,dwpli|theta|4,0.09
+false alarm,different activity,same amount,,0,dwpli|alpha|2,0.119
+false alarm,different activity,same amount,,0,dwpli|alpha|4,0.121
+false alarm,different activity,same amount,,0,dwpli|beta|2,0.071
+false alarm,different activity,same amount,,0,dwpli|beta|4,0.07
+false alarm,different activity,same amount,,0,power|theta|2,0.039
+false alarm,different activity,same amount,,0,power|theta|4,0.045
+false alarm,different activity,same amount,,0,power|alpha|2,0.105
+false alarm,different activity,same amount,,0,power|alpha|4,0.139
+false alarm,different activity,same amount,,0,power|beta|2,0.045
+false alarm,different activity,same amount,,0,power|beta|4,0.048
+share long > short,different activity,same amount,,0,coherence|theta|2,0.806
+share long > short,different activity,same amount,,0,coherence|theta|4,0.849
+share long > short,different activity,same amount,,0,coherence|alpha|2,0.266
+share long > short,different activity,same amount,,0,coherence|alpha|4,0.207
+share long > short,different activity,same amount,,0,coherence|beta|2,0.271
+share long > short,different activity,same amount,,0,coherence|beta|4,0.261
+share long > short,different activity,same amount,,0,wpli|theta|2,0.791
+share long > short,different activity,same amount,,0,wpli|theta|4,0.799
+share long > short,different activity,same amount,,0,wpli|alpha|2,0.378
+share long > short,different activity,same amount,,0,wpli|alpha|4,0.299
+share long > short,different activity,same amount,,0,wpli|beta|2,0.571
+share long > short,different activity,same amount,,0,wpli|beta|4,0.571
+share long > short,different activity,same amount,,0,dwpli|theta|2,0.738
+share long > short,different activity,same amount,,0,dwpli|theta|4,0.761
+share long > short,different activity,same amount,,0,dwpli|alpha|2,0.186
+share long > short,different activity,same amount,,0,dwpli|alpha|4,0.186
+share long > short,different activity,same amount,,0,dwpli|beta|2,0.36
+share long > short,different activity,same amount,,0,dwpli|beta|4,0.371
+share long > short,different activity,same amount,,0,power|theta|2,0.447
+share long > short,different activity,same amount,,0,power|theta|4,0.425
+share long > short,different activity,same amount,,0,power|alpha|2,0.206
+share long > short,different activity,same amount,,0,power|alpha|4,0.171
+share long > short,different activity,same amount,,0,power|beta|2,0.439
+share long > short,different activity,same amount,,0,power|beta|4,0.419
+effect found,different activity,same amount,long,0.25,coherence|theta|2,0.023
+effect found,different activity,same amount,long,0.25,coherence|theta|4,0.036
+effect found,different activity,same amount,long,0.25,coherence|alpha|2,0.001
+effect found,different activity,same amount,long,0.25,coherence|alpha|4,0.001
+effect found,different activity,same amount,long,0.25,coherence|beta|2,0.006
+effect found,different activity,same amount,long,0.25,coherence|beta|4,0.003
+effect found,different activity,same amount,long,0.25,wpli|theta|2,0.097
+effect found,different activity,same amount,long,0.25,wpli|theta|4,0.098
+effect found,different activity,same amount,long,0.25,wpli|alpha|2,0.03
+effect found,different activity,same amount,long,0.25,wpli|alpha|4,0.012
+effect found,different activity,same amount,long,0.25,wpli|beta|2,0.973
+effect found,different activity,same amount,long,0.25,wpli|beta|4,0.958
+effect found,different activity,same amount,long,0.25,dwpli|theta|2,0.059
+effect found,different activity,same amount,long,0.25,dwpli|theta|4,0.083
+effect found,different activity,same amount,long,0.25,dwpli|alpha|2,0.017
+effect found,different activity,same amount,long,0.25,dwpli|alpha|4,0.017
+effect found,different activity,same amount,long,0.25,dwpli|beta|2,0.939
+effect found,different activity,same amount,long,0.25,dwpli|beta|4,0.944
+effect found,different activity,same amount,long,0.25,power|theta|2,0.022
+effect found,different activity,same amount,long,0.25,power|theta|4,0.022
+effect found,different activity,same amount,long,0.25,power|alpha|2,0.002
+effect found,different activity,same amount,long,0.25,power|alpha|4,0.002
+effect found,different activity,same amount,long,0.25,power|beta|2,0.045
+effect found,different activity,same amount,long,0.25,power|beta|4,0.039
+effect found,different activity,same amount,long,0.5,coherence|theta|2,0.0
+effect found,different activity,same amount,long,0.5,coherence|theta|4,0.0
+effect found,different activity,same amount,long,0.5,coherence|alpha|2,0.0
+effect found,different activity,same amount,long,0.5,coherence|alpha|4,0.0
+effect found,different activity,same amount,long,0.5,coherence|beta|2,0.471
+effect found,different activity,same amount,long,0.5,coherence|beta|4,0.463
+effect found,different activity,same amount,long,0.5,wpli|theta|2,0.259
+effect found,different activity,same amount,long,0.5,wpli|theta|4,0.258
+effect found,different activity,same amount,long,0.5,wpli|alpha|2,0.944
+effect found,different activity,same amount,long,0.5,wpli|alpha|4,0.848
+effect found,different activity,same amount,long,0.5,wpli|beta|2,1.0
+effect found,different activity,same amount,long,0.5,wpli|beta|4,1.0
+effect found,different activity,same amount,long,0.5,dwpli|theta|2,0.22
+effect found,different activity,same amount,long,0.5,dwpli|theta|4,0.28
+effect found,different activity,same amount,long,0.5,dwpli|alpha|2,0.831
+effect found,different activity,same amount,long,0.5,dwpli|alpha|4,0.793
+effect found,different activity,same amount,long,0.5,dwpli|beta|2,1.0
+effect found,different activity,same amount,long,0.5,dwpli|beta|4,1.0
+effect found,different activity,same amount,long,0.5,power|theta|2,0.034
+effect found,different activity,same amount,long,0.5,power|theta|4,0.036
+effect found,different activity,same amount,long,0.5,power|alpha|2,0.004
+effect found,different activity,same amount,long,0.5,power|alpha|4,0.004
+effect found,different activity,same amount,long,0.5,power|beta|2,0.111
+effect found,different activity,same amount,long,0.5,power|beta|4,0.095
+effect found,different activity,same amount,long,0.75,coherence|theta|2,0.0
+effect found,different activity,same amount,long,0.75,coherence|theta|4,0.0
+effect found,different activity,same amount,long,0.75,coherence|alpha|2,0.0
+effect found,different activity,same amount,long,0.75,coherence|alpha|4,0.0
+effect found,different activity,same amount,long,0.75,coherence|beta|2,0.998
+effect found,different activity,same amount,long,0.75,coherence|beta|4,1.0
+effect found,different activity,same amount,long,0.75,wpli|theta|2,0.685
+effect found,different activity,same amount,long,0.75,wpli|theta|4,0.69
+effect found,different activity,same amount,long,0.75,wpli|alpha|2,1.0
+effect found,different activity,same amount,long,0.75,wpli|alpha|4,1.0
+effect found,different activity,same amount,long,0.75,wpli|beta|2,1.0
+effect found,different activity,same amount,long,0.75,wpli|beta|4,1.0
+effect found,different activity,same amount,long,0.75,dwpli|theta|2,0.661
+effect found,different activity,same amount,long,0.75,dwpli|theta|4,0.693
+effect found,different activity,same amount,long,0.75,dwpli|alpha|2,1.0
+effect found,different activity,same amount,long,0.75,dwpli|alpha|4,1.0
+effect found,different activity,same amount,long,0.75,dwpli|beta|2,1.0
+effect found,different activity,same amount,long,0.75,dwpli|beta|4,1.0
+effect found,different activity,same amount,long,0.75,power|theta|2,0.061
+effect found,different activity,same amount,long,0.75,power|theta|4,0.062
+effect found,different activity,same amount,long,0.75,power|alpha|2,0.021
+effect found,different activity,same amount,long,0.75,power|alpha|4,0.013
+effect found,different activity,same amount,long,0.75,power|beta|2,0.242
+effect found,different activity,same amount,long,0.75,power|beta|4,0.231
+effect found,different activity,same amount,long,1.0,coherence|theta|2,0.0
+effect found,different activity,same amount,long,1.0,coherence|theta|4,0.0
+effect found,different activity,same amount,long,1.0,coherence|alpha|2,0.0
+effect found,different activity,same amount,long,1.0,coherence|alpha|4,0.0
+effect found,different activity,same amount,long,1.0,coherence|beta|2,1.0
+effect found,different activity,same amount,long,1.0,coherence|beta|4,1.0
+effect found,different activity,same amount,long,1.0,wpli|theta|2,0.982
+effect found,different activity,same amount,long,1.0,wpli|theta|4,0.96
+effect found,different activity,same amount,long,1.0,wpli|alpha|2,1.0
+effect found,different activity,same amount,long,1.0,wpli|alpha|4,1.0
+effect found,different activity,same amount,long,1.0,wpli|beta|2,1.0
+effect found,different activity,same amount,long,1.0,wpli|beta|4,1.0
+effect found,different activity,same amount,long,1.0,dwpli|theta|2,0.982
+effect found,different activity,same amount,long,1.0,dwpli|theta|4,0.943
+effect found,different activity,same amount,long,1.0,dwpli|alpha|2,1.0
+effect found,different activity,same amount,long,1.0,dwpli|alpha|4,1.0
+effect found,different activity,same amount,long,1.0,dwpli|beta|2,1.0
+effect found,different activity,same amount,long,1.0,dwpli|beta|4,1.0
+effect found,different activity,same amount,long,1.0,power|theta|2,0.102
+effect found,different activity,same amount,long,1.0,power|theta|4,0.096
+effect found,different activity,same amount,long,1.0,power|alpha|2,0.037
+effect found,different activity,same amount,long,1.0,power|alpha|4,0.031
+effect found,different activity,same amount,long,1.0,power|beta|2,0.432
+effect found,different activity,same amount,long,1.0,power|beta|4,0.428
+effect found,different activity,same amount,short,0.25,coherence|theta|2,0.001
+effect found,different activity,same amount,short,0.25,coherence|theta|4,0.0
+effect found,different activity,same amount,short,0.25,coherence|alpha|2,0.017
+effect found,different activity,same amount,short,0.25,coherence|alpha|4,0.021
+effect found,different activity,same amount,short,0.25,coherence|beta|2,0.143
+effect found,different activity,same amount,short,0.25,coherence|beta|4,0.153
+effect found,different activity,same amount,short,0.25,wpli|theta|2,0.002
+effect found,different activity,same amount,short,0.25,wpli|theta|4,0.001
+effect found,different activity,same amount,short,0.25,wpli|alpha|2,0.096
+effect found,different activity,same amount,short,0.25,wpli|alpha|4,0.177
+effect found,different activity,same amount,short,0.25,wpli|beta|2,0.985
+effect found,different activity,same amount,short,0.25,wpli|beta|4,0.981
+effect found,different activity,same amount,short,0.25,dwpli|theta|2,0.007
+effect found,different activity,same amount,short,0.25,dwpli|theta|4,0.007
+effect found,different activity,same amount,short,0.25,dwpli|alpha|2,0.224
+effect found,different activity,same amount,short,0.25,dwpli|alpha|4,0.252
+effect found,different activity,same amount,short,0.25,dwpli|beta|2,0.988
+effect found,different activity,same amount,short,0.25,dwpli|beta|4,0.992
+effect found,different activity,same amount,short,0.25,power|theta|2,0.024
+effect found,different activity,same amount,short,0.25,power|theta|4,0.028
+effect found,different activity,same amount,short,0.25,power|alpha|2,0.113
+effect found,different activity,same amount,short,0.25,power|alpha|4,0.151
+effect found,different activity,same amount,short,0.25,power|beta|2,0.045
+effect found,different activity,same amount,short,0.25,power|beta|4,0.052
+effect found,different activity,same amount,short,0.5,coherence|theta|2,0.0
+effect found,different activity,same amount,short,0.5,coherence|theta|4,0.0
+effect found,different activity,same amount,short,0.5,coherence|alpha|2,0.001
+effect found,different activity,same amount,short,0.5,coherence|alpha|4,0.001
+effect found,different activity,same amount,short,0.5,coherence|beta|2,0.864
+effect found,different activity,same amount,short,0.5,coherence|beta|4,0.862
+effect found,different activity,same amount,short,0.5,wpli|theta|2,0.029
+effect found,different activity,same amount,short,0.5,wpli|theta|4,0.017
+effect found,different activity,same amount,short,0.5,wpli|alpha|2,0.965
+effect found,different activity,same amount,short,0.5,wpli|alpha|4,0.914
+effect found,different activity,same amount,short,0.5,wpli|beta|2,1.0
+effect found,different activity,same amount,short,0.5,wpli|beta|4,1.0
+effect found,different activity,same amount,short,0.5,dwpli|theta|2,0.068
+effect found,different activity,same amount,short,0.5,dwpli|theta|4,0.031
+effect found,different activity,same amount,short,0.5,dwpli|alpha|2,0.984
+effect found,different activity,same amount,short,0.5,dwpli|alpha|4,0.999
+effect found,different activity,same amount,short,0.5,dwpli|beta|2,1.0
+effect found,different activity,same amount,short,0.5,dwpli|beta|4,1.0
+effect found,different activity,same amount,short,0.5,power|theta|2,0.037
+effect found,different activity,same amount,short,0.5,power|theta|4,0.04
+effect found,different activity,same amount,short,0.5,power|alpha|2,0.16
+effect found,different activity,same amount,short,0.5,power|alpha|4,0.202
+effect found,different activity,same amount,short,0.5,power|beta|2,0.128
+effect found,different activity,same amount,short,0.5,power|beta|4,0.135
+effect found,different activity,same amount,short,0.75,coherence|theta|2,0.0
+effect found,different activity,same amount,short,0.75,coherence|theta|4,0.0
+effect found,different activity,same amount,short,0.75,coherence|alpha|2,0.0
+effect found,different activity,same amount,short,0.75,coherence|alpha|4,0.0
+effect found,different activity,same amount,short,0.75,coherence|beta|2,1.0
+effect found,different activity,same amount,short,0.75,coherence|beta|4,1.0
+effect found,different activity,same amount,short,0.75,wpli|theta|2,0.391
+effect found,different activity,same amount,short,0.75,wpli|theta|4,0.291
+effect found,different activity,same amount,short,0.75,wpli|alpha|2,1.0
+effect found,different activity,same amount,short,0.75,wpli|alpha|4,1.0
+effect found,different activity,same amount,short,0.75,wpli|beta|2,1.0
+effect found,different activity,same amount,short,0.75,wpli|beta|4,1.0
+effect found,different activity,same amount,short,0.75,dwpli|theta|2,0.399
+effect found,different activity,same amount,short,0.75,dwpli|theta|4,0.324
+effect found,different activity,same amount,short,0.75,dwpli|alpha|2,1.0
+effect found,different activity,same amount,short,0.75,dwpli|alpha|4,1.0
+effect found,different activity,same amount,short,0.75,dwpli|beta|2,1.0
+effect found,different activity,same amount,short,0.75,dwpli|beta|4,1.0
+effect found,different activity,same amount,short,0.75,power|theta|2,0.069
+effect found,different activity,same amount,short,0.75,power|theta|4,0.073
+effect found,different activity,same amount,short,0.75,power|alpha|2,0.234
+effect found,different activity,same amount,short,0.75,power|alpha|4,0.285
+effect found,different activity,same amount,short,0.75,power|beta|2,0.327
+effect found,different activity,same amount,short,0.75,power|beta|4,0.34
+effect found,different activity,same amount,short,1.0,coherence|theta|2,0.0
+effect found,different activity,same amount,short,1.0,coherence|theta|4,0.0
+effect found,different activity,same amount,short,1.0,coherence|alpha|2,0.0
+effect found,different activity,same amount,short,1.0,coherence|alpha|4,0.0
+effect found,different activity,same amount,short,1.0,coherence|beta|2,1.0
+effect found,different activity,same amount,short,1.0,coherence|beta|4,1.0
+effect found,different activity,same amount,short,1.0,wpli|theta|2,0.919
+effect found,different activity,same amount,short,1.0,wpli|theta|4,0.855
+effect found,different activity,same amount,short,1.0,wpli|alpha|2,1.0
+effect found,different activity,same amount,short,1.0,wpli|alpha|4,1.0
+effect found,different activity,same amount,short,1.0,wpli|beta|2,1.0
+effect found,different activity,same amount,short,1.0,wpli|beta|4,1.0
+effect found,different activity,same amount,short,1.0,dwpli|theta|2,0.881
+effect found,different activity,same amount,short,1.0,dwpli|theta|4,0.826
+effect found,different activity,same amount,short,1.0,dwpli|alpha|2,1.0
+effect found,different activity,same amount,short,1.0,dwpli|alpha|4,1.0
+effect found,different activity,same amount,short,1.0,dwpli|beta|2,1.0
+effect found,different activity,same amount,short,1.0,dwpli|beta|4,1.0
+effect found,different activity,same amount,short,1.0,power|theta|2,0.132
+effect found,different activity,same amount,short,1.0,power|theta|4,0.141
+effect found,different activity,same amount,short,1.0,power|alpha|2,0.332
+effect found,different activity,same amount,short,1.0,power|alpha|4,0.377
+effect found,different activity,same amount,short,1.0,power|beta|2,0.585
+effect found,different activity,same amount,short,1.0,power|beta|4,0.597
+false alarm,different activity,same amount + activity,,0,coherence|theta|2,0.05
+false alarm,different activity,same amount + activity,,0,coherence|theta|4,0.053
+false alarm,different activity,same amount + activity,,0,coherence|alpha|2,0.052
+false alarm,different activity,same amount + activity,,0,coherence|alpha|4,0.054
+false alarm,different activity,same amount + activity,,0,coherence|beta|2,0.064
+false alarm,different activity,same amount + activity,,0,coherence|beta|4,0.065
+false alarm,different activity,same amount + activity,,0,wpli|theta|2,0.057
+false alarm,different activity,same amount + activity,,0,wpli|theta|4,0.05
+false alarm,different activity,same amount + activity,,0,wpli|alpha|2,0.051
+false alarm,different activity,same amount + activity,,0,wpli|alpha|4,0.06
+false alarm,different activity,same amount + activity,,0,wpli|beta|2,0.059
+false alarm,different activity,same amount + activity,,0,wpli|beta|4,0.058
+false alarm,different activity,same amount + activity,,0,dwpli|theta|2,0.046
+false alarm,different activity,same amount + activity,,0,dwpli|theta|4,0.052
+false alarm,different activity,same amount + activity,,0,dwpli|alpha|2,0.047
+false alarm,different activity,same amount + activity,,0,dwpli|alpha|4,0.053
+false alarm,different activity,same amount + activity,,0,dwpli|beta|2,0.06
+false alarm,different activity,same amount + activity,,0,dwpli|beta|4,0.056
+false alarm,different activity,same amount + activity,,0,power|theta|2,0.048
+false alarm,different activity,same amount + activity,,0,power|theta|4,0.051
+false alarm,different activity,same amount + activity,,0,power|alpha|2,0.042
+false alarm,different activity,same amount + activity,,0,power|alpha|4,0.045
+false alarm,different activity,same amount + activity,,0,power|beta|2,0.046
+false alarm,different activity,same amount + activity,,0,power|beta|4,0.045
+share long > short,different activity,same amount + activity,,0,coherence|theta|2,0.511
+share long > short,different activity,same amount + activity,,0,coherence|theta|4,0.503
+share long > short,different activity,same amount + activity,,0,coherence|alpha|2,0.52
+share long > short,different activity,same amount + activity,,0,coherence|alpha|4,0.523
+share long > short,different activity,same amount + activity,,0,coherence|beta|2,0.512
+share long > short,different activity,same amount + activity,,0,coherence|beta|4,0.513
+share long > short,different activity,same amount + activity,,0,wpli|theta|2,0.503
+share long > short,different activity,same amount + activity,,0,wpli|theta|4,0.5
+share long > short,different activity,same amount + activity,,0,wpli|alpha|2,0.528
+share long > short,different activity,same amount + activity,,0,wpli|alpha|4,0.515
+share long > short,different activity,same amount + activity,,0,wpli|beta|2,0.526
+share long > short,different activity,same amount + activity,,0,wpli|beta|4,0.524
+share long > short,different activity,same amount + activity,,0,dwpli|theta|2,0.497
+share long > short,different activity,same amount + activity,,0,dwpli|theta|4,0.494
+share long > short,different activity,same amount + activity,,0,dwpli|alpha|2,0.526
+share long > short,different activity,same amount + activity,,0,dwpli|alpha|4,0.521
+share long > short,different activity,same amount + activity,,0,dwpli|beta|2,0.543
+share long > short,different activity,same amount + activity,,0,dwpli|beta|4,0.535
+share long > short,different activity,same amount + activity,,0,power|theta|2,0.519
+share long > short,different activity,same amount + activity,,0,power|theta|4,0.509
+share long > short,different activity,same amount + activity,,0,power|alpha|2,0.529
+share long > short,different activity,same amount + activity,,0,power|alpha|4,0.527
+share long > short,different activity,same amount + activity,,0,power|beta|2,0.513
+share long > short,different activity,same amount + activity,,0,power|beta|4,0.516
+effect found,different activity,same amount + activity,long,0.25,coherence|theta|2,0.003
+effect found,different activity,same amount + activity,long,0.25,coherence|theta|4,0.003
+effect found,different activity,same amount + activity,long,0.25,coherence|alpha|2,0.001
+effect found,different activity,same amount + activity,long,0.25,coherence|alpha|4,0.001
+effect found,different activity,same amount + activity,long,0.25,coherence|beta|2,0.061
+effect found,different activity,same amount + activity,long,0.25,coherence|beta|4,0.054
+effect found,different activity,same amount + activity,long,0.25,wpli|theta|2,0.025
+effect found,different activity,same amount + activity,long,0.25,wpli|theta|4,0.018
+effect found,different activity,same amount + activity,long,0.25,wpli|alpha|2,0.06
+effect found,different activity,same amount + activity,long,0.25,wpli|alpha|4,0.056
+effect found,different activity,same amount + activity,long,0.25,wpli|beta|2,0.989
+effect found,different activity,same amount + activity,long,0.25,wpli|beta|4,0.989
+effect found,different activity,same amount + activity,long,0.25,dwpli|theta|2,0.02
+effect found,different activity,same amount + activity,long,0.25,dwpli|theta|4,0.016
+effect found,different activity,same amount + activity,long,0.25,dwpli|alpha|2,0.057
+effect found,different activity,same amount + activity,long,0.25,dwpli|alpha|4,0.061
+effect found,different activity,same amount + activity,long,0.25,dwpli|beta|2,0.98
+effect found,different activity,same amount + activity,long,0.25,dwpli|beta|4,0.982
+effect found,different activity,same amount + activity,long,0.25,power|theta|2,0.03
+effect found,different activity,same amount + activity,long,0.25,power|theta|4,0.029
+effect found,different activity,same amount + activity,long,0.25,power|alpha|2,0.033
+effect found,different activity,same amount + activity,long,0.25,power|alpha|4,0.031
+effect found,different activity,same amount + activity,long,0.25,power|beta|2,0.058
+effect found,different activity,same amount + activity,long,0.25,power|beta|4,0.057
+effect found,different activity,same amount + activity,long,0.5,coherence|theta|2,0.0
+effect found,different activity,same amount + activity,long,0.5,coherence|theta|4,0.0
+effect found,different activity,same amount + activity,long,0.5,coherence|alpha|2,0.0
+effect found,different activity,same amount + activity,long,0.5,coherence|alpha|4,0.0
+effect found,different activity,same amount + activity,long,0.5,coherence|beta|2,0.721
+effect found,different activity,same amount + activity,long,0.5,coherence|beta|4,0.716
+effect found,different activity,same amount + activity,long,0.5,wpli|theta|2,0.159
+effect found,different activity,same amount + activity,long,0.5,wpli|theta|4,0.136
+effect found,different activity,same amount + activity,long,0.5,wpli|alpha|2,0.914
+effect found,different activity,same amount + activity,long,0.5,wpli|alpha|4,0.84
+effect found,different activity,same amount + activity,long,0.5,wpli|beta|2,1.0
+effect found,different activity,same amount + activity,long,0.5,wpli|beta|4,1.0
+effect found,different activity,same amount + activity,long,0.5,dwpli|theta|2,0.174
+effect found,different activity,same amount + activity,long,0.5,dwpli|theta|4,0.169
+effect found,different activity,same amount + activity,long,0.5,dwpli|alpha|2,0.831
+effect found,different activity,same amount + activity,long,0.5,dwpli|alpha|4,0.838
+effect found,different activity,same amount + activity,long,0.5,dwpli|beta|2,1.0
+effect found,different activity,same amount + activity,long,0.5,dwpli|beta|4,1.0
+effect found,different activity,same amount + activity,long,0.5,power|theta|2,0.05
+effect found,different activity,same amount + activity,long,0.5,power|theta|4,0.049
+effect found,different activity,same amount + activity,long,0.5,power|alpha|2,0.046
+effect found,different activity,same amount + activity,long,0.5,power|alpha|4,0.046
+effect found,different activity,same amount + activity,long,0.5,power|beta|2,0.188
+effect found,different activity,same amount + activity,long,0.5,power|beta|4,0.191
+effect found,different activity,same amount + activity,long,0.75,coherence|theta|2,0.0
+effect found,different activity,same amount + activity,long,0.75,coherence|theta|4,0.0
+effect found,different activity,same amount + activity,long,0.75,coherence|alpha|2,0.0
+effect found,different activity,same amount + activity,long,0.75,coherence|alpha|4,0.0
+effect found,different activity,same amount + activity,long,0.75,coherence|beta|2,1.0
+effect found,different activity,same amount + activity,long,0.75,coherence|beta|4,1.0
+effect found,different activity,same amount + activity,long,0.75,wpli|theta|2,0.732
+effect found,different activity,same amount + activity,long,0.75,wpli|theta|4,0.659
+effect found,different activity,same amount + activity,long,0.75,wpli|alpha|2,1.0
+effect found,different activity,same amount + activity,long,0.75,wpli|alpha|4,1.0
+effect found,different activity,same amount + activity,long,0.75,wpli|beta|2,1.0
+effect found,different activity,same amount + activity,long,0.75,wpli|beta|4,1.0
+effect found,different activity,same amount + activity,long,0.75,dwpli|theta|2,0.687
+effect found,different activity,same amount + activity,long,0.75,dwpli|theta|4,0.656
+effect found,different activity,same amount + activity,long,0.75,dwpli|alpha|2,1.0
+effect found,different activity,same amount + activity,long,0.75,dwpli|alpha|4,1.0
+effect found,different activity,same amount + activity,long,0.75,dwpli|beta|2,1.0
+effect found,different activity,same amount + activity,long,0.75,dwpli|beta|4,1.0
+effect found,different activity,same amount + activity,long,0.75,power|theta|2,0.086
+effect found,different activity,same amount + activity,long,0.75,power|theta|4,0.084
+effect found,different activity,same amount + activity,long,0.75,power|alpha|2,0.074
+effect found,different activity,same amount + activity,long,0.75,power|alpha|4,0.071
+effect found,different activity,same amount + activity,long,0.75,power|beta|2,0.444
+effect found,different activity,same amount + activity,long,0.75,power|beta|4,0.443
+effect found,different activity,same amount + activity,long,1.0,coherence|theta|2,0.0
+effect found,different activity,same amount + activity,long,1.0,coherence|theta|4,0.0
+effect found,different activity,same amount + activity,long,1.0,coherence|alpha|2,0.0
+effect found,different activity,same amount + activity,long,1.0,coherence|alpha|4,0.0
+effect found,different activity,same amount + activity,long,1.0,coherence|beta|2,1.0
+effect found,different activity,same amount + activity,long,1.0,coherence|beta|4,1.0
+effect found,different activity,same amount + activity,long,1.0,wpli|theta|2,0.996
+effect found,different activity,same amount + activity,long,1.0,wpli|theta|4,0.962
+effect found,different activity,same amount + activity,long,1.0,wpli|alpha|2,1.0
+effect found,different activity,same amount + activity,long,1.0,wpli|alpha|4,1.0
+effect found,different activity,same amount + activity,long,1.0,wpli|beta|2,1.0
+effect found,different activity,same amount + activity,long,1.0,wpli|beta|4,1.0
+effect found,different activity,same amount + activity,long,1.0,dwpli|theta|2,0.994
+effect found,different activity,same amount + activity,long,1.0,dwpli|theta|4,0.941
+effect found,different activity,same amount + activity,long,1.0,dwpli|alpha|2,1.0
+effect found,different activity,same amount + activity,long,1.0,dwpli|alpha|4,1.0
+effect found,different activity,same amount + activity,long,1.0,dwpli|beta|2,1.0
+effect found,different activity,same amount + activity,long,1.0,dwpli|beta|4,1.0
+effect found,different activity,same amount + activity,long,1.0,power|theta|2,0.156
+effect found,different activity,same amount + activity,long,1.0,power|theta|4,0.161
+effect found,different activity,same amount + activity,long,1.0,power|alpha|2,0.126
+effect found,different activity,same amount + activity,long,1.0,power|alpha|4,0.121
+effect found,different activity,same amount + activity,long,1.0,power|beta|2,0.703
+effect found,different activity,same amount + activity,long,1.0,power|beta|4,0.704
+effect found,different activity,same amount + activity,short,0.25,coherence|theta|2,0.002
+effect found,different activity,same amount + activity,short,0.25,coherence|theta|4,0.002
+effect found,different activity,same amount + activity,short,0.25,coherence|alpha|2,0.003
+effect found,different activity,same amount + activity,short,0.25,coherence|alpha|4,0.003
+effect found,different activity,same amount + activity,short,0.25,coherence|beta|2,0.049
+effect found,different activity,same amount + activity,short,0.25,coherence|beta|4,0.052
+effect found,different activity,same amount + activity,short,0.25,wpli|theta|2,0.023
+effect found,different activity,same amount + activity,short,0.25,wpli|theta|4,0.019
+effect found,different activity,same amount + activity,short,0.25,wpli|alpha|2,0.056
+effect found,different activity,same amount + activity,short,0.25,wpli|alpha|4,0.051
+effect found,different activity,same amount + activity,short,0.25,wpli|beta|2,0.992
+effect found,different activity,same amount + activity,short,0.25,wpli|beta|4,0.988
+effect found,different activity,same amount + activity,short,0.25,dwpli|theta|2,0.019
+effect found,different activity,same amount + activity,short,0.25,dwpli|theta|4,0.025
+effect found,different activity,same amount + activity,short,0.25,dwpli|alpha|2,0.052
+effect found,different activity,same amount + activity,short,0.25,dwpli|alpha|4,0.06
+effect found,different activity,same amount + activity,short,0.25,dwpli|beta|2,0.986
+effect found,different activity,same amount + activity,short,0.25,dwpli|beta|4,0.984
+effect found,different activity,same amount + activity,short,0.25,power|theta|2,0.028
+effect found,different activity,same amount + activity,short,0.25,power|theta|4,0.031
+effect found,different activity,same amount + activity,short,0.25,power|alpha|2,0.017
+effect found,different activity,same amount + activity,short,0.25,power|alpha|4,0.017
+effect found,different activity,same amount + activity,short,0.25,power|beta|2,0.041
+effect found,different activity,same amount + activity,short,0.25,power|beta|4,0.045
+effect found,different activity,same amount + activity,short,0.5,coherence|theta|2,0.0
+effect found,different activity,same amount + activity,short,0.5,coherence|theta|4,0.0
+effect found,different activity,same amount + activity,short,0.5,coherence|alpha|2,0.0
+effect found,different activity,same amount + activity,short,0.5,coherence|alpha|4,0.0
+effect found,different activity,same amount + activity,short,0.5,coherence|beta|2,0.7
+effect found,different activity,same amount + activity,short,0.5,coherence|beta|4,0.704
+effect found,different activity,same amount + activity,short,0.5,wpli|theta|2,0.125
+effect found,different activity,same amount + activity,short,0.5,wpli|theta|4,0.121
+effect found,different activity,same amount + activity,short,0.5,wpli|alpha|2,0.929
+effect found,different activity,same amount + activity,short,0.5,wpli|alpha|4,0.826
+effect found,different activity,same amount + activity,short,0.5,wpli|beta|2,1.0
+effect found,different activity,same amount + activity,short,0.5,wpli|beta|4,1.0
+effect found,different activity,same amount + activity,short,0.5,dwpli|theta|2,0.147
+effect found,different activity,same amount + activity,short,0.5,dwpli|theta|4,0.166
+effect found,different activity,same amount + activity,short,0.5,dwpli|alpha|2,0.836
+effect found,different activity,same amount + activity,short,0.5,dwpli|alpha|4,0.832
+effect found,different activity,same amount + activity,short,0.5,dwpli|beta|2,1.0
+effect found,different activity,same amount + activity,short,0.5,dwpli|beta|4,1.0
+effect found,different activity,same amount + activity,short,0.5,power|theta|2,0.046
+effect found,different activity,same amount + activity,short,0.5,power|theta|4,0.049
+effect found,different activity,same amount + activity,short,0.5,power|alpha|2,0.024
+effect found,different activity,same amount + activity,short,0.5,power|alpha|4,0.022
+effect found,different activity,same amount + activity,short,0.5,power|beta|2,0.156
+effect found,different activity,same amount + activity,short,0.5,power|beta|4,0.163
+effect found,different activity,same amount + activity,short,0.75,coherence|theta|2,0.0
+effect found,different activity,same amount + activity,short,0.75,coherence|theta|4,0.0
+effect found,different activity,same amount + activity,short,0.75,coherence|alpha|2,0.0
+effect found,different activity,same amount + activity,short,0.75,coherence|alpha|4,0.0
+effect found,different activity,same amount + activity,short,0.75,coherence|beta|2,1.0
+effect found,different activity,same amount + activity,short,0.75,coherence|beta|4,1.0
+effect found,different activity,same amount + activity,short,0.75,wpli|theta|2,0.753
+effect found,different activity,same amount + activity,short,0.75,wpli|theta|4,0.669
+effect found,different activity,same amount + activity,short,0.75,wpli|alpha|2,1.0
+effect found,different activity,same amount + activity,short,0.75,wpli|alpha|4,1.0
+effect found,different activity,same amount + activity,short,0.75,wpli|beta|2,1.0
+effect found,different activity,same amount + activity,short,0.75,wpli|beta|4,1.0
+effect found,different activity,same amount + activity,short,0.75,dwpli|theta|2,0.736
+effect found,different activity,same amount + activity,short,0.75,dwpli|theta|4,0.675
+effect found,different activity,same amount + activity,short,0.75,dwpli|alpha|2,1.0
+effect found,different activity,same amount + activity,short,0.75,dwpli|alpha|4,1.0
+effect found,different activity,same amount + activity,short,0.75,dwpli|beta|2,1.0
+effect found,different activity,same amount + activity,short,0.75,dwpli|beta|4,1.0
+effect found,different activity,same amount + activity,short,0.75,power|theta|2,0.086
+effect found,different activity,same amount + activity,short,0.75,power|theta|4,0.085
+effect found,different activity,same amount + activity,short,0.75,power|alpha|2,0.043
+effect found,different activity,same amount + activity,short,0.75,power|alpha|4,0.044
+effect found,different activity,same amount + activity,short,0.75,power|beta|2,0.406
+effect found,different activity,same amount + activity,short,0.75,power|beta|4,0.408
+effect found,different activity,same amount + activity,short,1.0,coherence|theta|2,0.0
+effect found,different activity,same amount + activity,short,1.0,coherence|theta|4,0.0
+effect found,different activity,same amount + activity,short,1.0,coherence|alpha|2,0.0
+effect found,different activity,same amount + activity,short,1.0,coherence|alpha|4,0.0
+effect found,different activity,same amount + activity,short,1.0,coherence|beta|2,1.0
+effect found,different activity,same amount + activity,short,1.0,coherence|beta|4,1.0
+effect found,different activity,same amount + activity,short,1.0,wpli|theta|2,0.998
+effect found,different activity,same amount + activity,short,1.0,wpli|theta|4,0.976
+effect found,different activity,same amount + activity,short,1.0,wpli|alpha|2,1.0
+effect found,different activity,same amount + activity,short,1.0,wpli|alpha|4,1.0
+effect found,different activity,same amount + activity,short,1.0,wpli|beta|2,1.0
+effect found,different activity,same amount + activity,short,1.0,wpli|beta|4,1.0
+effect found,different activity,same amount + activity,short,1.0,dwpli|theta|2,0.998
+effect found,different activity,same amount + activity,short,1.0,dwpli|theta|4,0.96
+effect found,different activity,same amount + activity,short,1.0,dwpli|alpha|2,1.0
+effect found,different activity,same amount + activity,short,1.0,dwpli|alpha|4,1.0
+effect found,different activity,same amount + activity,short,1.0,dwpli|beta|2,1.0
+effect found,different activity,same amount + activity,short,1.0,dwpli|beta|4,1.0
+effect found,different activity,same amount + activity,short,1.0,power|theta|2,0.136
+effect found,different activity,same amount + activity,short,1.0,power|theta|4,0.147
+effect found,different activity,same amount + activity,short,1.0,power|alpha|2,0.102
+effect found,different activity,same amount + activity,short,1.0,power|alpha|4,0.095
+effect found,different activity,same amount + activity,short,1.0,power|beta|2,0.691
+effect found,different activity,same amount + activity,short,1.0,power|beta|4,0.692
+false alarm,same activity,none,,0,coherence|theta|2,0.052
+false alarm,same activity,none,,0,coherence|theta|4,0.051
+false alarm,same activity,none,,0,coherence|alpha|2,0.058
+false alarm,same activity,none,,0,coherence|alpha|4,0.065
+false alarm,same activity,none,,0,coherence|beta|2,0.087
+false alarm,same activity,none,,0,coherence|beta|4,0.114
+false alarm,same activity,none,,0,wpli|theta|2,0.142
+false alarm,same activity,none,,0,wpli|theta|4,0.306
+false alarm,same activity,none,,0,wpli|alpha|2,0.479
+false alarm,same activity,none,,0,wpli|alpha|4,0.892
+false alarm,same activity,none,,0,wpli|beta|2,0.512
+false alarm,same activity,none,,0,wpli|beta|4,0.91
+false alarm,same activity,none,,0,dwpli|theta|2,0.045
+false alarm,same activity,none,,0,dwpli|theta|4,0.047
+false alarm,same activity,none,,0,dwpli|alpha|2,0.063
+false alarm,same activity,none,,0,dwpli|alpha|4,0.062
+false alarm,same activity,none,,0,dwpli|beta|2,0.052
+false alarm,same activity,none,,0,dwpli|beta|4,0.056
+false alarm,same activity,none,,0,power|theta|2,0.04
+false alarm,same activity,none,,0,power|theta|4,0.042
+false alarm,same activity,none,,0,power|alpha|2,0.047
+false alarm,same activity,none,,0,power|alpha|4,0.047
+false alarm,same activity,none,,0,power|beta|2,0.048
+false alarm,same activity,none,,0,power|beta|4,0.048
+share long > short,same activity,none,,0,coherence|theta|2,0.452
+share long > short,same activity,none,,0,coherence|theta|4,0.405
+share long > short,same activity,none,,0,coherence|alpha|2,0.409
+share long > short,same activity,none,,0,coherence|alpha|4,0.364
+share long > short,same activity,none,,0,coherence|beta|2,0.299
+share long > short,same activity,none,,0,coherence|beta|4,0.211
+share long > short,same activity,none,,0,wpli|theta|2,0.235
+share long > short,same activity,none,,0,wpli|theta|4,0.086
+share long > short,same activity,none,,0,wpli|alpha|2,0.016
+share long > short,same activity,none,,0,wpli|alpha|4,0.0
+share long > short,same activity,none,,0,wpli|beta|2,0.013
+share long > short,same activity,none,,0,wpli|beta|4,0.0
+share long > short,same activity,none,,0,dwpli|theta|2,0.543
+share long > short,same activity,none,,0,dwpli|theta|4,0.551
+share long > short,same activity,none,,0,dwpli|alpha|2,0.393
+share long > short,same activity,none,,0,dwpli|alpha|4,0.401
+share long > short,same activity,none,,0,dwpli|beta|2,0.447
+share long > short,same activity,none,,0,dwpli|beta|4,0.438
+share long > short,same activity,none,,0,power|theta|2,0.525
+share long > short,same activity,none,,0,power|theta|4,0.525
+share long > short,same activity,none,,0,power|alpha|2,0.514
+share long > short,same activity,none,,0,power|alpha|4,0.513
+share long > short,same activity,none,,0,power|beta|2,0.517
+share long > short,same activity,none,,0,power|beta|4,0.518
+effect found,same activity,none,long,0.25,coherence|theta|2,0.003
+effect found,same activity,none,long,0.25,coherence|theta|4,0.002
+effect found,same activity,none,long,0.25,coherence|alpha|2,0.001
+effect found,same activity,none,long,0.25,coherence|alpha|4,0.001
+effect found,same activity,none,long,0.25,coherence|beta|2,0.011
+effect found,same activity,none,long,0.25,coherence|beta|4,0.009
+effect found,same activity,none,long,0.25,wpli|theta|2,0.002
+effect found,same activity,none,long,0.25,wpli|theta|4,0.0
+effect found,same activity,none,long,0.25,wpli|alpha|2,0.003
+effect found,same activity,none,long,0.25,wpli|alpha|4,0.0
+effect found,same activity,none,long,0.25,wpli|beta|2,0.84
+effect found,same activity,none,long,0.25,wpli|beta|4,0.565
+effect found,same activity,none,long,0.25,dwpli|theta|2,0.026
+effect found,same activity,none,long,0.25,dwpli|theta|4,0.03
+effect found,same activity,none,long,0.25,dwpli|alpha|2,0.085
+effect found,same activity,none,long,0.25,dwpli|alpha|4,0.076
+effect found,same activity,none,long,0.25,dwpli|beta|2,0.916
+effect found,same activity,none,long,0.25,dwpli|beta|4,0.919
+effect found,same activity,none,long,0.25,power|theta|2,0.03
+effect found,same activity,none,long,0.25,power|theta|4,0.029
+effect found,same activity,none,long,0.25,power|alpha|2,0.032
+effect found,same activity,none,long,0.25,power|alpha|4,0.032
+effect found,same activity,none,long,0.25,power|beta|2,0.046
+effect found,same activity,none,long,0.25,power|beta|4,0.047
+effect found,same activity,none,long,0.5,coherence|theta|2,0.0
+effect found,same activity,none,long,0.5,coherence|theta|4,0.0
+effect found,same activity,none,long,0.5,coherence|alpha|2,0.0
+effect found,same activity,none,long,0.5,coherence|alpha|4,0.0
+effect found,same activity,none,long,0.5,coherence|beta|2,0.557
+effect found,same activity,none,long,0.5,coherence|beta|4,0.499
+effect found,same activity,none,long,0.5,wpli|theta|2,0.019
+effect found,same activity,none,long,0.5,wpli|theta|4,0.002
+effect found,same activity,none,long,0.5,wpli|alpha|2,0.998
+effect found,same activity,none,long,0.5,wpli|alpha|4,0.945
+effect found,same activity,none,long,0.5,wpli|beta|2,1.0
+effect found,same activity,none,long,0.5,wpli|beta|4,1.0
+effect found,same activity,none,long,0.5,dwpli|theta|2,0.128
+effect found,same activity,none,long,0.5,dwpli|theta|4,0.138
+effect found,same activity,none,long,0.5,dwpli|alpha|2,0.998
+effect found,same activity,none,long,0.5,dwpli|alpha|4,0.998
+effect found,same activity,none,long,0.5,dwpli|beta|2,1.0
+effect found,same activity,none,long,0.5,dwpli|beta|4,1.0
+effect found,same activity,none,long,0.5,power|theta|2,0.034
+effect found,same activity,none,long,0.5,power|theta|4,0.034
+effect found,same activity,none,long,0.5,power|alpha|2,0.058
+effect found,same activity,none,long,0.5,power|alpha|4,0.059
+effect found,same activity,none,long,0.5,power|beta|2,0.105
+effect found,same activity,none,long,0.5,power|beta|4,0.104
+effect found,same activity,none,long,0.75,coherence|theta|2,0.0
+effect found,same activity,none,long,0.75,coherence|theta|4,0.0
+effect found,same activity,none,long,0.75,coherence|alpha|2,0.0
+effect found,same activity,none,long,0.75,coherence|alpha|4,0.0
+effect found,same activity,none,long,0.75,coherence|beta|2,1.0
+effect found,same activity,none,long,0.75,coherence|beta|4,1.0
+effect found,same activity,none,long,0.75,wpli|theta|2,0.43
+effect found,same activity,none,long,0.75,wpli|theta|4,0.256
+effect found,same activity,none,long,0.75,wpli|alpha|2,1.0
+effect found,same activity,none,long,0.75,wpli|alpha|4,1.0
+effect found,same activity,none,long,0.75,wpli|beta|2,1.0
+effect found,same activity,none,long,0.75,wpli|beta|4,1.0
+effect found,same activity,none,long,0.75,dwpli|theta|2,0.465
+effect found,same activity,none,long,0.75,dwpli|theta|4,0.491
+effect found,same activity,none,long,0.75,dwpli|alpha|2,1.0
+effect found,same activity,none,long,0.75,dwpli|alpha|4,1.0
+effect found,same activity,none,long,0.75,dwpli|beta|2,1.0
+effect found,same activity,none,long,0.75,dwpli|beta|4,1.0
+effect found,same activity,none,long,0.75,power|theta|2,0.066
+effect found,same activity,none,long,0.75,power|theta|4,0.064
+effect found,same activity,none,long,0.75,power|alpha|2,0.092
+effect found,same activity,none,long,0.75,power|alpha|4,0.093
+effect found,same activity,none,long,0.75,power|beta|2,0.216
+effect found,same activity,none,long,0.75,power|beta|4,0.221
+effect found,same activity,none,long,1.0,coherence|theta|2,0.0
+effect found,same activity,none,long,1.0,coherence|theta|4,0.0
+effect found,same activity,none,long,1.0,coherence|alpha|2,0.0
+effect found,same activity,none,long,1.0,coherence|alpha|4,0.0
+effect found,same activity,none,long,1.0,coherence|beta|2,1.0
+effect found,same activity,none,long,1.0,coherence|beta|4,1.0
+effect found,same activity,none,long,1.0,wpli|theta|2,0.913
+effect found,same activity,none,long,1.0,wpli|theta|4,0.849
+effect found,same activity,none,long,1.0,wpli|alpha|2,1.0
+effect found,same activity,none,long,1.0,wpli|alpha|4,1.0
+effect found,same activity,none,long,1.0,wpli|beta|2,1.0
+effect found,same activity,none,long,1.0,wpli|beta|4,1.0
+effect found,same activity,none,long,1.0,dwpli|theta|2,0.842
+effect found,same activity,none,long,1.0,dwpli|theta|4,0.861
+effect found,same activity,none,long,1.0,dwpli|alpha|2,1.0
+effect found,same activity,none,long,1.0,dwpli|alpha|4,1.0
+effect found,same activity,none,long,1.0,dwpli|beta|2,1.0
+effect found,same activity,none,long,1.0,dwpli|beta|4,1.0
+effect found,same activity,none,long,1.0,power|theta|2,0.099
+effect found,same activity,none,long,1.0,power|theta|4,0.1
+effect found,same activity,none,long,1.0,power|alpha|2,0.157
+effect found,same activity,none,long,1.0,power|alpha|4,0.157
+effect found,same activity,none,long,1.0,power|beta|2,0.372
+effect found,same activity,none,long,1.0,power|beta|4,0.373
+effect found,same activity,none,short,0.25,coherence|theta|2,0.003
+effect found,same activity,none,short,0.25,coherence|theta|4,0.005
+effect found,same activity,none,short,0.25,coherence|alpha|2,0.002
+effect found,same activity,none,short,0.25,coherence|alpha|4,0.002
+effect found,same activity,none,short,0.25,coherence|beta|2,0.115
+effect found,same activity,none,short,0.25,coherence|beta|4,0.148
+effect found,same activity,none,short,0.25,wpli|theta|2,0.137
+effect found,same activity,none,short,0.25,wpli|theta|4,0.313
+effect found,same activity,none,short,0.25,wpli|alpha|2,0.778
+effect found,same activity,none,short,0.25,wpli|alpha|4,0.977
+effect found,same activity,none,short,0.25,wpli|beta|2,1.0
+effect found,same activity,none,short,0.25,wpli|beta|4,1.0
+effect found,same activity,none,short,0.25,dwpli|theta|2,0.016
+effect found,same activity,none,short,0.25,dwpli|theta|4,0.014
+effect found,same activity,none,short,0.25,dwpli|alpha|2,0.187
+effect found,same activity,none,short,0.25,dwpli|alpha|4,0.169
+effect found,same activity,none,short,0.25,dwpli|beta|2,0.968
+effect found,same activity,none,short,0.25,dwpli|beta|4,0.966
+effect found,same activity,none,short,0.25,power|theta|2,0.017
+effect found,same activity,none,short,0.25,power|theta|4,0.017
+effect found,same activity,none,short,0.25,power|alpha|2,0.022
+effect found,same activity,none,short,0.25,power|alpha|4,0.022
+effect found,same activity,none,short,0.25,power|beta|2,0.035
+effect found,same activity,none,short,0.25,power|beta|4,0.036
+effect found,same activity,none,short,0.5,coherence|theta|2,0.0
+effect found,same activity,none,short,0.5,coherence|theta|4,0.0
+effect found,same activity,none,short,0.5,coherence|alpha|2,0.0
+effect found,same activity,none,short,0.5,coherence|alpha|4,0.0
+effect found,same activity,none,short,0.5,coherence|beta|2,0.833
+effect found,same activity,none,short,0.5,coherence|beta|4,0.858
+effect found,same activity,none,short,0.5,wpli|theta|2,0.267
+effect found,same activity,none,short,0.5,wpli|theta|4,0.457
+effect found,same activity,none,short,0.5,wpli|alpha|2,1.0
+effect found,same activity,none,short,0.5,wpli|alpha|4,1.0
+effect found,same activity,none,short,0.5,wpli|beta|2,1.0
+effect found,same activity,none,short,0.5,wpli|beta|4,1.0
+effect found,same activity,none,short,0.5,dwpli|theta|2,0.079
+effect found,same activity,none,short,0.5,dwpli|theta|4,0.078
+effect found,same activity,none,short,0.5,dwpli|alpha|2,1.0
+effect found,same activity,none,short,0.5,dwpli|alpha|4,1.0
+effect found,same activity,none,short,0.5,dwpli|beta|2,1.0
+effect found,same activity,none,short,0.5,dwpli|beta|4,1.0
+effect found,same activity,none,short,0.5,power|theta|2,0.029
+effect found,same activity,none,short,0.5,power|theta|4,0.033
+effect found,same activity,none,short,0.5,power|alpha|2,0.036
+effect found,same activity,none,short,0.5,power|alpha|4,0.036
+effect found,same activity,none,short,0.5,power|beta|2,0.08
+effect found,same activity,none,short,0.5,power|beta|4,0.083
+effect found,same activity,none,short,0.75,coherence|theta|2,0.0
+effect found,same activity,none,short,0.75,coherence|theta|4,0.0
+effect found,same activity,none,short,0.75,coherence|alpha|2,0.0
+effect found,same activity,none,short,0.75,coherence|alpha|4,0.0
+effect found,same activity,none,short,0.75,coherence|beta|2,1.0
+effect found,same activity,none,short,0.75,coherence|beta|4,1.0
+effect found,same activity,none,short,0.75,wpli|theta|2,0.673
+effect found,same activity,none,short,0.75,wpli|theta|4,0.793
+effect found,same activity,none,short,0.75,wpli|alpha|2,1.0
+effect found,same activity,none,short,0.75,wpli|alpha|4,1.0
+effect found,same activity,none,short,0.75,wpli|beta|2,1.0
+effect found,same activity,none,short,0.75,wpli|beta|4,1.0
+effect found,same activity,none,short,0.75,dwpli|theta|2,0.39
+effect found,same activity,none,short,0.75,dwpli|theta|4,0.395
+effect found,same activity,none,short,0.75,dwpli|alpha|2,1.0
+effect found,same activity,none,short,0.75,dwpli|alpha|4,1.0
+effect found,same activity,none,short,0.75,dwpli|beta|2,1.0
+effect found,same activity,none,short,0.75,dwpli|beta|4,1.0
+effect found,same activity,none,short,0.75,power|theta|2,0.056
+effect found,same activity,none,short,0.75,power|theta|4,0.059
+effect found,same activity,none,short,0.75,power|alpha|2,0.073
+effect found,same activity,none,short,0.75,power|alpha|4,0.071
+effect found,same activity,none,short,0.75,power|beta|2,0.169
+effect found,same activity,none,short,0.75,power|beta|4,0.171
+effect found,same activity,none,short,1.0,coherence|theta|2,0.0
+effect found,same activity,none,short,1.0,coherence|theta|4,0.0
+effect found,same activity,none,short,1.0,coherence|alpha|2,0.0
+effect found,same activity,none,short,1.0,coherence|alpha|4,0.0
+effect found,same activity,none,short,1.0,coherence|beta|2,1.0
+effect found,same activity,none,short,1.0,coherence|beta|4,1.0
+effect found,same activity,none,short,1.0,wpli|theta|2,0.955
+effect found,same activity,none,short,1.0,wpli|theta|4,0.963
+effect found,same activity,none,short,1.0,wpli|alpha|2,1.0
+effect found,same activity,none,short,1.0,wpli|alpha|4,1.0
+effect found,same activity,none,short,1.0,wpli|beta|2,1.0
+effect found,same activity,none,short,1.0,wpli|beta|4,1.0
+effect found,same activity,none,short,1.0,dwpli|theta|2,0.819
+effect found,same activity,none,short,1.0,dwpli|theta|4,0.82
+effect found,same activity,none,short,1.0,dwpli|alpha|2,1.0
+effect found,same activity,none,short,1.0,dwpli|alpha|4,1.0
+effect found,same activity,none,short,1.0,dwpli|beta|2,1.0
+effect found,same activity,none,short,1.0,dwpli|beta|4,1.0
+effect found,same activity,none,short,1.0,power|theta|2,0.085
+effect found,same activity,none,short,1.0,power|theta|4,0.085
+effect found,same activity,none,short,1.0,power|alpha|2,0.13
+effect found,same activity,none,short,1.0,power|alpha|4,0.131
+effect found,same activity,none,short,1.0,power|beta|2,0.333
+effect found,same activity,none,short,1.0,power|beta|4,0.334
+false alarm,same activity,separate pieces,,0,coherence|theta|2,0.054
+false alarm,same activity,separate pieces,,0,coherence|theta|4,0.058
+false alarm,same activity,separate pieces,,0,coherence|alpha|2,0.064
+false alarm,same activity,separate pieces,,0,coherence|alpha|4,0.077
+false alarm,same activity,separate pieces,,0,coherence|beta|2,0.108
+false alarm,same activity,separate pieces,,0,coherence|beta|4,0.2
+false alarm,same activity,separate pieces,,0,wpli|theta|2,0.276
+false alarm,same activity,separate pieces,,0,wpli|theta|4,0.555
+false alarm,same activity,separate pieces,,0,wpli|alpha|2,0.863
+false alarm,same activity,separate pieces,,0,wpli|alpha|4,1.0
+false alarm,same activity,separate pieces,,0,wpli|beta|2,0.886
+false alarm,same activity,separate pieces,,0,wpli|beta|4,1.0
+false alarm,same activity,separate pieces,,0,dwpli|theta|2,0.058
+false alarm,same activity,separate pieces,,0,dwpli|theta|4,0.064
+false alarm,same activity,separate pieces,,0,dwpli|alpha|2,0.05
+false alarm,same activity,separate pieces,,0,dwpli|alpha|4,0.05
+false alarm,same activity,separate pieces,,0,dwpli|beta|2,0.055
+false alarm,same activity,separate pieces,,0,dwpli|beta|4,0.066
+false alarm,same activity,separate pieces,,0,power|theta|2,0.042
+false alarm,same activity,separate pieces,,0,power|theta|4,0.043
+false alarm,same activity,separate pieces,,0,power|alpha|2,0.048
+false alarm,same activity,separate pieces,,0,power|alpha|4,0.047
+false alarm,same activity,separate pieces,,0,power|beta|2,0.047
+false alarm,same activity,separate pieces,,0,power|beta|4,0.048
+share long > short,same activity,separate pieces,,0,coherence|theta|2,0.434
+share long > short,same activity,separate pieces,,0,coherence|theta|4,0.344
+share long > short,same activity,separate pieces,,0,coherence|alpha|2,0.359
+share long > short,same activity,separate pieces,,0,coherence|alpha|4,0.29
+share long > short,same activity,separate pieces,,0,coherence|beta|2,0.222
+share long > short,same activity,separate pieces,,0,coherence|beta|4,0.124
+share long > short,same activity,separate pieces,,0,wpli|theta|2,0.103
+share long > short,same activity,separate pieces,,0,wpli|theta|4,0.014
+share long > short,same activity,separate pieces,,0,wpli|alpha|2,0.0
+share long > short,same activity,separate pieces,,0,wpli|alpha|4,0.0
+share long > short,same activity,separate pieces,,0,wpli|beta|2,0.0
+share long > short,same activity,separate pieces,,0,wpli|beta|4,0.0
+share long > short,same activity,separate pieces,,0,dwpli|theta|2,0.574
+share long > short,same activity,separate pieces,,0,dwpli|theta|4,0.649
+share long > short,same activity,separate pieces,,0,dwpli|alpha|2,0.491
+share long > short,same activity,separate pieces,,0,dwpli|alpha|4,0.54
+share long > short,same activity,separate pieces,,0,dwpli|beta|2,0.497
+share long > short,same activity,separate pieces,,0,dwpli|beta|4,0.55
+share long > short,same activity,separate pieces,,0,power|theta|2,0.53
+share long > short,same activity,separate pieces,,0,power|theta|4,0.514
+share long > short,same activity,separate pieces,,0,power|alpha|2,0.513
+share long > short,same activity,separate pieces,,0,power|alpha|4,0.514
+share long > short,same activity,separate pieces,,0,power|beta|2,0.515
+share long > short,same activity,separate pieces,,0,power|beta|4,0.522
+effect found,same activity,separate pieces,long,0.25,coherence|theta|2,0.003
+effect found,same activity,separate pieces,long,0.25,coherence|theta|4,0.001
+effect found,same activity,separate pieces,long,0.25,coherence|alpha|2,0.0
+effect found,same activity,separate pieces,long,0.25,coherence|alpha|4,0.0
+effect found,same activity,separate pieces,long,0.25,coherence|beta|2,0.009
+effect found,same activity,separate pieces,long,0.25,coherence|beta|4,0.002
+effect found,same activity,separate pieces,long,0.25,wpli|theta|2,0.0
+effect found,same activity,separate pieces,long,0.25,wpli|theta|4,0.0
+effect found,same activity,separate pieces,long,0.25,wpli|alpha|2,0.0
+effect found,same activity,separate pieces,long,0.25,wpli|alpha|4,0.0
+effect found,same activity,separate pieces,long,0.25,wpli|beta|2,0.575
+effect found,same activity,separate pieces,long,0.25,wpli|beta|4,0.144
+effect found,same activity,separate pieces,long,0.25,dwpli|theta|2,0.04
+effect found,same activity,separate pieces,long,0.25,dwpli|theta|4,0.06
+effect found,same activity,separate pieces,long,0.25,dwpli|alpha|2,0.133
+effect found,same activity,separate pieces,long,0.25,dwpli|alpha|4,0.143
+effect found,same activity,separate pieces,long,0.25,dwpli|beta|2,0.933
+effect found,same activity,separate pieces,long,0.25,dwpli|beta|4,0.949
+effect found,same activity,separate pieces,long,0.25,power|theta|2,0.031
+effect found,same activity,separate pieces,long,0.25,power|theta|4,0.03
+effect found,same activity,separate pieces,long,0.25,power|alpha|2,0.032
+effect found,same activity,separate pieces,long,0.25,power|alpha|4,0.032
+effect found,same activity,separate pieces,long,0.25,power|beta|2,0.046
+effect found,same activity,separate pieces,long,0.25,power|beta|4,0.045
+effect found,same activity,separate pieces,long,0.5,coherence|theta|2,0.0
+effect found,same activity,separate pieces,long,0.5,coherence|theta|4,0.0
+effect found,same activity,separate pieces,long,0.5,coherence|alpha|2,0.0
+effect found,same activity,separate pieces,long,0.5,coherence|alpha|4,0.0
+effect found,same activity,separate pieces,long,0.5,coherence|beta|2,0.509
+effect found,same activity,separate pieces,long,0.5,coherence|beta|4,0.414
+effect found,same activity,separate pieces,long,0.5,wpli|theta|2,0.002
+effect found,same activity,separate pieces,long,0.5,wpli|theta|4,0.0
+effect found,same activity,separate pieces,long,0.5,wpli|alpha|2,0.968
+effect found,same activity,separate pieces,long,0.5,wpli|alpha|4,0.533
+effect found,same activity,separate pieces,long,0.5,wpli|beta|2,1.0
+effect found,same activity,separate pieces,long,0.5,wpli|beta|4,1.0
+effect found,same activity,separate pieces,long,0.5,dwpli|theta|2,0.146
+effect found,same activity,separate pieces,long,0.5,dwpli|theta|4,0.206
+effect found,same activity,separate pieces,long,0.5,dwpli|alpha|2,1.0
+effect found,same activity,separate pieces,long,0.5,dwpli|alpha|4,1.0
+effect found,same activity,separate pieces,long,0.5,dwpli|beta|2,1.0
+effect found,same activity,separate pieces,long,0.5,dwpli|beta|4,1.0
+effect found,same activity,separate pieces,long,0.5,power|theta|2,0.037
+effect found,same activity,separate pieces,long,0.5,power|theta|4,0.034
+effect found,same activity,separate pieces,long,0.5,power|alpha|2,0.059
+effect found,same activity,separate pieces,long,0.5,power|alpha|4,0.055
+effect found,same activity,separate pieces,long,0.5,power|beta|2,0.107
+effect found,same activity,separate pieces,long,0.5,power|beta|4,0.107
+effect found,same activity,separate pieces,long,0.75,coherence|theta|2,0.0
+effect found,same activity,separate pieces,long,0.75,coherence|theta|4,0.0
+effect found,same activity,separate pieces,long,0.75,coherence|alpha|2,0.0
+effect found,same activity,separate pieces,long,0.75,coherence|alpha|4,0.0
+effect found,same activity,separate pieces,long,0.75,coherence|beta|2,1.0
+effect found,same activity,separate pieces,long,0.75,coherence|beta|4,0.999
+effect found,same activity,separate pieces,long,0.75,wpli|theta|2,0.241
+effect found,same activity,separate pieces,long,0.75,wpli|theta|4,0.028
+effect found,same activity,separate pieces,long,0.75,wpli|alpha|2,1.0
+effect found,same activity,separate pieces,long,0.75,wpli|alpha|4,1.0
+effect found,same activity,separate pieces,long,0.75,wpli|beta|2,1.0
+effect found,same activity,separate pieces,long,0.75,wpli|beta|4,1.0
+effect found,same activity,separate pieces,long,0.75,dwpli|theta|2,0.502
+effect found,same activity,separate pieces,long,0.75,dwpli|theta|4,0.513
+effect found,same activity,separate pieces,long,0.75,dwpli|alpha|2,1.0
+effect found,same activity,separate pieces,long,0.75,dwpli|alpha|4,1.0
+effect found,same activity,separate pieces,long,0.75,dwpli|beta|2,1.0
+effect found,same activity,separate pieces,long,0.75,dwpli|beta|4,1.0
+effect found,same activity,separate pieces,long,0.75,power|theta|2,0.066
+effect found,same activity,separate pieces,long,0.75,power|theta|4,0.065
+effect found,same activity,separate pieces,long,0.75,power|alpha|2,0.094
+effect found,same activity,separate pieces,long,0.75,power|alpha|4,0.095
+effect found,same activity,separate pieces,long,0.75,power|beta|2,0.219
+effect found,same activity,separate pieces,long,0.75,power|beta|4,0.219
+effect found,same activity,separate pieces,long,1.0,coherence|theta|2,0.0
+effect found,same activity,separate pieces,long,1.0,coherence|theta|4,0.0
+effect found,same activity,separate pieces,long,1.0,coherence|alpha|2,0.0
+effect found,same activity,separate pieces,long,1.0,coherence|alpha|4,0.0
+effect found,same activity,separate pieces,long,1.0,coherence|beta|2,1.0
+effect found,same activity,separate pieces,long,1.0,coherence|beta|4,1.0
+effect found,same activity,separate pieces,long,1.0,wpli|theta|2,0.804
+effect found,same activity,separate pieces,long,1.0,wpli|theta|4,0.611
+effect found,same activity,separate pieces,long,1.0,wpli|alpha|2,1.0
+effect found,same activity,separate pieces,long,1.0,wpli|alpha|4,1.0
+effect found,same activity,separate pieces,long,1.0,wpli|beta|2,1.0
+effect found,same activity,separate pieces,long,1.0,wpli|beta|4,1.0
+effect found,same activity,separate pieces,long,1.0,dwpli|theta|2,0.83
+effect found,same activity,separate pieces,long,1.0,dwpli|theta|4,0.9
+effect found,same activity,separate pieces,long,1.0,dwpli|alpha|2,1.0
+effect found,same activity,separate pieces,long,1.0,dwpli|alpha|4,1.0
+effect found,same activity,separate pieces,long,1.0,dwpli|beta|2,1.0
+effect found,same activity,separate pieces,long,1.0,dwpli|beta|4,1.0
+effect found,same activity,separate pieces,long,1.0,power|theta|2,0.098
+effect found,same activity,separate pieces,long,1.0,power|theta|4,0.098
+effect found,same activity,separate pieces,long,1.0,power|alpha|2,0.157
+effect found,same activity,separate pieces,long,1.0,power|alpha|4,0.152
+effect found,same activity,separate pieces,long,1.0,power|beta|2,0.378
+effect found,same activity,separate pieces,long,1.0,power|beta|4,0.376
+effect found,same activity,separate pieces,short,0.25,coherence|theta|2,0.007
+effect found,same activity,separate pieces,short,0.25,coherence|theta|4,0.007
+effect found,same activity,separate pieces,short,0.25,coherence|alpha|2,0.003
+effect found,same activity,separate pieces,short,0.25,coherence|alpha|4,0.004
+effect found,same activity,separate pieces,short,0.25,coherence|beta|2,0.147
+effect found,same activity,separate pieces,short,0.25,coherence|beta|4,0.253
+effect found,same activity,separate pieces,short,0.25,wpli|theta|2,0.267
+effect found,same activity,separate pieces,short,0.25,wpli|theta|4,0.538
+effect found,same activity,separate pieces,short,0.25,wpli|alpha|2,0.956
+effect found,same activity,separate pieces,short,0.25,wpli|alpha|4,1.0
+effect found,same activity,separate pieces,short,0.25,wpli|beta|2,1.0
+effect found,same activity,separate pieces,short,0.25,wpli|beta|4,1.0
+effect found,same activity,separate pieces,short,0.25,dwpli|theta|2,0.012
+effect found,same activity,separate pieces,short,0.25,dwpli|theta|4,0.003
+effect found,same activity,separate pieces,short,0.25,dwpli|alpha|2,0.124
+effect found,same activity,separate pieces,short,0.25,dwpli|alpha|4,0.104
+effect found,same activity,separate pieces,short,0.25,dwpli|beta|2,0.955
+effect found,same activity,separate pieces,short,0.25,dwpli|beta|4,0.94
+effect found,same activity,separate pieces,short,0.25,power|theta|2,0.017
+effect found,same activity,separate pieces,short,0.25,power|theta|4,0.017
+effect found,same activity,separate pieces,short,0.25,power|alpha|2,0.022
+effect found,same activity,separate pieces,short,0.25,power|alpha|4,0.023
+effect found,same activity,separate pieces,short,0.25,power|beta|2,0.035
+effect found,same activity,separate pieces,short,0.25,power|beta|4,0.036
+effect found,same activity,separate pieces,short,0.5,coherence|theta|2,0.0
+effect found,same activity,separate pieces,short,0.5,coherence|theta|4,0.0
+effect found,same activity,separate pieces,short,0.5,coherence|alpha|2,0.0
+effect found,same activity,separate pieces,short,0.5,coherence|alpha|4,0.0
+effect found,same activity,separate pieces,short,0.5,coherence|beta|2,0.86
+effect found,same activity,separate pieces,short,0.5,coherence|beta|4,0.913
+effect found,same activity,separate pieces,short,0.5,wpli|theta|2,0.391
+effect found,same activity,separate pieces,short,0.5,wpli|theta|4,0.631
+effect found,same activity,separate pieces,short,0.5,wpli|alpha|2,1.0
+effect found,same activity,separate pieces,short,0.5,wpli|alpha|4,1.0
+effect found,same activity,separate pieces,short,0.5,wpli|beta|2,1.0
+effect found,same activity,separate pieces,short,0.5,wpli|beta|4,1.0
+effect found,same activity,separate pieces,short,0.5,dwpli|theta|2,0.046
+effect found,same activity,separate pieces,short,0.5,dwpli|theta|4,0.035
+effect found,same activity,separate pieces,short,0.5,dwpli|alpha|2,0.998
+effect found,same activity,separate pieces,short,0.5,dwpli|alpha|4,0.982
+effect found,same activity,separate pieces,short,0.5,dwpli|beta|2,1.0
+effect found,same activity,separate pieces,short,0.5,dwpli|beta|4,1.0
+effect found,same activity,separate pieces,short,0.5,power|theta|2,0.025
+effect found,same activity,separate pieces,short,0.5,power|theta|4,0.031
+effect found,same activity,separate pieces,short,0.5,power|alpha|2,0.035
+effect found,same activity,separate pieces,short,0.5,power|alpha|4,0.037
+effect found,same activity,separate pieces,short,0.5,power|beta|2,0.078
+effect found,same activity,separate pieces,short,0.5,power|beta|4,0.079
+effect found,same activity,separate pieces,short,0.75,coherence|theta|2,0.0
+effect found,same activity,separate pieces,short,0.75,coherence|theta|4,0.0
+effect found,same activity,separate pieces,short,0.75,coherence|alpha|2,0.0
+effect found,same activity,separate pieces,short,0.75,coherence|alpha|4,0.0
+effect found,same activity,separate pieces,short,0.75,coherence|beta|2,1.0
+effect found,same activity,separate pieces,short,0.75,coherence|beta|4,1.0
+effect found,same activity,separate pieces,short,0.75,wpli|theta|2,0.724
+effect found,same activity,separate pieces,short,0.75,wpli|theta|4,0.85
+effect found,same activity,separate pieces,short,0.75,wpli|alpha|2,1.0
+effect found,same activity,separate pieces,short,0.75,wpli|alpha|4,1.0
+effect found,same activity,separate pieces,short,0.75,wpli|beta|2,1.0
+effect found,same activity,separate pieces,short,0.75,wpli|beta|4,1.0
+effect found,same activity,separate pieces,short,0.75,dwpli|theta|2,0.34
+effect found,same activity,separate pieces,short,0.75,dwpli|theta|4,0.26
+effect found,same activity,separate pieces,short,0.75,dwpli|alpha|2,1.0
+effect found,same activity,separate pieces,short,0.75,dwpli|alpha|4,1.0
+effect found,same activity,separate pieces,short,0.75,dwpli|beta|2,1.0
+effect found,same activity,separate pieces,short,0.75,dwpli|beta|4,1.0
+effect found,same activity,separate pieces,short,0.75,power|theta|2,0.056
+effect found,same activity,separate pieces,short,0.75,power|theta|4,0.057
+effect found,same activity,separate pieces,short,0.75,power|alpha|2,0.072
+effect found,same activity,separate pieces,short,0.75,power|alpha|4,0.072
+effect found,same activity,separate pieces,short,0.75,power|beta|2,0.169
+effect found,same activity,separate pieces,short,0.75,power|beta|4,0.171
+effect found,same activity,separate pieces,short,1.0,coherence|theta|2,0.0
+effect found,same activity,separate pieces,short,1.0,coherence|theta|4,0.0
+effect found,same activity,separate pieces,short,1.0,coherence|alpha|2,0.0
+effect found,same activity,separate pieces,short,1.0,coherence|alpha|4,0.001
+effect found,same activity,separate pieces,short,1.0,coherence|beta|2,1.0
+effect found,same activity,separate pieces,short,1.0,coherence|beta|4,1.0
+effect found,same activity,separate pieces,short,1.0,wpli|theta|2,0.955
+effect found,same activity,separate pieces,short,1.0,wpli|theta|4,0.97
+effect found,same activity,separate pieces,short,1.0,wpli|alpha|2,1.0
+effect found,same activity,separate pieces,short,1.0,wpli|alpha|4,1.0
+effect found,same activity,separate pieces,short,1.0,wpli|beta|2,1.0
+effect found,same activity,separate pieces,short,1.0,wpli|beta|4,1.0
+effect found,same activity,separate pieces,short,1.0,dwpli|theta|2,0.776
+effect found,same activity,separate pieces,short,1.0,dwpli|theta|4,0.702
+effect found,same activity,separate pieces,short,1.0,dwpli|alpha|2,1.0
+effect found,same activity,separate pieces,short,1.0,dwpli|alpha|4,1.0
+effect found,same activity,separate pieces,short,1.0,dwpli|beta|2,1.0
+effect found,same activity,separate pieces,short,1.0,dwpli|beta|4,1.0
+effect found,same activity,separate pieces,short,1.0,power|theta|2,0.084
+effect found,same activity,separate pieces,short,1.0,power|theta|4,0.087
+effect found,same activity,separate pieces,short,1.0,power|alpha|2,0.131
+effect found,same activity,separate pieces,short,1.0,power|alpha|4,0.129
+effect found,same activity,separate pieces,short,1.0,power|beta|2,0.333
+effect found,same activity,separate pieces,short,1.0,power|beta|4,0.334
+false alarm,same activity,same amount,,0,coherence|theta|2,0.053
+false alarm,same activity,same amount,,0,coherence|theta|4,0.058
+false alarm,same activity,same amount,,0,coherence|alpha|2,0.05
+false alarm,same activity,same amount,,0,coherence|alpha|4,0.052
+false alarm,same activity,same amount,,0,coherence|beta|2,0.07
+false alarm,same activity,same amount,,0,coherence|beta|4,0.068
+false alarm,same activity,same amount,,0,wpli|theta|2,0.056
+false alarm,same activity,same amount,,0,wpli|theta|4,0.043
+false alarm,same activity,same amount,,0,wpli|alpha|2,0.049
+false alarm,same activity,same amount,,0,wpli|alpha|4,0.047
+false alarm,same activity,same amount,,0,wpli|beta|2,0.045
+false alarm,same activity,same amount,,0,wpli|beta|4,0.053
+false alarm,same activity,same amount,,0,dwpli|theta|2,0.044
+false alarm,same activity,same amount,,0,dwpli|theta|4,0.041
+false alarm,same activity,same amount,,0,dwpli|alpha|2,0.053
+false alarm,same activity,same amount,,0,dwpli|alpha|4,0.054
+false alarm,same activity,same amount,,0,dwpli|beta|2,0.06
+false alarm,same activity,same amount,,0,dwpli|beta|4,0.066
+false alarm,same activity,same amount,,0,power|theta|2,0.04
+false alarm,same activity,same amount,,0,power|theta|4,0.04
+false alarm,same activity,same amount,,0,power|alpha|2,0.048
+false alarm,same activity,same amount,,0,power|alpha|4,0.047
+false alarm,same activity,same amount,,0,power|beta|2,0.048
+false alarm,same activity,same amount,,0,power|beta|4,0.049
+share long > short,same activity,same amount,,0,coherence|theta|2,0.518
+share long > short,same activity,same amount,,0,coherence|theta|4,0.478
+share long > short,same activity,same amount,,0,coherence|alpha|2,0.466
+share long > short,same activity,same amount,,0,coherence|alpha|4,0.48
+share long > short,same activity,same amount,,0,coherence|beta|2,0.39
+share long > short,same activity,same amount,,0,coherence|beta|4,0.364
+share long > short,same activity,same amount,,0,wpli|theta|2,0.601
+share long > short,same activity,same amount,,0,wpli|theta|4,0.535
+share long > short,same activity,same amount,,0,wpli|alpha|2,0.493
+share long > short,same activity,same amount,,0,wpli|alpha|4,0.484
+share long > short,same activity,same amount,,0,wpli|beta|2,0.426
+share long > short,same activity,same amount,,0,wpli|beta|4,0.483
+share long > short,same activity,same amount,,0,dwpli|theta|2,0.554
+share long > short,same activity,same amount,,0,dwpli|theta|4,0.519
+share long > short,same activity,same amount,,0,dwpli|alpha|2,0.424
+share long > short,same activity,same amount,,0,dwpli|alpha|4,0.41
+share long > short,same activity,same amount,,0,dwpli|beta|2,0.369
+share long > short,same activity,same amount,,0,dwpli|beta|4,0.39
+share long > short,same activity,same amount,,0,power|theta|2,0.523
+share long > short,same activity,same amount,,0,power|theta|4,0.503
+share long > short,same activity,same amount,,0,power|alpha|2,0.517
+share long > short,same activity,same amount,,0,power|alpha|4,0.504
+share long > short,same activity,same amount,,0,power|beta|2,0.516
+share long > short,same activity,same amount,,0,power|beta|4,0.511
+effect found,same activity,same amount,long,0.25,coherence|theta|2,0.007
+effect found,same activity,same amount,long,0.25,coherence|theta|4,0.002
+effect found,same activity,same amount,long,0.25,coherence|alpha|2,0.001
+effect found,same activity,same amount,long,0.25,coherence|alpha|4,0.001
+effect found,same activity,same amount,long,0.25,coherence|beta|2,0.018
+effect found,same activity,same amount,long,0.25,coherence|beta|4,0.016
+effect found,same activity,same amount,long,0.25,wpli|theta|2,0.038
+effect found,same activity,same amount,long,0.25,wpli|theta|4,0.027
+effect found,same activity,same amount,long,0.25,wpli|alpha|2,0.103
+effect found,same activity,same amount,long,0.25,wpli|alpha|4,0.066
+effect found,same activity,same amount,long,0.25,wpli|beta|2,0.935
+effect found,same activity,same amount,long,0.25,wpli|beta|4,0.942
+effect found,same activity,same amount,long,0.25,dwpli|theta|2,0.027
+effect found,same activity,same amount,long,0.25,dwpli|theta|4,0.023
+effect found,same activity,same amount,long,0.25,dwpli|alpha|2,0.097
+effect found,same activity,same amount,long,0.25,dwpli|alpha|4,0.069
+effect found,same activity,same amount,long,0.25,dwpli|beta|2,0.888
+effect found,same activity,same amount,long,0.25,dwpli|beta|4,0.9
+effect found,same activity,same amount,long,0.25,power|theta|2,0.029
+effect found,same activity,same amount,long,0.25,power|theta|4,0.031
+effect found,same activity,same amount,long,0.25,power|alpha|2,0.032
+effect found,same activity,same amount,long,0.25,power|alpha|4,0.032
+effect found,same activity,same amount,long,0.25,power|beta|2,0.042
+effect found,same activity,same amount,long,0.25,power|beta|4,0.042
+effect found,same activity,same amount,long,0.5,coherence|theta|2,0.0
+effect found,same activity,same amount,long,0.5,coherence|theta|4,0.0
+effect found,same activity,same amount,long,0.5,coherence|alpha|2,0.0
+effect found,same activity,same amount,long,0.5,coherence|alpha|4,0.0
+effect found,same activity,same amount,long,0.5,coherence|beta|2,0.58
+effect found,same activity,same amount,long,0.5,coherence|beta|4,0.6
+effect found,same activity,same amount,long,0.5,wpli|theta|2,0.101
+effect found,same activity,same amount,long,0.5,wpli|theta|4,0.092
+effect found,same activity,same amount,long,0.5,wpli|alpha|2,1.0
+effect found,same activity,same amount,long,0.5,wpli|alpha|4,0.987
+effect found,same activity,same amount,long,0.5,wpli|beta|2,1.0
+effect found,same activity,same amount,long,0.5,wpli|beta|4,1.0
+effect found,same activity,same amount,long,0.5,dwpli|theta|2,0.099
+effect found,same activity,same amount,long,0.5,dwpli|theta|4,0.119
+effect found,same activity,same amount,long,0.5,dwpli|alpha|2,0.998
+effect found,same activity,same amount,long,0.5,dwpli|alpha|4,0.989
+effect found,same activity,same amount,long,0.5,dwpli|beta|2,1.0
+effect found,same activity,same amount,long,0.5,dwpli|beta|4,1.0
+effect found,same activity,same amount,long,0.5,power|theta|2,0.037
+effect found,same activity,same amount,long,0.5,power|theta|4,0.032
+effect found,same activity,same amount,long,0.5,power|alpha|2,0.059
+effect found,same activity,same amount,long,0.5,power|alpha|4,0.052
+effect found,same activity,same amount,long,0.5,power|beta|2,0.105
+effect found,same activity,same amount,long,0.5,power|beta|4,0.103
+effect found,same activity,same amount,long,0.75,coherence|theta|2,0.0
+effect found,same activity,same amount,long,0.75,coherence|theta|4,0.0
+effect found,same activity,same amount,long,0.75,coherence|alpha|2,0.0
+effect found,same activity,same amount,long,0.75,coherence|alpha|4,0.0
+effect found,same activity,same amount,long,0.75,coherence|beta|2,1.0
+effect found,same activity,same amount,long,0.75,coherence|beta|4,1.0
+effect found,same activity,same amount,long,0.75,wpli|theta|2,0.467
+effect found,same activity,same amount,long,0.75,wpli|theta|4,0.389
+effect found,same activity,same amount,long,0.75,wpli|alpha|2,1.0
+effect found,same activity,same amount,long,0.75,wpli|alpha|4,1.0
+effect found,same activity,same amount,long,0.75,wpli|beta|2,1.0
+effect found,same activity,same amount,long,0.75,wpli|beta|4,1.0
+effect found,same activity,same amount,long,0.75,dwpli|theta|2,0.427
+effect found,same activity,same amount,long,0.75,dwpli|theta|4,0.403
+effect found,same activity,same amount,long,0.75,dwpli|alpha|2,1.0
+effect found,same activity,same amount,long,0.75,dwpli|alpha|4,1.0
+effect found,same activity,same amount,long,0.75,dwpli|beta|2,1.0
+effect found,same activity,same amount,long,0.75,dwpli|beta|4,1.0
+effect found,same activity,same amount,long,0.75,power|theta|2,0.063
+effect found,same activity,same amount,long,0.75,power|theta|4,0.06
+effect found,same activity,same amount,long,0.75,power|alpha|2,0.096
+effect found,same activity,same amount,long,0.75,power|alpha|4,0.091
+effect found,same activity,same amount,long,0.75,power|beta|2,0.215
+effect found,same activity,same amount,long,0.75,power|beta|4,0.215
+effect found,same activity,same amount,long,1.0,coherence|theta|2,0.0
+effect found,same activity,same amount,long,1.0,coherence|theta|4,0.0
+effect found,same activity,same amount,long,1.0,coherence|alpha|2,0.0
+effect found,same activity,same amount,long,1.0,coherence|alpha|4,0.0
+effect found,same activity,same amount,long,1.0,coherence|beta|2,1.0
+effect found,same activity,same amount,long,1.0,coherence|beta|4,1.0
+effect found,same activity,same amount,long,1.0,wpli|theta|2,0.877
+effect found,same activity,same amount,long,1.0,wpli|theta|4,0.851
+effect found,same activity,same amount,long,1.0,wpli|alpha|2,1.0
+effect found,same activity,same amount,long,1.0,wpli|alpha|4,1.0
+effect found,same activity,same amount,long,1.0,wpli|beta|2,1.0
+effect found,same activity,same amount,long,1.0,wpli|beta|4,1.0
+effect found,same activity,same amount,long,1.0,dwpli|theta|2,0.782
+effect found,same activity,same amount,long,1.0,dwpli|theta|4,0.821
+effect found,same activity,same amount,long,1.0,dwpli|alpha|2,1.0
+effect found,same activity,same amount,long,1.0,dwpli|alpha|4,1.0
+effect found,same activity,same amount,long,1.0,dwpli|beta|2,1.0
+effect found,same activity,same amount,long,1.0,dwpli|beta|4,1.0
+effect found,same activity,same amount,long,1.0,power|theta|2,0.097
+effect found,same activity,same amount,long,1.0,power|theta|4,0.094
+effect found,same activity,same amount,long,1.0,power|alpha|2,0.158
+effect found,same activity,same amount,long,1.0,power|alpha|4,0.145
+effect found,same activity,same amount,long,1.0,power|beta|2,0.372
+effect found,same activity,same amount,long,1.0,power|beta|4,0.376
+effect found,same activity,same amount,short,0.25,coherence|theta|2,0.004
+effect found,same activity,same amount,short,0.25,coherence|theta|4,0.004
+effect found,same activity,same amount,short,0.25,coherence|alpha|2,0.002
+effect found,same activity,same amount,short,0.25,coherence|alpha|4,0.001
+effect found,same activity,same amount,short,0.25,coherence|beta|2,0.076
+effect found,same activity,same amount,short,0.25,coherence|beta|4,0.087
+effect found,same activity,same amount,short,0.25,wpli|theta|2,0.009
+effect found,same activity,same amount,short,0.25,wpli|theta|4,0.009
+effect found,same activity,same amount,short,0.25,wpli|alpha|2,0.105
+effect found,same activity,same amount,short,0.25,wpli|alpha|4,0.108
+effect found,same activity,same amount,short,0.25,wpli|beta|2,0.983
+effect found,same activity,same amount,short,0.25,wpli|beta|4,0.953
+effect found,same activity,same amount,short,0.25,dwpli|theta|2,0.015
+effect found,same activity,same amount,short,0.25,dwpli|theta|4,0.014
+effect found,same activity,same amount,short,0.25,dwpli|alpha|2,0.152
+effect found,same activity,same amount,short,0.25,dwpli|alpha|4,0.152
+effect found,same activity,same amount,short,0.25,dwpli|beta|2,0.977
+effect found,same activity,same amount,short,0.25,dwpli|beta|4,0.971
+effect found,same activity,same amount,short,0.25,power|theta|2,0.014
+effect found,same activity,same amount,short,0.25,power|theta|4,0.021
+effect found,same activity,same amount,short,0.25,power|alpha|2,0.024
+effect found,same activity,same amount,short,0.25,power|alpha|4,0.022
+effect found,same activity,same amount,short,0.25,power|beta|2,0.035
+effect found,same activity,same amount,short,0.25,power|beta|4,0.038
+effect found,same activity,same amount,short,0.5,coherence|theta|2,0.0
+effect found,same activity,same amount,short,0.5,coherence|theta|4,0.0
+effect found,same activity,same amount,short,0.5,coherence|alpha|2,0.0
+effect found,same activity,same amount,short,0.5,coherence|alpha|4,0.0
+effect found,same activity,same amount,short,0.5,coherence|beta|2,0.78
+effect found,same activity,same amount,short,0.5,coherence|beta|4,0.759
+effect found,same activity,same amount,short,0.5,wpli|theta|2,0.036
+effect found,same activity,same amount,short,0.5,wpli|theta|4,0.06
+effect found,same activity,same amount,short,0.5,wpli|alpha|2,0.998
+effect found,same activity,same amount,short,0.5,wpli|alpha|4,0.976
+effect found,same activity,same amount,short,0.5,wpli|beta|2,1.0
+effect found,same activity,same amount,short,0.5,wpli|beta|4,1.0
+effect found,same activity,same amount,short,0.5,dwpli|theta|2,0.057
+effect found,same activity,same amount,short,0.5,dwpli|theta|4,0.08
+effect found,same activity,same amount,short,0.5,dwpli|alpha|2,0.998
+effect found,same activity,same amount,short,0.5,dwpli|alpha|4,0.992
+effect found,same activity,same amount,short,0.5,dwpli|beta|2,1.0
+effect found,same activity,same amount,short,0.5,dwpli|beta|4,1.0
+effect found,same activity,same amount,short,0.5,power|theta|2,0.025
+effect found,same activity,same amount,short,0.5,power|theta|4,0.033
+effect found,same activity,same amount,short,0.5,power|alpha|2,0.034
+effect found,same activity,same amount,short,0.5,power|alpha|4,0.037
+effect found,same activity,same amount,short,0.5,power|beta|2,0.076
+effect found,same activity,same amount,short,0.5,power|beta|4,0.08
+effect found,same activity,same amount,short,0.75,coherence|theta|2,0.0
+effect found,same activity,same amount,short,0.75,coherence|theta|4,0.0
+effect found,same activity,same amount,short,0.75,coherence|alpha|2,0.0
+effect found,same activity,same amount,short,0.75,coherence|alpha|4,0.0
+effect found,same activity,same amount,short,0.75,coherence|beta|2,1.0
+effect found,same activity,same amount,short,0.75,coherence|beta|4,1.0
+effect found,same activity,same amount,short,0.75,wpli|theta|2,0.337
+effect found,same activity,same amount,short,0.75,wpli|theta|4,0.34
+effect found,same activity,same amount,short,0.75,wpli|alpha|2,1.0
+effect found,same activity,same amount,short,0.75,wpli|alpha|4,1.0
+effect found,same activity,same amount,short,0.75,wpli|beta|2,1.0
+effect found,same activity,same amount,short,0.75,wpli|beta|4,1.0
+effect found,same activity,same amount,short,0.75,dwpli|theta|2,0.331
+effect found,same activity,same amount,short,0.75,dwpli|theta|4,0.358
+effect found,same activity,same amount,short,0.75,dwpli|alpha|2,1.0
+effect found,same activity,same amount,short,0.75,dwpli|alpha|4,1.0
+effect found,same activity,same amount,short,0.75,dwpli|beta|2,1.0
+effect found,same activity,same amount,short,0.75,dwpli|beta|4,1.0
+effect found,same activity,same amount,short,0.75,power|theta|2,0.052
+effect found,same activity,same amount,short,0.75,power|theta|4,0.06
+effect found,same activity,same amount,short,0.75,power|alpha|2,0.073
+effect found,same activity,same amount,short,0.75,power|alpha|4,0.073
+effect found,same activity,same amount,short,0.75,power|beta|2,0.174
+effect found,same activity,same amount,short,0.75,power|beta|4,0.174
+effect found,same activity,same amount,short,1.0,coherence|theta|2,0.0
+effect found,same activity,same amount,short,1.0,coherence|theta|4,0.0
+effect found,same activity,same amount,short,1.0,coherence|alpha|2,0.0
+effect found,same activity,same amount,short,1.0,coherence|alpha|4,0.0
+effect found,same activity,same amount,short,1.0,coherence|beta|2,1.0
+effect found,same activity,same amount,short,1.0,coherence|beta|4,1.0
+effect found,same activity,same amount,short,1.0,wpli|theta|2,0.805
+effect found,same activity,same amount,short,1.0,wpli|theta|4,0.823
+effect found,same activity,same amount,short,1.0,wpli|alpha|2,1.0
+effect found,same activity,same amount,short,1.0,wpli|alpha|4,1.0
+effect found,same activity,same amount,short,1.0,wpli|beta|2,1.0
+effect found,same activity,same amount,short,1.0,wpli|beta|4,1.0
+effect found,same activity,same amount,short,1.0,dwpli|theta|2,0.758
+effect found,same activity,same amount,short,1.0,dwpli|theta|4,0.8
+effect found,same activity,same amount,short,1.0,dwpli|alpha|2,1.0
+effect found,same activity,same amount,short,1.0,dwpli|alpha|4,1.0
+effect found,same activity,same amount,short,1.0,dwpli|beta|2,1.0
+effect found,same activity,same amount,short,1.0,dwpli|beta|4,1.0
+effect found,same activity,same amount,short,1.0,power|theta|2,0.085
+effect found,same activity,same amount,short,1.0,power|theta|4,0.091
+effect found,same activity,same amount,short,1.0,power|alpha|2,0.132
+effect found,same activity,same amount,short,1.0,power|alpha|4,0.135
+effect found,same activity,same amount,short,1.0,power|beta|2,0.333
+effect found,same activity,same amount,short,1.0,power|beta|4,0.338
+false alarm,same activity,same amount + activity,,0,coherence|theta|2,0.057
+false alarm,same activity,same amount + activity,,0,coherence|theta|4,0.056
+false alarm,same activity,same amount + activity,,0,coherence|alpha|2,0.048
+false alarm,same activity,same amount + activity,,0,coherence|alpha|4,0.042
+false alarm,same activity,same amount + activity,,0,coherence|beta|2,0.059
+false alarm,same activity,same amount + activity,,0,coherence|beta|4,0.052
+false alarm,same activity,same amount + activity,,0,wpli|theta|2,0.054
+false alarm,same activity,same amount + activity,,0,wpli|theta|4,0.058
+false alarm,same activity,same amount + activity,,0,wpli|alpha|2,0.051
+false alarm,same activity,same amount + activity,,0,wpli|alpha|4,0.048
+false alarm,same activity,same amount + activity,,0,wpli|beta|2,0.05
+false alarm,same activity,same amount + activity,,0,wpli|beta|4,0.049
+false alarm,same activity,same amount + activity,,0,dwpli|theta|2,0.056
+false alarm,same activity,same amount + activity,,0,dwpli|theta|4,0.052
+false alarm,same activity,same amount + activity,,0,dwpli|alpha|2,0.046
+false alarm,same activity,same amount + activity,,0,dwpli|alpha|4,0.042
+false alarm,same activity,same amount + activity,,0,dwpli|beta|2,0.051
+false alarm,same activity,same amount + activity,,0,dwpli|beta|4,0.044
+false alarm,same activity,same amount + activity,,0,power|theta|2,0.041
+false alarm,same activity,same amount + activity,,0,power|theta|4,0.044
+false alarm,same activity,same amount + activity,,0,power|alpha|2,0.041
+false alarm,same activity,same amount + activity,,0,power|alpha|4,0.045
+false alarm,same activity,same amount + activity,,0,power|beta|2,0.047
+false alarm,same activity,same amount + activity,,0,power|beta|4,0.046
+share long > short,same activity,same amount + activity,,0,coherence|theta|2,0.481
+share long > short,same activity,same amount + activity,,0,coherence|theta|4,0.474
+share long > short,same activity,same amount + activity,,0,coherence|alpha|2,0.499
+share long > short,same activity,same amount + activity,,0,coherence|alpha|4,0.484
+share long > short,same activity,same amount + activity,,0,coherence|beta|2,0.507
+share long > short,same activity,same amount + activity,,0,coherence|beta|4,0.508
+share long > short,same activity,same amount + activity,,0,wpli|theta|2,0.489
+share long > short,same activity,same amount + activity,,0,wpli|theta|4,0.502
+share long > short,same activity,same amount + activity,,0,wpli|alpha|2,0.498
+share long > short,same activity,same amount + activity,,0,wpli|alpha|4,0.51
+share long > short,same activity,same amount + activity,,0,wpli|beta|2,0.517
+share long > short,same activity,same amount + activity,,0,wpli|beta|4,0.513
+share long > short,same activity,same amount + activity,,0,dwpli|theta|2,0.494
+share long > short,same activity,same amount + activity,,0,dwpli|theta|4,0.503
+share long > short,same activity,same amount + activity,,0,dwpli|alpha|2,0.511
+share long > short,same activity,same amount + activity,,0,dwpli|alpha|4,0.502
+share long > short,same activity,same amount + activity,,0,dwpli|beta|2,0.518
+share long > short,same activity,same amount + activity,,0,dwpli|beta|4,0.529
+share long > short,same activity,same amount + activity,,0,power|theta|2,0.499
+share long > short,same activity,same amount + activity,,0,power|theta|4,0.498
+share long > short,same activity,same amount + activity,,0,power|alpha|2,0.513
+share long > short,same activity,same amount + activity,,0,power|alpha|4,0.513
+share long > short,same activity,same amount + activity,,0,power|beta|2,0.487
+share long > short,same activity,same amount + activity,,0,power|beta|4,0.491
+effect found,same activity,same amount + activity,long,0.25,coherence|theta|2,0.002
+effect found,same activity,same amount + activity,long,0.25,coherence|theta|4,0.002
+effect found,same activity,same amount + activity,long,0.25,coherence|alpha|2,0.0
+effect found,same activity,same amount + activity,long,0.25,coherence|alpha|4,0.001
+effect found,same activity,same amount + activity,long,0.25,coherence|beta|2,0.04
+effect found,same activity,same amount + activity,long,0.25,coherence|beta|4,0.038
+effect found,same activity,same amount + activity,long,0.25,wpli|theta|2,0.022
+effect found,same activity,same amount + activity,long,0.25,wpli|theta|4,0.022
+effect found,same activity,same amount + activity,long,0.25,wpli|alpha|2,0.086
+effect found,same activity,same amount + activity,long,0.25,wpli|alpha|4,0.084
+effect found,same activity,same amount + activity,long,0.25,wpli|beta|2,0.939
+effect found,same activity,same amount + activity,long,0.25,wpli|beta|4,0.923
+effect found,same activity,same amount + activity,long,0.25,dwpli|theta|2,0.025
+effect found,same activity,same amount + activity,long,0.25,dwpli|theta|4,0.021
+effect found,same activity,same amount + activity,long,0.25,dwpli|alpha|2,0.096
+effect found,same activity,same amount + activity,long,0.25,dwpli|alpha|4,0.099
+effect found,same activity,same amount + activity,long,0.25,dwpli|beta|2,0.923
+effect found,same activity,same amount + activity,long,0.25,dwpli|beta|4,0.916
+effect found,same activity,same amount + activity,long,0.25,power|theta|2,0.025
+effect found,same activity,same amount + activity,long,0.25,power|theta|4,0.023
+effect found,same activity,same amount + activity,long,0.25,power|alpha|2,0.032
+effect found,same activity,same amount + activity,long,0.25,power|alpha|4,0.031
+effect found,same activity,same amount + activity,long,0.25,power|beta|2,0.039
+effect found,same activity,same amount + activity,long,0.25,power|beta|4,0.04
+effect found,same activity,same amount + activity,long,0.5,coherence|theta|2,0.0
+effect found,same activity,same amount + activity,long,0.5,coherence|theta|4,0.0
+effect found,same activity,same amount + activity,long,0.5,coherence|alpha|2,0.0
+effect found,same activity,same amount + activity,long,0.5,coherence|alpha|4,0.0
+effect found,same activity,same amount + activity,long,0.5,coherence|beta|2,0.665
+effect found,same activity,same amount + activity,long,0.5,coherence|beta|4,0.652
+effect found,same activity,same amount + activity,long,0.5,wpli|theta|2,0.081
+effect found,same activity,same amount + activity,long,0.5,wpli|theta|4,0.069
+effect found,same activity,same amount + activity,long,0.5,wpli|alpha|2,0.997
+effect found,same activity,same amount + activity,long,0.5,wpli|alpha|4,0.972
+effect found,same activity,same amount + activity,long,0.5,wpli|beta|2,1.0
+effect found,same activity,same amount + activity,long,0.5,wpli|beta|4,1.0
+effect found,same activity,same amount + activity,long,0.5,dwpli|theta|2,0.104
+effect found,same activity,same amount + activity,long,0.5,dwpli|theta|4,0.087
+effect found,same activity,same amount + activity,long,0.5,dwpli|alpha|2,0.997
+effect found,same activity,same amount + activity,long,0.5,dwpli|alpha|4,0.977
+effect found,same activity,same amount + activity,long,0.5,dwpli|beta|2,1.0
+effect found,same activity,same amount + activity,long,0.5,dwpli|beta|4,1.0
+effect found,same activity,same amount + activity,long,0.5,power|theta|2,0.034
+effect found,same activity,same amount + activity,long,0.5,power|theta|4,0.034
+effect found,same activity,same amount + activity,long,0.5,power|alpha|2,0.057
+effect found,same activity,same amount + activity,long,0.5,power|alpha|4,0.052
+effect found,same activity,same amount + activity,long,0.5,power|beta|2,0.098
+effect found,same activity,same amount + activity,long,0.5,power|beta|4,0.098
+effect found,same activity,same amount + activity,long,0.75,coherence|theta|2,0.0
+effect found,same activity,same amount + activity,long,0.75,coherence|theta|4,0.0
+effect found,same activity,same amount + activity,long,0.75,coherence|alpha|2,0.0
+effect found,same activity,same amount + activity,long,0.75,coherence|alpha|4,0.0
+effect found,same activity,same amount + activity,long,0.75,coherence|beta|2,1.0
+effect found,same activity,same amount + activity,long,0.75,coherence|beta|4,1.0
+effect found,same activity,same amount + activity,long,0.75,wpli|theta|2,0.437
+effect found,same activity,same amount + activity,long,0.75,wpli|theta|4,0.345
+effect found,same activity,same amount + activity,long,0.75,wpli|alpha|2,1.0
+effect found,same activity,same amount + activity,long,0.75,wpli|alpha|4,1.0
+effect found,same activity,same amount + activity,long,0.75,wpli|beta|2,1.0
+effect found,same activity,same amount + activity,long,0.75,wpli|beta|4,1.0
+effect found,same activity,same amount + activity,long,0.75,dwpli|theta|2,0.414
+effect found,same activity,same amount + activity,long,0.75,dwpli|theta|4,0.367
+effect found,same activity,same amount + activity,long,0.75,dwpli|alpha|2,1.0
+effect found,same activity,same amount + activity,long,0.75,dwpli|alpha|4,1.0
+effect found,same activity,same amount + activity,long,0.75,dwpli|beta|2,1.0
+effect found,same activity,same amount + activity,long,0.75,dwpli|beta|4,1.0
+effect found,same activity,same amount + activity,long,0.75,power|theta|2,0.053
+effect found,same activity,same amount + activity,long,0.75,power|theta|4,0.051
+effect found,same activity,same amount + activity,long,0.75,power|alpha|2,0.088
+effect found,same activity,same amount + activity,long,0.75,power|alpha|4,0.093
+effect found,same activity,same amount + activity,long,0.75,power|beta|2,0.204
+effect found,same activity,same amount + activity,long,0.75,power|beta|4,0.201
+effect found,same activity,same amount + activity,long,1.0,coherence|theta|2,0.0
+effect found,same activity,same amount + activity,long,1.0,coherence|theta|4,0.0
+effect found,same activity,same amount + activity,long,1.0,coherence|alpha|2,0.0
+effect found,same activity,same amount + activity,long,1.0,coherence|alpha|4,0.0
+effect found,same activity,same amount + activity,long,1.0,coherence|beta|2,1.0
+effect found,same activity,same amount + activity,long,1.0,coherence|beta|4,1.0
+effect found,same activity,same amount + activity,long,1.0,wpli|theta|2,0.86
+effect found,same activity,same amount + activity,long,1.0,wpli|theta|4,0.788
+effect found,same activity,same amount + activity,long,1.0,wpli|alpha|2,1.0
+effect found,same activity,same amount + activity,long,1.0,wpli|alpha|4,1.0
+effect found,same activity,same amount + activity,long,1.0,wpli|beta|2,1.0
+effect found,same activity,same amount + activity,long,1.0,wpli|beta|4,1.0
+effect found,same activity,same amount + activity,long,1.0,dwpli|theta|2,0.775
+effect found,same activity,same amount + activity,long,1.0,dwpli|theta|4,0.761
+effect found,same activity,same amount + activity,long,1.0,dwpli|alpha|2,1.0
+effect found,same activity,same amount + activity,long,1.0,dwpli|alpha|4,1.0
+effect found,same activity,same amount + activity,long,1.0,dwpli|beta|2,1.0
+effect found,same activity,same amount + activity,long,1.0,dwpli|beta|4,1.0
+effect found,same activity,same amount + activity,long,1.0,power|theta|2,0.084
+effect found,same activity,same amount + activity,long,1.0,power|theta|4,0.087
+effect found,same activity,same amount + activity,long,1.0,power|alpha|2,0.152
+effect found,same activity,same amount + activity,long,1.0,power|alpha|4,0.144
+effect found,same activity,same amount + activity,long,1.0,power|beta|2,0.359
+effect found,same activity,same amount + activity,long,1.0,power|beta|4,0.362
+effect found,same activity,same amount + activity,short,0.25,coherence|theta|2,0.004
+effect found,same activity,same amount + activity,short,0.25,coherence|theta|4,0.004
+effect found,same activity,same amount + activity,short,0.25,coherence|alpha|2,0.001
+effect found,same activity,same amount + activity,short,0.25,coherence|alpha|4,0.001
+effect found,same activity,same amount + activity,short,0.25,coherence|beta|2,0.045
+effect found,same activity,same amount + activity,short,0.25,coherence|beta|4,0.045
+effect found,same activity,same amount + activity,short,0.25,wpli|theta|2,0.023
+effect found,same activity,same amount + activity,short,0.25,wpli|theta|4,0.022
+effect found,same activity,same amount + activity,short,0.25,wpli|alpha|2,0.096
+effect found,same activity,same amount + activity,short,0.25,wpli|alpha|4,0.079
+effect found,same activity,same amount + activity,short,0.25,wpli|beta|2,0.956
+effect found,same activity,same amount + activity,short,0.25,wpli|beta|4,0.943
+effect found,same activity,same amount + activity,short,0.25,dwpli|theta|2,0.027
+effect found,same activity,same amount + activity,short,0.25,dwpli|theta|4,0.026
+effect found,same activity,same amount + activity,short,0.25,dwpli|alpha|2,0.108
+effect found,same activity,same amount + activity,short,0.25,dwpli|alpha|4,0.1
+effect found,same activity,same amount + activity,short,0.25,dwpli|beta|2,0.934
+effect found,same activity,same amount + activity,short,0.25,dwpli|beta|4,0.925
+effect found,same activity,same amount + activity,short,0.25,power|theta|2,0.023
+effect found,same activity,same amount + activity,short,0.25,power|theta|4,0.023
+effect found,same activity,same amount + activity,short,0.25,power|alpha|2,0.025
+effect found,same activity,same amount + activity,short,0.25,power|alpha|4,0.025
+effect found,same activity,same amount + activity,short,0.25,power|beta|2,0.042
+effect found,same activity,same amount + activity,short,0.25,power|beta|4,0.042
+effect found,same activity,same amount + activity,short,0.5,coherence|theta|2,0.0
+effect found,same activity,same amount + activity,short,0.5,coherence|theta|4,0.0
+effect found,same activity,same amount + activity,short,0.5,coherence|alpha|2,0.0
+effect found,same activity,same amount + activity,short,0.5,coherence|alpha|4,0.0
+effect found,same activity,same amount + activity,short,0.5,coherence|beta|2,0.672
+effect found,same activity,same amount + activity,short,0.5,coherence|beta|4,0.635
+effect found,same activity,same amount + activity,short,0.5,wpli|theta|2,0.093
+effect found,same activity,same amount + activity,short,0.5,wpli|theta|4,0.078
+effect found,same activity,same amount + activity,short,0.5,wpli|alpha|2,0.998
+effect found,same activity,same amount + activity,short,0.5,wpli|alpha|4,0.965
+effect found,same activity,same amount + activity,short,0.5,wpli|beta|2,1.0
+effect found,same activity,same amount + activity,short,0.5,wpli|beta|4,1.0
+effect found,same activity,same amount + activity,short,0.5,dwpli|theta|2,0.105
+effect found,same activity,same amount + activity,short,0.5,dwpli|theta|4,0.101
+effect found,same activity,same amount + activity,short,0.5,dwpli|alpha|2,0.995
+effect found,same activity,same amount + activity,short,0.5,dwpli|alpha|4,0.976
+effect found,same activity,same amount + activity,short,0.5,dwpli|beta|2,1.0
+effect found,same activity,same amount + activity,short,0.5,dwpli|beta|4,1.0
+effect found,same activity,same amount + activity,short,0.5,power|theta|2,0.038
+effect found,same activity,same amount + activity,short,0.5,power|theta|4,0.038
+effect found,same activity,same amount + activity,short,0.5,power|alpha|2,0.039
+effect found,same activity,same amount + activity,short,0.5,power|alpha|4,0.037
+effect found,same activity,same amount + activity,short,0.5,power|beta|2,0.092
+effect found,same activity,same amount + activity,short,0.5,power|beta|4,0.095
+effect found,same activity,same amount + activity,short,0.75,coherence|theta|2,0.0
+effect found,same activity,same amount + activity,short,0.75,coherence|theta|4,0.0
+effect found,same activity,same amount + activity,short,0.75,coherence|alpha|2,0.0
+effect found,same activity,same amount + activity,short,0.75,coherence|alpha|4,0.0
+effect found,same activity,same amount + activity,short,0.75,coherence|beta|2,1.0
+effect found,same activity,same amount + activity,short,0.75,coherence|beta|4,1.0
+effect found,same activity,same amount + activity,short,0.75,wpli|theta|2,0.456
+effect found,same activity,same amount + activity,short,0.75,wpli|theta|4,0.37
+effect found,same activity,same amount + activity,short,0.75,wpli|alpha|2,1.0
+effect found,same activity,same amount + activity,short,0.75,wpli|alpha|4,1.0
+effect found,same activity,same amount + activity,short,0.75,wpli|beta|2,1.0
+effect found,same activity,same amount + activity,short,0.75,wpli|beta|4,1.0
+effect found,same activity,same amount + activity,short,0.75,dwpli|theta|2,0.433
+effect found,same activity,same amount + activity,short,0.75,dwpli|theta|4,0.379
+effect found,same activity,same amount + activity,short,0.75,dwpli|alpha|2,1.0
+effect found,same activity,same amount + activity,short,0.75,dwpli|alpha|4,1.0
+effect found,same activity,same amount + activity,short,0.75,dwpli|beta|2,1.0
+effect found,same activity,same amount + activity,short,0.75,dwpli|beta|4,1.0
+effect found,same activity,same amount + activity,short,0.75,power|theta|2,0.062
+effect found,same activity,same amount + activity,short,0.75,power|theta|4,0.067
+effect found,same activity,same amount + activity,short,0.75,power|alpha|2,0.077
+effect found,same activity,same amount + activity,short,0.75,power|alpha|4,0.074
+effect found,same activity,same amount + activity,short,0.75,power|beta|2,0.185
+effect found,same activity,same amount + activity,short,0.75,power|beta|4,0.185
+effect found,same activity,same amount + activity,short,1.0,coherence|theta|2,0.0
+effect found,same activity,same amount + activity,short,1.0,coherence|theta|4,0.0
+effect found,same activity,same amount + activity,short,1.0,coherence|alpha|2,0.0
+effect found,same activity,same amount + activity,short,1.0,coherence|alpha|4,0.0
+effect found,same activity,same amount + activity,short,1.0,coherence|beta|2,1.0
+effect found,same activity,same amount + activity,short,1.0,coherence|beta|4,1.0
+effect found,same activity,same amount + activity,short,1.0,wpli|theta|2,0.853
+effect found,same activity,same amount + activity,short,1.0,wpli|theta|4,0.789
+effect found,same activity,same amount + activity,short,1.0,wpli|alpha|2,1.0
+effect found,same activity,same amount + activity,short,1.0,wpli|alpha|4,1.0
+effect found,same activity,same amount + activity,short,1.0,wpli|beta|2,1.0
+effect found,same activity,same amount + activity,short,1.0,wpli|beta|4,1.0
+effect found,same activity,same amount + activity,short,1.0,dwpli|theta|2,0.772
+effect found,same activity,same amount + activity,short,1.0,dwpli|theta|4,0.776
+effect found,same activity,same amount + activity,short,1.0,dwpli|alpha|2,1.0
+effect found,same activity,same amount + activity,short,1.0,dwpli|alpha|4,1.0
+effect found,same activity,same amount + activity,short,1.0,dwpli|beta|2,1.0
+effect found,same activity,same amount + activity,short,1.0,dwpli|beta|4,1.0
+effect found,same activity,same amount + activity,short,1.0,power|theta|2,0.097
+effect found,same activity,same amount + activity,short,1.0,power|theta|4,0.098
+effect found,same activity,same amount + activity,short,1.0,power|alpha|2,0.138
+effect found,same activity,same amount + activity,short,1.0,power|alpha|4,0.136
+effect found,same activity,same amount + activity,short,1.0,power|beta|2,0.347
+effect found,same activity,same amount + activity,short,1.0,power|beta|4,0.35
+eyes closed vs open found (closed higher),rest,no overlap,,0,coherence|theta|2,0.001
+eyes closed vs open found (closed higher),rest,no overlap,,0,coherence|theta|4,0.001
+eyes closed vs open found (closed higher),rest,no overlap,,0,coherence|alpha|2,0.569
+eyes closed vs open found (closed higher),rest,no overlap,,0,coherence|alpha|4,0.585
+eyes closed vs open found (closed higher),rest,no overlap,,0,coherence|beta|2,0.351
+eyes closed vs open found (closed higher),rest,no overlap,,0,coherence|beta|4,0.378
+eyes closed vs open found (closed higher),rest,no overlap,,0,wpli|theta|2,0.0
+eyes closed vs open found (closed higher),rest,no overlap,,0,wpli|theta|4,0.0
+eyes closed vs open found (closed higher),rest,no overlap,,0,wpli|alpha|2,0.257
+eyes closed vs open found (closed higher),rest,no overlap,,0,wpli|alpha|4,0.306
+eyes closed vs open found (closed higher),rest,no overlap,,0,wpli|beta|2,0.167
+eyes closed vs open found (closed higher),rest,no overlap,,0,wpli|beta|4,0.174
+eyes closed vs open found (closed higher),rest,no overlap,,0,dwpli|theta|2,0.001
+eyes closed vs open found (closed higher),rest,no overlap,,0,dwpli|theta|4,0.0
+eyes closed vs open found (closed higher),rest,no overlap,,0,dwpli|alpha|2,0.22
+eyes closed vs open found (closed higher),rest,no overlap,,0,dwpli|alpha|4,0.258
+eyes closed vs open found (closed higher),rest,no overlap,,0,dwpli|beta|2,0.151
+eyes closed vs open found (closed higher),rest,no overlap,,0,dwpli|beta|4,0.134
+eyes closed vs open found (closed higher),rest,no overlap,,0,power|theta|2,0.008
+eyes closed vs open found (closed higher),rest,no overlap,,0,power|theta|4,0.008
+eyes closed vs open found (closed higher),rest,no overlap,,0,power|alpha|2,0.383
+eyes closed vs open found (closed higher),rest,no overlap,,0,power|alpha|4,0.396
+eyes closed vs open found (closed higher),rest,no overlap,,0,power|beta|2,0.033
+eyes closed vs open found (closed higher),rest,no overlap,,0,power|beta|4,0.038

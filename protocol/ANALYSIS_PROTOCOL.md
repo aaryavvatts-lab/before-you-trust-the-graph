@@ -89,3 +89,5 @@ Estimators are compared with an independent library. Independent noise with equa
    - *Expectation, stated in advance:* the rate rises with the ratio, and at a fixed unequal ratio it also rises with the number of people, because a steady bias is easier to detect with more people.
    - *Repeat:* the same with the 1000 microvolt limit.
    - The same two questions are also answered with random numbers and no brain, using the notebook's own code and 2,000 made-up experiments per setting.
+7. **2026-12-25, written down late.** Two additions were run right after Study B and before this entry: 200 repeated random picks for the "same amount" level (`src/study_b_resample.py`) and the curve of score against minutes of data (`src/length_curve.py`). Both are reported as additions.
+8. **2026-12-25, added in review, after all results were known.** `src/study_a_notes.py` counts which part of the rest recording causes the false alarms that remain for power, whether coherence rises or falls when a signal is planted, and how often luck gives several of the 24 analyses at once. These only explain earlier results. No rate in the main tables changed.

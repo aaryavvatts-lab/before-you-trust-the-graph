@@ -31,6 +31,8 @@ if __name__ == '__main__':
     p = np.array([core.perm_p(np.hstack([A[:, k].T, P[:, k].T]))[0] for k in range(N)]); s = (p < .05).sum(1)
     print(len(A), len(P), f'count of 24 per pick: median {np.median(s):.0f}, mean {s.mean():.2f}, max {s.max()}, share with none {np.mean(s == 0):.2f}')
     rows = [dict(analysis='|'.join(map(str, g)), mean_active=round(A[:, :, i].mean(), 4), mean_passive=round(P[:, :, i].mean(), 4), median_p=round(np.median(p[:, i]), 4), share_significant=round((p[:, i] < .05).mean(), 3)) for i, g in enumerate(core.GRID)]
+    with open(sys.argv[2].replace('.csv', '_counts.csv'), 'w', newline='') as fh:    # how many of the 24 were significant in each pick
+        wr = csv.writer(fh); wr.writerow(('number', 'significant_of_24')); wr.writerows([(i + 1, int(x)) for i, x in enumerate(s)])
     with open(sys.argv[2], 'w', newline='') as fh:
         w = csv.DictWriter(fh, rows[0]); w.writeheader(); w.writerows(rows)
     for r in rows:

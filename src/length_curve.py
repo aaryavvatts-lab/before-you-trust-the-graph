@@ -1,5 +1,6 @@
 """Same people, different amounts of data: how beta-band measures change with minutes analysed.
-Also writes the small table used in the lesson. Descriptive; no group test is done here."""
+Also writes the small table used in the lesson. Descriptive; no group test is done here.
+Usage: python src/length_curve.py <ds008496 folder> results/markers.csv results/length_curve.csv lesson/data/people.csv"""
 import csv, glob, os, sys
 from concurrent.futures import ProcessPoolExecutor
 import numpy as np

@@ -17,7 +17,7 @@ def gap():
     d = pd.read_csv('lesson/data/people.csv'); rng = np.random.default_rng(1)
     panels = (('connection_all_data', '(a) What students see first', 'Connection score', (0, .3)), ('minutes_recorded', '(b) What they find next', 'Minutes recorded', (0, 60)),
               ('connection_equal_pieces', '(c) Same amount of data', 'Connection score', (0, .3)))
-    fig, axes = plt.subplots(1, 3, figsize=(7, 2.1), gridspec_kw={'wspace': .38})
+    fig, axes = plt.subplots(1, 3, figsize=(7, 1.85), gridspec_kw={'wspace': .38})
     for ax, (col, title, ylab, lim) in zip(axes, panels):
         for i, (g, c, m) in enumerate((('active', BLUE, 'o'), ('passive', ORANGE, 's'))):
             v = d[d.group == g][col].to_numpy(); mid = np.median(v) if col == 'minutes_recorded' else v.mean()
@@ -30,7 +30,7 @@ def gap():
 
 def length():
     d = pd.read_csv('results/length_curve.csv'); p = d.groupby(['group', 'sub', 'minutes'])[['wpli', 'pieces']].mean().reset_index()
-    fig, ax = plt.subplots(figsize=(3.4, 2.35))
+    fig, ax = plt.subplots(figsize=(3.4, 2.1))
     for g, c, m, name in (('active', BLUE, 'o', 'Active group (long recordings)'), ('passive', ORANGE, 's', 'Passive group (short recordings)')):
         q = p[p.group == g].groupby('minutes').agg(v=('wpli', 'mean'), n=('sub', 'nunique')); q = q[q.n >= 6]
         ax.plot(q.index, q.v, color=c, marker=m, ms=5, lw=1.6, mec='white', mew=.6, label=name, zorder=3 if g == 'passive' else 2)
@@ -42,12 +42,13 @@ def length():
 
 def alarms():
     d = pd.read_csv('results/study_a_rates.csv'); d = d[(d.kind == 'false alarm') & (d.statistic == 'mean rate')]
-    fig, axes = plt.subplots(1, 5, figsize=(7, 2.1), sharey=True, sharex=True, gridspec_kw={'wspace': .1})
+    fig, axes = plt.subplots(1, 5, figsize=(7, 1.85), sharey=True, sharex=True, gridspec_kw={'wspace': .1})
     for ax, (m, name) in zip(axes, (('wpli', 'wPLI'), ('coherence', 'Coherence'), ('dwpli', 'Corrected wPLI'), ('power', 'Power'), ('all 24', 'All 24 analyses'))):
-        for s, c, k, dy in (('same activity', BLUE, 'o', -.14), ('different activity', ORANGE, 's', .14)):
+        for s, c, k, dy in (('same activity', BLUE, 'o', -.19), ('different activity', ORANGE, 's', .19)):
             q = d[(d.measures == m) & (d.situation == s)].set_index('level').loc[CHECKS]; y = np.arange(4) + dy
             ax.hlines(y, q.lo * 100, q.hi * 100, color=c, lw=1.2); ax.plot(q.rate * 100, y, k, color=c, ms=4, mew=0, label=s.capitalize())
-        ax.axvline(5, color=SOFT, lw=.8, ls='--', zorder=0); ax.set_title(name, fontsize=8.5, pad=4); ax.set_xlim(0, 90); ax.set_xticks([5, 25, 50, 75])
+            for yi, rate, hi in zip(y, q.rate * 100, q.hi * 100): ax.text(hi + 2.5, yi, f'{rate:.0f}%', va='center', fontsize=6.8, bbox=dict(fc='white', ec='none', pad=.4))
+        ax.axvline(5, color=SOFT, lw=.8, ls='--', zorder=0); ax.set_title(name, fontsize=8.5, pad=4); ax.set_xlim(0, 106); ax.set_xticks([5, 25, 50, 75])
         for x in (25, 50, 75): ax.axvline(x, color=GRID, lw=.5, zorder=0)
         ax.tick_params(axis='y', length=0)
     axes[0].set_yticks(range(4), NAMES); axes[0].invert_yaxis(); fig.supxlabel('False alarms (% of random group pairs with p < 0.05)', fontsize=8, y=-.08)
@@ -55,7 +56,7 @@ def alarms():
 
 
 def limits():
-    d = pd.read_csv('results/study_c.csv'); fig, (a, b) = plt.subplots(1, 2, figsize=(7, 2.3), gridspec_kw={'wspace': .22, 'width_ratios': [1.25, 1]})
+    d = pd.read_csv('results/study_c.csv'); fig, (a, b) = plt.subplots(1, 2, figsize=(7, 1.95), gridspec_kw={'wspace': .22, 'width_ratios': [1.25, 1]})
     for m, c, k, name in (('lesson score', BLUE, 'o', "The lesson's score"), ('all 24', ORANGE, 's', 'Average of 24 analyses'), ('dwpli', SOFT, '^', 'Corrected wPLI')):
         q = d[(d.measures == m) & (d.group_1 == 8)].sort_values('ratio'); a.fill_between(q.ratio, q.lo * 100, q.hi * 100, color=c, alpha=.13, lw=0)
         a.plot(q.ratio, q.rate * 100, color=c, marker=k, ms=4.5, lw=1.5, mec='white', mew=.5, label=name)

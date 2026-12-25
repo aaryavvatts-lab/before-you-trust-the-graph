@@ -15,7 +15,7 @@ Name: ______________________  Partner: ______________________
 | 4c | Check 2, known answer: alpha was higher with eyes closed in ____ of ____ people. What does this show about the headset? What does it not show? | |
 | 4d | Check 3, same amount but different activity: p = ____ . Same amount and same activity: p = ____ . What made the gap? | |
 | 5 | False alarms with equal groups: ____ % . With 50 and 38 pieces: ____ % . With 500 and 38: ____ % . How unequal is too unequal? | |
-| 5b | In a study of real recordings with equal amounts, about 5% of comparisons were false alarms when both groups did the same activity, and 10% when they did not. Why did some remain? | |
+| 5b | In a study of real recordings, averaged over 24 ways to analyze them, equal amounts gave about 5% false alarms when both groups did the same activity. When one group only rested, half of the time with eyes closed, and the other also did movement tasks, 10% remained. Why? | |
 
 **How sure are you now (0 to 100)?** ____  **What changed your mind?**
 

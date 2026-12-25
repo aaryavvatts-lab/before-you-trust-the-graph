@@ -1,4 +1,5 @@
-"""Study A, step 2: false-alarm and missed-effect rates over 1,000 random fake groupings."""
+"""Study A, step 2: false-alarm and missed-effect rates over 1,000 random fake groupings.
+Usage: python src/study_a_rates.py study_a.npz results/study_a"""
 import csv, sys
 import numpy as np
 import core

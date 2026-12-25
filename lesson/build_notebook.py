@@ -102,11 +102,13 @@ def false_alarm_rate(pieces_group_1, pieces_group_2, experiments=300):
         total = s.sum(); first = (splits * s).sum(axis=1)
         gaps = np.abs(first / 8 - (total - first) / 7)
         alarms += np.mean(gaps >= gaps[0] - 1e-12) < 0.05
-    return alarms / experiments
-
-for a, b in [(500, 38), (76, 38), (50, 38), (38, 38)]:
-    print(f"group 1 has {a:3d} pieces, group 2 has {b}: false alarms in {100 * false_alarm_rate(a, b):.0f}% of experiments")"""),
-M("""**Stop and write 5.** What false-alarm rate did you expect when the groups are equal? What did you get when they are not? Change the numbers in the last lines (start with 42 and 45) and find how unequal the groups can be before trouble starts.
+    return alarms / experiments"""),
+C("""# Change these pairs, then run the cell again.
+pairs = [(500, 38), (76, 38), (50, 38), (38, 38)]
+for a, b in pairs:
+    rate = false_alarm_rate(a, b)
+    print(f"{a} vs {b} pieces: {rate:.0%} false alarms")"""),
+M("""**Stop and write 5.** What false-alarm rate did you expect when the groups are equal? What did you get when they are not? Change the pairs (start with 42 and 45 against 38) and find how unequal the groups can be before trouble starts.
 
 ## Part 6. Your verdict
 Write a short report: **claim, evidence, reasoning**.

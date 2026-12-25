@@ -1,4 +1,6 @@
-"""Study A, step 1: measure every person under every recording condition. No groups are compared here."""
+"""Study A, step 1: measure every person under every recording condition. No groups are compared here.
+Usage: python src/study_a_features.py <EEGMMIDB files folder> study_a.npz
+For the looser repeat, set EPOCH_LIMIT_UV=1000 first."""
 import glob, os, sys, warnings
 from concurrent.futures import ProcessPoolExecutor
 import numpy as np, mne

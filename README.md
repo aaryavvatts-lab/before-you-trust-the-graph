@@ -46,6 +46,21 @@ python src/figures.py
 
 The recordings are not copied here. Download them from the sources below, then follow the usage line at the top of each script.
 
+## EEG settings
+
+| Setting | Value |
+|---|---|
+| Sensors | AF3, F7, F3, FC5, T7, P7, O1, O2, P8, T8, FC6, F4, F8, AF4 (the 14 headset sites, in every study) |
+| Site pairs | 32: eight front sites with each of P7, P8, O1 and O2 |
+| Sampling rate | 160 Hz in Studies A and C, 256 Hz in Study B |
+| Filter | 1 to 45 Hz, plus a notch at 60 Hz (A, C) or 50 Hz (B) |
+| Reference | Average of the 14 sites |
+| Pieces dropped | Any sensor swings by more than 400 microvolts (1,000 in the looser repeat) |
+| Poor sensors | Study B only: filled in from neighbors in 4 of 15 recordings |
+| Blinks | Not removed separately, except in the planned Study B repeat |
+
+With no true connection, wPLI averages about 1.13 divided by the square root of the number of pieces. The notebook's simpler score follows 1 divided by the same square root.
+
 ## Data sources
 
 - 15 people: OpenNeuro ds008496, version 1.0.3 (CC0), and Zenodo 10.5281/zenodo.21496853 (CC BY 4.0)

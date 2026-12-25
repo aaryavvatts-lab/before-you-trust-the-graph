@@ -1,0 +1,16 @@
+sub,group,seconds,interpolated,epochs_none_2s,epochs_separate_2s,epochs_baseline_2s,epochs_none_4s,epochs_separate_4s,epochs_baseline_4s
+sub-001,active,2348.0,,2090,1047,27,957,486,11
+sub-002,active,2501.0,,2196,1095,28,964,485,12
+sub-003,active,3065.0,AF3 F7,2987,1494,30,1466,732,14
+sub-004,active,2183.0,,2142,1071,29,1055,527,12
+sub-005,active,2096.0,O1,2091,1046,30,1043,522,14
+sub-006,active,1937.0,,1886,942,27,916,458,12
+sub-007,active,2140.0,,2099,1050,29,1034,516,13
+sub-008,active,2334.0,O1,2327,1164,29,1160,580,13
+sub-009,passive,177.0,,126,63,21,47,22,7
+sub-010,passive,257.0,,254,127,30,125,63,14
+sub-011,passive,150.0,,149,75,30,74,37,14
+sub-012,passive,201.0,,176,88,30,77,39,14
+sub-013,passive,169.0,O1,158,79,30,75,38,14
+sub-014,passive,159.0,,150,75,27,72,36,12
+sub-015,passive,163.0,,162,81,29,80,40,14

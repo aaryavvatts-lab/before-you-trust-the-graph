@@ -2,6 +2,8 @@
 
 For students who want help with words, writing or getting started, and one task for students who finish early. This sheet has not been tested with a class.
 
+**Page 1**
+
 ## Word list
 
 | Word | Meaning here |
@@ -12,10 +14,15 @@ For students who want help with words, writing or getting started, and one task 
 | **Score** | One number from 0 to 1. High means the front and back of the head keep steady timing |
 | **Active / passive** | The two groups. Both used AI. The active group solved problems and judged answers; the passive group pasted ready-made prompts |
 | **p-value** | The share of shuffled groupings with a gap at least as big as the real one |
-| **False alarm** | The analysis reports a difference, but nothing is going on. Example: a smoke alarm set off by toast |
+| **False alarm** | The analysis reports a difference between groups, but the labels were given at random and say nothing about the people. Example: a smoke alarm set off by toast |
 | **Simulation** | A made-up experiment run by a computer |
 | **Evidence** | A result, with numbers, that helps you decide |
+| **Log scale** | Each big step on the axis means 10 times more. It lets very small and very large values fit on one graph. You do not need to calculate logs |
 | **Random placement** | Chance decides who goes in which group, like drawing names from a hat |
+
+<div style="page-break-before: always"></div>
+
+**Page 2** (give out on Day 3 or later; it shows an answer)
 
 ## Sentence starters
 
@@ -46,4 +53,4 @@ compare("corrected_connection_all_data", "Corrected score, whole recording")
 2. What does that suggest about the first score?
 3. The corrected score does not fix a difference in *activity*. Why not?
 
-**For teachers:** the means are 0.007 and 0.015, with p = 0.23. The clear gap is gone without throwing any data away.
+**For teachers:** the means are 0.007 and 0.015, with p = 0.23. The clear gap is gone without throwing any data away. For question 3: the correction only removes the error from having few pieces. If the groups did different things, their brain signals may really differ.

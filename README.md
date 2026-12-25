@@ -16,6 +16,7 @@ Everything is in the [`lesson`](lesson) folder.
 | `STUDENT_WORKSHEET.md` | Questions and the verdict page |
 | `TEACHER_GUIDE.md` | Day-by-day plan, standards, answer key, common mistakes and scoring guide |
 | `SUPPORTS.md` | Word list, sentence starters, a worked row and an extension |
+| `teacher_notebook_with_answers.html` | Finished copy of the notebook for teachers. It shows every answer |
 | `data/people.csv` | Summary scores for 15 people. No names |
 
 To run it, install Python 3, then:

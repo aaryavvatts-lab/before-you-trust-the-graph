@@ -2,7 +2,7 @@
 import nbformat as nbf
 M, C = nbf.v4.new_markdown_cell, nbf.v4.new_code_cell
 cells = [
-M("""# Does AI Quiet the Brain?
+M("""# Before You Trust the Graph
 **A STEM investigation with real EEG recordings**
 
 Imagine that someone looks at a shared EEG dataset and makes this claim:
@@ -10,6 +10,8 @@ Imagine that someone looks at a shared EEG dataset and makes this claim:
 > *"Brain scans show that people who worked actively with AI for a long time had weaker brain connections than people who used AI quickly."*
 
 The researchers who shared the data did not write this claim. It is an example of what a quick look could suggest. Your job is to decide whether the data support it. You will work like a scientist, an engineer and a statistician. Run each cell in order. Answer the **Stop and write** questions on your worksheet.
+
+**Starting on a new day?** Click the cell that has today's Part heading. Then choose Run, Run All Above Selected Cell. If you see `NameError`, an earlier cell has not been run. Do not choose Run All Cells, because it shows later answers.
 
 **The data.** Fifteen people wore a 14-sensor EEG headset. Eight are in the *active* group and seven in the *passive* group. They used AI in different ways: the active group solved problems and judged the AI's answers, and the passive group copied ready-made prompts. The recordings were shared by the original researchers (OpenNeuro ds008496 and Zenodo 10.5281/zenodo.21496853)."""),
 C("""import itertools
@@ -42,16 +44,24 @@ compare("connection_all_data", "Connection score, whole recording")"""),
 M("""**Stop and write 1.** Based only on this graph, would you accept the claim? How sure are you, from 0 to 100?
 
 ## Part 2. Go back to the source
-Good scientists look at how the data were made. Look at how long each person was recorded."""),
+Good scientists look at how the data were made.
+
+**Source card.** Fifteen college students were recorded. The active group solved problems alone, then with AI help, and judged its answers. The passive group pasted ready-made prompts. The public pages are OpenNeuro ds008496 and Zenodo 10.5281/zenodo.21496853. Look for how people were placed in the two groups. Do the pages say?
+
+Now look at how long each person was recorded."""),
 C("""display(people[["person", "group", "minutes_recorded", "pieces_used"]])
 print("middle active recording: ", active.minutes_recorded.median(), "minutes")
 print("middle passive recording:", passive.minutes_recorded.median(), "minutes")"""),
 M("""**Stop and write 2.** What is different about the two groups besides the way they used AI? Could that difference change the score? Make a prediction before you go on.
 
+**Stop and write 2b.** Were people placed in the groups at random? Can you tell from the source? Why does it matter?
+
 ## Part 3. An experiment with no brain at all
 To get a connection score, the computer cuts a recording into 4-second pieces. It compares a wave from the front of the head with one from the back. In each piece it asks: *which wave comes first, front or back, and how clearly?* Then it combines the answers. If the same one leads in most pieces, the score is high.
 
-What if there is **no connection**? Then each answer is random. Here we use random numbers in place of a brain, so we know the true connection is zero."""),
+What if there is **no connection**? Then each answer is random. Here we use random numbers in place of a brain, so we know the true connection is zero.
+
+**Predict first.** With no brain at all, will the score go up, go down or stay the same as pieces are added?"""),
 C("""rng = np.random.default_rng(1)
 
 def score(answers):                       # answers: one row per piece, one column per sensor pair
@@ -64,13 +74,13 @@ ax.plot(pieces, no_brain, "o-", color="black", label="random numbers, no brain")
 ax.plot(pieces, 1 / np.sqrt(pieces), "--", color="gray", label="1 / square root of pieces")
 ax.scatter(active.pieces_used, active.connection_all_data, color="#0072B2", label="active people")
 ax.scatter(passive.pieces_used, passive.connection_all_data, color="#D55E00", marker="s", label="passive people")
-ax.set_xscale("log"); ax.set_xlabel("number of 4-second pieces"); ax.set_ylabel("connection score"); ax.legend(fontsize=8); plt.show()"""),
+ax.set_xscale("log"); ax.set_xticks([10, 100, 500], ["10", "100", "500"]); ax.set_xlabel("number of 4-second pieces"); ax.set_ylabel("connection score"); ax.legend(fontsize=8); plt.show()"""),
 M("""**Stop and write 3.** What happens to the score as you add more pieces, even with no brain? Where do the real people sit compared with the random-number line?
 
 **Math link.** Flip a coin 10 times and you may easily get 70% heads. Flip it 1,000 times and 70% heads almost never happens. Random answers cancel out better when there are more of them. That is why the line falls like 1 / √n.
 
 ## Part 4. One fix and three checks
-**Fix: equal pieces.** Use 38 pieces from every active person, picked at random. That is close to what the passive people have."""),
+**Fix: equal pieces.** Use 38 pieces from every active person, picked at random. That is the middle value of the passive group."""),
 C("""compare("connection_equal_pieces", "Connection score, equal pieces")"""),
 M("""**Check 1: test before anyone used AI.** Every recording begins with 30 seconds of eyes open and 30 seconds of eyes closed. No one had used AI yet, so AI cannot cause a gap here. This check tells you whether the groups already differed at the start."""),
 C("""compare("connection_before_AI", "Connection score, before any AI use")"""),
@@ -92,7 +102,9 @@ print(f"same activity (open vs open):        p = {p_value(active_open, passive_o
 M("""**Stop and write 4.** Did the gap survive the fix? Was there a gap before AI? Does the headset work? In Check 3, what made the gap? For each test, say what it tells you and what it cannot tell you.
 
 ## Part 5. The false-alarm lab
-How often would an unfair comparison fool us? We make up experiments where **nothing is going on**, so every "significant" result is a **false alarm**."""),
+How often would an unfair comparison fool us? We make up experiments where **nothing is going on**, so every "significant" result is a **false alarm**.
+
+**Predict first.** If both groups have the same number of pieces, how many of 100 experiments will give a false alarm?"""),
 C("""splits = np.array([[i in pick for i in range(15)] for pick in itertools.combinations(range(15), 8)])
 
 def false_alarm_rate(pieces_group_1, pieces_group_2, experiments=300):

@@ -1,0 +1,77 @@
+# Analysis protocol
+
+Written 2026-12-25, before any group comparison listed here was computed. The git commit gives the time stamp. This file was not registered on an outside registry. Any later change goes in the "Changes" section with its date and reason.
+
+## What was already known
+
+- The AI-writing dataset (OpenNeuro ds008496) had been analyzed before by the author. A large group gap in beta-band connectivity was already seen (Hedges g about -2.2 with full recordings), and it was already known to shrink when both groups used only their opening epochs. Study B is therefore a **worked case, not a blind test**.
+- The condition markers were found later in the same authors' Zenodo release (10.5281/zenodo.21496853). All 15 recordings match sample for sample. The marker times have been read. No signal analysis using the markers has been done.
+- No result of any kind has been computed from the PhysioNet data (Study A).
+
+## Questions
+
+1. When two groups truly do not differ, how often do reasonable EEG analyses report a difference if one group was recorded about 13 times longer?
+2. How much does each simple check lower that false-alarm rate, and what does it cost in missed real effects?
+3. What do the checks show in the real AI-writing dataset?
+
+## Study A: known answers
+
+**Data.** PhysioNet EEG Motor Movement/Imagery Database 1.0.0: 109 people, 14 runs each (R01 eyes open 1 min, R02 eyes closed 1 min, R03-R14 task runs of about 2 min). A person is excluded if any run is not sampled at 160 Hz, if any run is missing, or if R01 or R02 is shorter than 55 s or any task run is shorter than 110 s. Exclusions are reported.
+
+**Processing (same for everyone).** Keep the 14 sites used by the headset in Study B (AF3 F7 F3 FC5 T7 P7 O1 O2 P8 T8 FC6 F4 F8 AF4). Filter each run at 1-45 Hz, notch 60 Hz, average reference. Cut into epochs inside runs only. Drop an epoch if any channel exceeds 250 microvolts peak to peak. A person with fewer than 10 epochs in any condition is excluded. No independent component analysis is used, because its quality depends on recording length.
+
+**Grid of 24 analyses** = 4 measures x 3 bands x 2 epoch lengths.
+- Measures: coherence, weighted phase lag index (wPLI), debiased squared wPLI (signed, never rectified), log10 band power.
+- Bands: theta 4-8, alpha 8-13, beta 13-30 Hz.
+- Epoch length: 2 s, 4 s.
+- Connectivity is the mean over the 32 frontal-posterior pairs (AF3 F3 F7 FC5 F4 F8 FC6 AF4 with P7 P8 O1 O2). Power is the mean over the same 12 channels. Hann window; values averaged over the frequency bins in the band.
+
+**Fake groups.** 1,000 random draws of 15 people, 8 labeled "long" and 7 labeled "short" (the real study's sizes). Labels are random, so the true group difference is zero. Seed 20270110.
+
+**Two situations.**
+- *Same activity, unequal length:* long = all 12 task runs; short = one task run chosen at random for each person.
+- *Different activity, unequal length:* long = the whole session; short = only the opening two minutes (R01 and R02). This copies the real dataset, where the short recordings are mostly opening baselines.
+
+**Check levels.**
+- *None:* all epochs, 50% overlap.
+- *Separate pieces:* all epochs, no overlap.
+- *Same amount:* no overlap, and the long recording is cut to the short recording's number of epochs, picked at random from the whole long recording.
+- *Same amount and same activity:* no overlap; both groups use the same part (different-activity situation: R01 and R02; same-activity situation: one random task run each).
+
+**Test.** Two-sided exact permutation test on the difference in means over all 6,435 ways to split 15 people into 8 and 7. A false alarm is p < 0.05.
+
+**Outcomes.**
+- *Primary:* the false-alarm rate averaged over the 24 analyses, for "none" in each situation, and its change at each check level.
+- *Secondary:* the rate for each measure; the share of draws where at least one of the 24 analyses gives a false alarm.
+- *Uncertainty:* a delete-one-group jackknife over ten random groups of people, because draws reuse the same people. The 95% interval is the rate +/- 1.96 jackknife standard errors, cut at 0 and 1.
+- With "same amount and same activity" the two groups are exchangeable, so about 5% is expected by design. That level is a test of the code, not a discovery.
+
+**Missed real effects.**
+- *Real known effect:* 8 people eyes closed versus 7 other people eyes open, alpha power and the other 23 analyses, no overlap, 1,000 draws.
+- *Planted effect:* a shared 4-30 Hz noise signal is added to frontal and posterior channels, delayed by 2 samples (12.5 ms) at posterior sites, at 0.25, 0.5, 0.75 and 1.0 times each channel's own 4-30 Hz standard deviation. It is planted in the long group, and separately in the short group. All four strengths are reported.
+- A real effect counts as found when p < 0.05 **and** the direction is right. The missed-effect rate is one minus that.
+
+**Decision rule.** Unequal recording is said to raise false alarms if the lower end of the 95% interval for "none" is above 0.10. If it is not, that is reported as the main result. No setting will be changed to get a larger number.
+
+## Study B: the AI-writing dataset
+
+**Data.** 15 people (8 "active", 7 "passive"), both groups using AI in different ways. Same processing and grid as Study A, except notch 50 Hz and 256 Hz sampling. Electrodes with good contact for less than 80% of the recording are interpolated, as in the earlier analysis.
+
+1. **Known-answer test.** Alpha power at P7 P8 O1 O2, eyes closed versus eyes open (marked 30 s blocks), 15 people paired, exact sign-flip test. The headset passes if power is higher with eyes closed and p < 0.05.
+2. **Headline comparison.** Active versus passive, 24 analyses, with "none", "separate pieces" and "same amount".
+3. **Before-AI test.** Active versus passive using only the marked eyes-open and eyes-closed blocks, before any writing or AI use. This is the only activity both groups are known to share, so it is also the "same amount and same activity" level.
+4. **Shorten-it test.** The 8 active people only: whole recording versus their own opening baseline, paired sign-flip test. A change shows that cutting a recording changes the measure in the same people.
+
+Report for each: number of the 24 analyses with p < 0.05, direction, and Hedges g with a bootstrap 95% interval. No correction for 24 tests is used in the counts because the count is the quantity of interest. No result will be described as an effect of AI.
+
+**Robustness.** Repeat 2 with the earlier artifact-cleaned epochs (with component removal).
+
+**Exploratory only.** "Without AI" versus "with AI" marked blocks within the 8 active people. The without-AI block always comes first and the activities differ, so this cannot show cause. sub-003 has conflicting labels in its two marker files, and sub-005 and sub-007 each lack one "with AI" marker; only the first pair of blocks per person is used, which is unaffected.
+
+## Checks on the code
+
+Estimators are compared with an independent library. Independent noise with equal lengths must give a false-alarm rate near 0.05. A planted lagged signal must raise wPLI. The headline rates are recomputed by separately written code.
+
+## Changes
+
+None yet.

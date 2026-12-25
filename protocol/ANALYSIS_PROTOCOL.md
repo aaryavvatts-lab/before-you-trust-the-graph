@@ -18,7 +18,7 @@ Written 2026-12-25, before any group comparison listed here was computed. The gi
 
 **Data.** PhysioNet EEG Motor Movement/Imagery Database 1.0.0: 109 people, 14 runs each (R01 eyes open 1 min, R02 eyes closed 1 min, R03-R14 task runs of about 2 min). A person is excluded if any run is not sampled at 160 Hz, if any run is missing, or if R01 or R02 is shorter than 55 s or any task run is shorter than 110 s. Exclusions are reported.
 
-**Processing (same for everyone).** Keep the 14 sites used by the headset in Study B (AF3 F7 F3 FC5 T7 P7 O1 O2 P8 T8 FC6 F4 F8 AF4). Filter each run at 1-45 Hz, notch 60 Hz, average reference. Cut into epochs inside runs only. Drop an epoch if any channel exceeds 250 microvolts peak to peak. A person with fewer than 10 epochs in any condition is excluded. No independent component analysis is used, because its quality depends on recording length.
+**Processing (same for everyone).** Keep the 14 sites used by the headset in Study B (AF3 F7 F3 FC5 T7 P7 O1 O2 P8 T8 FC6 F4 F8 AF4). Filter each run at 1-45 Hz, notch 60 Hz, average reference. Cut into epochs inside runs only. Drop an epoch if any channel exceeds 400 microvolts peak to peak (changed from 250; see Changes). A person with fewer than 10 epochs in any condition is excluded. No independent component analysis is used, because its quality depends on recording length.
 
 **Grid of 24 analyses** = 4 measures x 3 bands x 2 epoch lengths.
 - Measures: coherence, weighted phase lag index (wPLI), debiased squared wPLI (signed, never rectified), log10 band power.
@@ -74,4 +74,4 @@ Estimators are compared with an independent library. Independent noise with equa
 
 ## Changes
 
-None yet.
+1. **2026-12-25, before any group comparison.** Epoch limit raised from 250 to 400 microvolts in both studies. The 250 limit came from an earlier pipeline that removed blinks first; this protocol does not. In the first 24 usable people downloaded, 250 would have kept 46% of people and 400 kept 83%. The rule used was: the strictest tested limit (150, 200, 250, 300, 400, 500, 1000) that keeps at least 80% of people. Only epoch counts were looked at. Added robustness check: repeat the primary outcome with a limit of 1000.

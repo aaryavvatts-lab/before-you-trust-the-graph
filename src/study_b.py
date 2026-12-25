@@ -1,4 +1,6 @@
-"""Study B: walk the AI-writing dataset (ds008496 plus its Zenodo markers) through the checks."""
+"""Study B: walk the AI-writing dataset (ds008496 plus its Zenodo markers) through the checks.
+Usage: python src/study_b.py <ds008496 folder> <marker table CSV> results/study_b_tests.csv [folder of cleaned epochs]
+The last folder is optional and only feeds the planned repeat on cleaned recordings."""
 import csv, glob, os, sys, warnings
 import numpy as np, mne
 import core

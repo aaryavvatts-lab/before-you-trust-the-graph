@@ -43,7 +43,7 @@ Name: ______________________  Partner: ______________________
 - **What these data cannot tell us:**
 - **A fairer experiment** (what you would keep equal, how you would place people in groups, and why):
 
-## Six checks to use on any data claim
+## Six questions for any data claim
 
 1. **Go to the source.** Who collected the data, and what did each group do?
 2. **Compare the amounts.** Did each group give the same amount of data? If not, does the score change with the amount?

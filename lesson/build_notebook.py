@@ -57,7 +57,7 @@ M("""**Stop and write 2.** What is different about the two groups besides the wa
 **Stop and write 2b.** Were people placed in the groups at random? Can you tell from the source? Why does it matter?
 
 ## Part 3. An experiment with no brain at all
-To get a connection score, the computer cuts a recording into 4-second pieces. It compares a wave from the front of the head with one from the back. In each piece it asks: *which wave comes first, front or back, and how clearly?* Then it combines the answers. If the same one leads in most pieces, the score is high.
+To get a connection score, the computer cuts a recording into 4-second pieces. It compares a wave from the front of the head with one from the back. In each piece it asks: *which wave comes first, front or back, and how clearly?* Waves that rise and fall at exactly the same moment do not count, because one signal can reach both sensors at once. Then it combines the answers. If the same one leads in most pieces, the score is high.
 
 What if there is **no connection**? Then each answer is random. Here we use random numbers in place of a brain, so we know the true connection is zero.
 

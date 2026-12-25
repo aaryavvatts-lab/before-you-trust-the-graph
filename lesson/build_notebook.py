@@ -1,0 +1,115 @@
+"""Builds lesson/student_notebook.ipynb so the text and code stay in one reviewable file."""
+import nbformat as nbf
+M, C = nbf.v4.new_markdown_cell, nbf.v4.new_code_cell
+cells = [
+M("""# Does AI Quiet the Brain?
+**A STEM investigation with real EEG recordings**
+
+Imagine that someone looks at a shared EEG dataset and makes this claim:
+
+> *"Brain scans show that people who worked actively with AI for a long time had weaker brain connections than people who used AI quickly."*
+
+The researchers who shared the data did not write this claim. It is an example of what a quick look could suggest. Your job is to decide whether the data support it. You will work like a scientist, an engineer and a statistician. Run each cell in order. Answer the **Stop and write** questions on your worksheet.
+
+**The data.** Fifteen people wore a 14-sensor EEG headset. Eight are in the *active* group and seven in the *passive* group. They used AI in different ways: the active group solved problems and judged the AI's answers, and the passive group copied ready-made prompts. The recordings were shared by the original researchers (OpenNeuro ds008496 and Zenodo 10.5281/zenodo.21496853)."""),
+C("""import itertools
+import numpy as np, pandas as pd, matplotlib.pyplot as plt
+people = pd.read_csv("data/people.csv")
+active, passive = people[people.group == "active"], people[people.group == "passive"]
+people[["person", "group", "connection_all_data"]]"""),
+M("""## Part 1. First look
+`connection_all_data` is a score from 0 to 1. It says how steadily the front and back of the head keep the same timing. A higher score is often read as a stronger connection.
+
+The **p-value** below comes from trying all 6,435 ways to split 15 people into a group of 8 and a group of 7. It is the share of splits that give a gap at least as big as the real one. Scientists often call p < 0.05 "significant"."""),
+C("""def p_value(a, b):
+    values = np.concatenate([a, b]); n = len(a)
+    real = abs(np.mean(a) - np.mean(b))
+    gaps = []
+    for pick in itertools.combinations(range(len(values)), n):
+        chosen = np.zeros(len(values), bool); chosen[list(pick)] = True
+        gaps.append(abs(values[chosen].mean() - values[~chosen].mean()))
+    return np.mean(np.array(gaps) >= real - 1e-12)
+
+def compare(column, title):
+    a, b = active[column].to_numpy(), passive[column].to_numpy()
+    fig, ax = plt.subplots(figsize=(4.5, 3))
+    ax.scatter(np.zeros(len(a)), a, color="#0072B2"); ax.scatter(np.ones(len(b)), b, color="#D55E00", marker="s")
+    ax.set_xticks([0, 1], ["active", "passive"]); ax.set_xlim(-.6, 1.6); ax.set_ylim(0, None); ax.set_title(title); plt.show()
+    print(f"active mean {a.mean():.3f}   passive mean {b.mean():.3f}   p = {p_value(a, b):.4f}")
+
+compare("connection_all_data", "Connection score, all data")"""),
+M("""**Stop and write 1.** Based only on this graph, would you accept the claim? How sure are you, from 0 to 100?
+
+## Part 2. Go back to the source
+Good scientists look at how the data were made. Look at how long each person was recorded."""),
+C("""display(people[["person", "group", "minutes_recorded", "pieces_used"]])
+print("middle active recording: ", active.minutes_recorded.median(), "minutes")
+print("middle passive recording:", passive.minutes_recorded.median(), "minutes")"""),
+M("""**Stop and write 2.** What is different about the two groups besides the way they used AI? Could that difference change the score? Make a prediction before you go on.
+
+## Part 3. An experiment with no brain at all
+To get a connection score, the computer cuts a recording into 4-second pieces. In each piece it asks: *which side is ahead, and by how much?* Then it adds up the answers.
+
+What if there is **no connection**? Then each answer is random. Here we use random numbers in place of a brain, so we know the true connection is zero."""),
+C("""rng = np.random.default_rng(1)
+
+def score(answers):                       # answers: one row per piece, one column per sensor pair
+    return (np.abs(answers.sum(axis=0)) / np.abs(answers).sum(axis=0)).mean()
+
+pieces = [5, 10, 20, 40, 80, 160, 320, 640]
+no_brain = [np.mean([score(rng.normal(size=(n, 32))) for _ in range(50)]) for n in pieces]
+fig, ax = plt.subplots(figsize=(5, 3.2))
+ax.plot(pieces, no_brain, "o-", color="black", label="random numbers, no brain")
+ax.plot(pieces, 1 / np.sqrt(pieces), "--", color="gray", label="1 / square root of pieces")
+ax.scatter(active.pieces_used, active.connection_all_data, color="#0072B2", label="active people")
+ax.scatter(passive.pieces_used, passive.connection_all_data, color="#D55E00", marker="s", label="passive people")
+ax.set_xscale("log"); ax.set_xlabel("number of 4-second pieces"); ax.set_ylabel("connection score"); ax.legend(fontsize=8); plt.show()"""),
+M("""**Stop and write 3.** What happens to the score as you add more pieces, even with no brain? Where do the real people sit compared with the random-number line?
+
+**Math link.** Flip a coin 10 times and you may easily get 70% heads. Flip it 1,000 times and 70% heads almost never happens. Random answers cancel out better when there are more of them. That is why the line falls like 1 / √n.
+
+## Part 4. Make the comparison fair
+**Fix A: equal pieces.** Use 38 pieces from every active person, which is close to what the passive people have."""),
+C("""compare("connection_equal_pieces", "Connection score, equal pieces")"""),
+M("""**Fix B: test before anyone used AI.** Every recording begins with 30 seconds of eyes open and 30 seconds of eyes closed. No one had used AI yet, so AI cannot cause a gap here."""),
+C("""compare("connection_before_AI", "Connection score, before any AI use")"""),
+M("""**Fix C: a known-answer test.** When people close their eyes, a brain rhythm called *alpha* gets stronger at the back of the head. Scientists have known this for about a century. If the headset works, it should show this."""),
+C("""ratio = people.alpha_eyes_closed / people.alpha_eyes_open
+fig, ax = plt.subplots(figsize=(4.5, 3))
+for _, r in people.iterrows():
+    ax.plot([0, 1], [r.alpha_eyes_open, r.alpha_eyes_closed], "o-", color="gray")
+ax.set_yscale("log"); ax.set_xticks([0, 1], ["eyes open", "eyes closed"]); ax.set_xlim(-.4, 1.4); ax.set_ylabel("alpha power"); plt.show()
+print("alpha was higher with eyes closed in", (ratio > 1).sum(), "of", len(ratio), "people")"""),
+M("""**Stop and write 4.** Did the gap survive Fix A? Was there a gap before AI? Does the headset work? What does each answer tell you?
+
+## Part 5. The false-alarm lab
+How often would an unfair comparison fool us? We make up experiments where **nothing is going on**, so every "significant" result is a **false alarm**."""),
+C("""splits = np.array([[i in pick for i in range(15)] for pick in itertools.combinations(range(15), 8)])
+
+def false_alarm_rate(pieces_group_1, pieces_group_2, experiments=300):
+    alarms = 0
+    for _ in range(experiments):
+        s = np.array([score(rng.normal(size=(n, 32))) for n in [pieces_group_1] * 8 + [pieces_group_2] * 7])
+        total = s.sum(); first = (splits * s).sum(axis=1)
+        gaps = np.abs(first / 8 - (total - first) / 7)
+        alarms += np.mean(gaps >= gaps[0] - 1e-12) < 0.05
+    return alarms / experiments
+
+for a, b in [(500, 38), (100, 38), (50, 38), (38, 38)]:
+    print(f"group 1 has {a:3d} pieces, group 2 has {b}: false alarms in {100 * false_alarm_rate(a, b):.0f}% of experiments")"""),
+M("""**Stop and write 5.** What false-alarm rate did you expect when the groups are equal? What did you get when they are not? Change the numbers and find how unequal the groups can be before trouble starts.
+
+## Part 6. Your verdict
+Write a short report: **claim, evidence, reasoning**.
+1. State the original claim.
+2. Say whether the data support it, and give at least two pieces of evidence with numbers.
+3. Explain why the first graph looked so convincing.
+4. Say what these data **cannot** tell us.
+5. Design a fairer experiment. What would you keep equal between groups?
+
+**Be careful.** Showing that a claim is not supported is not the same as proving the opposite. These data do not show that AI has *no* effect on the brain."""),
+]
+nb = nbf.v4.new_notebook(cells=cells, metadata={"kernelspec": {"name": "python3", "display_name": "Python 3", "language": "python"}})
+for i, c in enumerate(nb.cells):
+    c.id = f"cell-{i:02d}"
+nbf.write(nb, "student_notebook.ipynb")

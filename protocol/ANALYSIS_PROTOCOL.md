@@ -96,7 +96,7 @@ Estimators are compared with an independent library. Independent noise with equa
    - *How much the rule matters.* `src/study_b_rules.py` compares several ways of matching for the lesson's score, with 2,000 random picks each. All of them are reported in `results/study_b_rules.csv`, including one that often gives p < 0.05.
    - *The lesson's own score in Study A.* `src/study_a_rates.py` now also prints the rate for this one score. The groupings and the planned averages are the same as before.
    - *Study C.* The number of draws went from 1,000 to 10,000, and every jackknife fold now uses the same random seed, so the interval is not widened by the luck of the draw. The design is unchanged, and all settings are reported again.
-   - *File matching.* The table that links the two public copies of the dataset now stores checksums and not file names.
+   - *File matching.* The table that links the two public copies of the dataset now stores checksums and not file names. Earlier commits still show the original file names, which are public on Zenodo.
 10. **2026-12-25, written down late.** Two parts of the lesson and paper were added after the Study B results were known. They are not planned tests.
    - *Check 3 in the lesson.* Alpha power in the active group with eyes closed is compared with the passive group with eyes open, and then both with eyes open. It shows that equal amounts do not repair unequal activity.
    - *Chance of finding the remaining gap.* For the gap that stayed after the planned matching (0.72 in units of the typical spread), a two-sided t test at 0.05 with 8 and 7 people finds it about one time in four.

@@ -1,16 +1,16 @@
 note,analysis,share_of_draws
-"false alarms, whole session cut to the same amount vs rest, eyes open only",power|theta|2,0.07
-"false alarms, whole session cut to the same amount vs rest, eyes open only",power|theta|4,0.07
-"false alarms, whole session cut to the same amount vs rest, eyes open only",power|alpha|2,0.045
-"false alarms, whole session cut to the same amount vs rest, eyes open only",power|alpha|4,0.05
-"false alarms, whole session cut to the same amount vs rest, eyes open only",power|beta|2,0.066
-"false alarms, whole session cut to the same amount vs rest, eyes open only",power|beta|4,0.068
-"false alarms, whole session cut to the same amount vs rest, eyes closed only",power|theta|2,0.05
-"false alarms, whole session cut to the same amount vs rest, eyes closed only",power|theta|4,0.055
-"false alarms, whole session cut to the same amount vs rest, eyes closed only",power|alpha|2,0.354
-"false alarms, whole session cut to the same amount vs rest, eyes closed only",power|alpha|4,0.394
-"false alarms, whole session cut to the same amount vs rest, eyes closed only",power|beta|2,0.075
-"false alarms, whole session cut to the same amount vs rest, eyes closed only",power|beta|4,0.077
+"false alarms, whole session cut to about two minutes vs rest, eyes open only",power|theta|2,0.07
+"false alarms, whole session cut to about two minutes vs rest, eyes open only",power|theta|4,0.07
+"false alarms, whole session cut to about two minutes vs rest, eyes open only",power|alpha|2,0.045
+"false alarms, whole session cut to about two minutes vs rest, eyes open only",power|alpha|4,0.05
+"false alarms, whole session cut to about two minutes vs rest, eyes open only",power|beta|2,0.066
+"false alarms, whole session cut to about two minutes vs rest, eyes open only",power|beta|4,0.068
+"false alarms, whole session cut to about two minutes vs rest, eyes closed only",power|theta|2,0.05
+"false alarms, whole session cut to about two minutes vs rest, eyes closed only",power|theta|4,0.055
+"false alarms, whole session cut to about two minutes vs rest, eyes closed only",power|alpha|2,0.354
+"false alarms, whole session cut to about two minutes vs rest, eyes closed only",power|alpha|4,0.394
+"false alarms, whole session cut to about two minutes vs rest, eyes closed only",power|beta|2,0.075
+"false alarms, whole session cut to about two minutes vs rest, eyes closed only",power|beta|4,0.077
 "strong planted signal, long group significantly higher",coherence|theta|2,0.0
 "strong planted signal, long group significantly lower",coherence|theta|2,0.995
 "strong planted signal, long group significantly higher",coherence|theta|4,0.0

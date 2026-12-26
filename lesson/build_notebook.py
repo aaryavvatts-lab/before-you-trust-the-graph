@@ -20,7 +20,7 @@ people = pd.read_csv("data/people.csv")
 active, passive = people[people.group == "active"], people[people.group == "passive"]
 people[["person", "group", "connection_all_data"]]"""),
 M("""## Part 1. First look
-`connection_all_data` is a score from 0 to 1, made from each person's whole recording cut into 4-second pieces that do not overlap. It says how steadily the front and back of the head keep the same timing. A higher score is often read as a stronger connection.
+`connection_all_data` is a score from 0 to 1, made from each person's whole recording cut into 4-second pieces that do not overlap. It says how steadily a wave at the front of the head leads or follows a wave at the back. A higher score is often read as a stronger connection.
 
 The **p-value** below comes from trying all 6,435 ways to split 15 people into a group of 8 and a group of 7. It is the share of splits that give a gap at least as big as the real one. Scientists often call p < 0.05 "significant"."""),
 C("""def p_value(a, b):
@@ -57,7 +57,7 @@ M("""**Stop and write 2.** What is different about the two groups besides the wa
 **Stop and write 2b.** Were people placed in the groups at random? Can you tell from the source? Why does it matter?
 
 ## Part 3. An experiment with no brain at all
-To get a connection score, the computer cuts a recording into 4-second pieces. It compares a wave from the front of the head with one from the back. In each piece it asks: *which wave comes first, front or back, and how clearly?* Waves that rise and fall at exactly the same moment do not count, because one signal can reach both sensors at once. Then it combines the answers. If the same one leads in most pieces, the score is high.
+To get a connection score, the computer cuts a recording into 4-second pieces. It compares a wave from the front of the head with one from the back. In each piece it asks: *which wave comes first, front or back, and how clearly?* Waves that rise and fall at exactly the same moment, or in exactly opposite ways, do not count, because one signal can reach both sensors at once. Then it combines the answers. If the same one clearly leads in most pieces, the score is high. The score does not show that one area drives the other.
 
 What if there is **no connection**? Then each answer is random. Here we use random numbers in place of a brain, so we know the true connection is zero.
 
@@ -80,8 +80,8 @@ M("""**Stop and write 3.** What happens to the score as you add more pieces, eve
 **Math link.** Flip a coin 10 times and you may easily get 70% heads. Flip it 1,000 times and 70% heads almost never happens. Random answers cancel out better when there are more of them. That is why the line falls like 1 / √n.
 
 ## Part 4. One fix and three checks
-**Fix: equal pieces.** Use 38 pieces from every active person, picked at random. That is the middle value of the passive group."""),
-C("""compare("connection_equal_pieces", "Connection score, equal pieces")"""),
+**Fix: equal pieces.** Give all 15 people the same amount of data. One person has only 22 usable pieces, the fewest of all, so each person's score is made again from 22 pieces picked at random. One pick could be lucky or unlucky, so the computer picked 200 times and used the average."""),
+C("""compare("connection_equal_pieces", "Connection score, 22 pieces for everyone")"""),
 M("""**Check 1: test before anyone used AI.** Every recording begins with 30 seconds of eyes open and 30 seconds of eyes closed. No one had used AI yet, so AI cannot cause a gap here. This check tells you whether the groups already differed at the start."""),
 C("""compare("connection_before_AI", "Connection score, before any AI use")"""),
 M("""**Check 2: a known-answer test.** When people close their eyes, a brain rhythm called *alpha* gets stronger at the back of the head. Scientists have known this for about a century. If the headset works, it should show this."""),
@@ -102,7 +102,7 @@ print(f"same activity (open vs open):        p = {p_value(active_open, passive_o
 M("""**Stop and write 4.** Did the gap survive the fix? Was there a gap before AI? Does the headset work? In Check 3, what made the gap? For each test, say what it tells you and what it cannot tell you.
 
 ## Part 5. The false-alarm lab
-How often would an unfair comparison fool us? We make up experiments where **nothing is going on**, so every "significant" result is a **false alarm**.
+How often would an unfair comparison fool us? We make up experiments where **nothing is going on**, so every "significant" result is a **false alarm**. The number 38 below is the middle number of pieces in the passive group.
 
 **Predict first.** If both groups have the same number of pieces, how many of 100 experiments will give a false alarm?"""),
 C("""splits = np.array([[i in pick for i in range(15)] for pick in itertools.combinations(range(15), 8)])
@@ -122,11 +122,13 @@ for a, b in pairs:
     print(f"{a} vs {b} pieces: {rate:.0%} false alarms")"""),
 M("""**Stop and write 5.** What false-alarm rate did you expect when the groups are equal? What did you get when they are not? Change the pairs (start with 42 and 45 against 38) and find how unequal the groups can be before trouble starts.
 
+**A limit of this lab.** The made-up scores treat the 32 pairs of sensors as unrelated. In a real brain they are linked, so real recordings can give lower rates than the ones you see here.
+
 ## Part 6. Your verdict
 Write a short report: **claim, evidence, reasoning**.
 1. State the original claim.
-2. Say whether the data support it, and give at least two pieces of evidence with numbers.
-3. Explain why the first graph looked so convincing.
+2. Say whether the data support it, and give at least two results from different steps, with numbers.
+3. Explain why the first graph looked so convincing. Use the no-brain result.
 4. Say what these data **cannot** tell us.
 5. Design a fairer experiment. What would you keep equal between groups? How would you decide who goes in which group?
 

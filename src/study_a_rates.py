@@ -37,7 +37,7 @@ def main(npz, out_prefix):
     pools = [np.arange(n)] + [np.setdiff1d(np.arange(n), g) for g in groups]
     draws = [draw(p) for p in pools]
     meas = np.array([g.split('|')[0] for g in grid]); subsets = {'all 24': np.ones(24, bool)}
-    subsets.update({m: meas == m for m in core.MEASURES})
+    subsets.update({m: meas == m for m in core.MEASURES}); subsets['lesson score'] = np.array([g == 'wpli|beta|4' for g in grid])
     rows, cell = [], []
 
     def report(kind, situation, level, planted, strength, hit):

@@ -10,7 +10,7 @@ warnings.filterwarnings('ignore'); mne.set_log_level('ERROR')
 RATIOS = [1, 1.1, 1.25, 1.5, 2, 3, 5, 10]
 BASE = {2: 60, 4: 30}                                          # two minutes of data
 SIZES = [(8, 7, RATIOS), (5, 5, [1, 2, 10]), (12, 12, [1, 2, 10]), (20, 20, [1, 2, 10])]
-REPEATS, DRAWS, SPLITS = 20, 1000, 4999
+REPEATS, DRAWS, SPLITS = 20, 10000, 4999                      # draws raised from 1,000 to 10,000 in review (protocol change 9)
 
 
 def count(ratio, L):
@@ -49,7 +49,7 @@ def rates(X, pool, n1, n2, ri, seed):
     K = rng.integers(0, REPEATS, D.shape); hit = np.empty((DRAWS, 24), bool); r = np.array([ri] * n1 + [0] * n2)
     V = X[D, r[None], K]                                       # draws x people x 24
     for g in range(24):
-        p = core.perm_p(V[:, :, g], n1, n2)[0] if n1 + n2 <= 15 else random_split_p(V[:, :, g], n1, n2, rng)
+        p = np.concatenate([core.perm_p(v, n1, n2)[0] if n1 + n2 <= 15 else random_split_p(v, n1, n2, rng) for v in np.array_split(V[:, :, g], DRAWS // 1000)])
         hit[:, g] = p < 0.05
     return hit.mean(0)
 
@@ -67,7 +67,7 @@ if __name__ == '__main__':
         folds = np.array_split(np.random.default_rng(SEED + 2).permutation(n), 10)
         pools = [np.arange(n)] + [np.setdiff1d(np.arange(n), f) for f in folds]
         cells = [(n1, n2, i) for n1, n2, rs in SIZES for i, q in enumerate(RATIOS) if q in rs]
-        H = list(ex.map(job, [(X, p, n1, n2, i, 1000 * c + f) for c, (n1, n2, i) in enumerate(cells) for f, p in enumerate(pools)]))
+        H = list(ex.map(job, [(X, p, n1, n2, i, 1000 * c) for c, (n1, n2, i) in enumerate(cells) for p in pools]))
     H = np.array(H).reshape(len(cells), 11, 24); grid = ['|'.join(map(str, g)) for g in core.GRID]
     meas = np.array([g[0] for g in core.GRID]); names = {'lesson score': np.array([g == ('wpli', 'beta', 4) for g in core.GRID]), 'all 24': np.ones(24, bool)}
     names.update({m: meas == m for m in core.MEASURES}); names.update({g: np.array(grid) == g for g in grid})

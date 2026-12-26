@@ -1,6 +1,7 @@
 """Independent recalculation of Study A.
 Part 1: re-measure 12 people with MNE epochs and mne_connectivity and compare with the stored values.
-Part 2: recount false alarms with different random groups and a separately written exact test."""
+Part 2: recount false alarms with different random groups and a separately written exact test.
+Usage: python src/verify_study_a.py <EEGMMIDB files folder> <study_a npz> results/study_a_rates.csv"""
 import itertools, os, sys, warnings
 from concurrent.futures import ProcessPoolExecutor
 import numpy as np, mne, mne_connectivity as mc

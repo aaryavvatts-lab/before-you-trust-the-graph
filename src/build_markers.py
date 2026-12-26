@@ -2,8 +2,9 @@
 
 Reads the interval-marker CSV (two files use ';' and European number formatting) and the JSON
 file, and flags any disagreement in label or time between them.
+Usage: python src/build_markers.py results/zenodo_openneuro_match.csv <Zenodo folder> results/markers.csv
 """
-import csv, glob, json, os, re, sys
+import csv, glob, hashlib, json, os, sys
 from datetime import datetime
 
 
@@ -32,10 +33,11 @@ def read_json(path, start):
 
 def main(match_csv, zen, out):
     files = [f for f in glob.glob(os.path.join(zen, '**', '*'), recursive=True) if os.path.isfile(f)]
+    md5 = {hashlib.md5(open(f, 'rb').read()).hexdigest(): f for f in files if f.endswith('.edf')}
     rows, notes = [], []
     for m in csv.DictReader(open(match_csv)):
         sub = m['openneuro'].split('_')[0]; group = 'active' if 'activeai' in m['openneuro'] else 'passive'
-        folder = os.path.dirname(next(f for f in files if os.path.basename(f) == m['zenodo']))
+        folder = os.path.dirname(md5[m['zenodo_md5']])
         c = [f for f in files if os.path.dirname(f) == folder and 'intervalMarker' in f]
         j = [f for f in files if os.path.dirname(f) == folder and f.endswith('.json')]
         cs = read_csv(c[0]) if c else None

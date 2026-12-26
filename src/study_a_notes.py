@@ -20,7 +20,7 @@ def main(npz, out):
         P, _ = R.tests(X[:, 0, c['session_same']], X[:, 0, c[short]], D)
         for j, g in enumerate(grid):
             if g.startswith('power'):
-                add(f'false alarms, whole session cut to the same amount vs rest, {name}', g, (P[:, j] < .05).mean())
+                add(f'false alarms, whole session cut to about two minutes vs rest, {name}', g, (P[:, j] < .05).mean())
     P, M = R.tests(X[:, strong, c['tasks_same']], X[:, 0, c['one_sep']], D)
     for j, g in enumerate(grid):
         if g.startswith('coherence'):

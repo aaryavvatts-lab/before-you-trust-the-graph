@@ -1,0 +1,4 @@
+rule,people,rate,lo,hi,mean_long,mean_short
+all pieces,51,0.9987,0.9968,1,0.1518,0.2403
+one pick of 22,51,0.0495,0.0312,0.0678,0.2843,0.2863
+average of 200 picks of 22,51,0.0485,0.0351,0.0619,0.2862,0.2863

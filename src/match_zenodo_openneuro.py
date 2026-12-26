@@ -2,8 +2,10 @@
 
 For every OpenNeuro recording, find the Zenodo EDF whose 14 EEG channels match, trying a small
 range of sample offsets, and report the correlation, the largest difference and the offset.
+The Zenodo file is written as its MD5 checksum, because the file names carry details about the person.
+Usage: python src/match_zenodo_openneuro.py <ds008496 folder> <Zenodo folder> results/zenodo_openneuro_match.csv
 """
-import csv, glob, os, sys
+import csv, glob, hashlib, os, sys
 import numpy as np, pyedflib
 from pymatreader import read_mat
 
@@ -60,7 +62,7 @@ def main(root, zen, out):
         near = [f for f, (b, _) in edfs.items() if abs(b.shape[1] - a.shape[1]) <= 2 * fs]
         for f in near:
             r, d, lag, m = compare(a, edfs[f][0])
-            rows.append(dict(openneuro=os.path.basename(s), zenodo=os.path.basename(f), n_openneuro=a.shape[1],
+            rows.append(dict(openneuro=os.path.basename(s), zenodo_md5=hashlib.md5(open(f, 'rb').read()).hexdigest(), n_openneuro=a.shape[1],
                              n_zenodo=edfs[f][0].shape[1], offset_samples=lag, n_compared=m,
                              min_channel_r=round(r, 6), max_abs_diff_uV=round(d, 4)))
             print(rows[-1], flush=True)

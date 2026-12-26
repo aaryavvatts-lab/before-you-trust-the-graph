@@ -1,5 +1,6 @@
-"""Independent recalculation of Study B: Zenodo EDF files, MNE epochs, mne_connectivity and SciPy tests."""
-import csv, glob, os, sys, warnings
+"""Independent recalculation of Study B: Zenodo EDF files, MNE epochs, mne_connectivity and SciPy tests.
+Usage: python src/verify_study_b.py results/zenodo_openneuro_match.csv results/markers.csv <Zenodo folder> results/study_b_people.csv results/study_b_tests.csv"""
+import csv, hashlib, glob, os, sys, warnings
 from concurrent.futures import ProcessPoolExecutor
 import numpy as np, mne, pandas as pd
 import mne_connectivity as mc
@@ -46,7 +47,7 @@ if __name__ == '__main__':
     mk = pd.read_csv(markers); pp = pd.read_csv(people).set_index('sub'); jobs = []
     for r in csv.DictReader(open(match)):
         sub = r['openneuro'][:7]; m = mk[(mk['sub'] == sub) & mk.label.str.startswith('Eyes')]
-        edf = next(f for f in glob.glob(os.path.join(zen, '**', '*.edf'), recursive=True) if os.path.basename(f) == r['zenodo'])
+        edf = next(f for f in glob.glob(os.path.join(zen, '**', '*.edf'), recursive=True) if hashlib.md5(open(f, 'rb').read()).hexdigest() == r['zenodo_md5'])
         b = pp.interpolated[sub]; jobs.append((sub, edf, b.split() if isinstance(b, str) else [], list(zip(m.onset_s, m.duration_s))))
     with ProcessPoolExecutor(6) as ex:
         V = dict(ex.map(person, jobs))
